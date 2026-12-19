@@ -1,0 +1,251 @@
+@rubenhassid1/remake
+Remake is a Claude Code plugin that recreates a website pixel for pixel from its URL, deploys the copy behind a passcode on GitHub and Vercel, and gives you a board to swap every text and image.
+- URL to matching website copy
+- Private deployment behind a passcode
+- Swap board for your own content
+> Best for: designers learning from sites they admire or redesigning their own.
+
+@DevDock-AI/claude-unlimited
+Claude Unlimited pools several Claude, ChatGPT/Codex and Anthropic API accounts into one supply for Claude Code, switching to the next account when one reaches its limit.
+- Automatic account rotation
+- Mixes subscriptions and API keys
+- Works inside Claude Code
+> Best for: heavy users with several accounts (check each provider's terms).
+
+@InteraOne/InteraOne
+InteraOne is open-source AI customer support that answers your customers automatically. Unlike Intercom or Zendesk, it charges nothing per resolution: you only pay for the AI you use.
+- Automatic AI answers to customers
+- No per-resolution fees
+- Self-hostable
+> Best for: startups and shops that want affordable AI support.
+
+@coco-research/coco
+Coco adds agent skills, slash commands and an advisory board of hundreds of expert personas to your AI coding tool. It is a portable workflow layer for Claude Code, Cursor and Codex.
+- Large board of expert personas
+- Skills and slash commands
+- Works across coding tools
+> Best for: developers who want structured expert advice from their AI.
+
+@buzzkit-dev/buzzkit
+BuzzKit is an open-source orchestration layer for notifications. You bring your provider keys, and it handles subscribers, targeting, preferences, scheduling, workflows and retries.
+- Email, push and SMS orchestration
+- Subscriber preferences and targeting
+- Scheduling and workflows
+> Best for: product teams building notification systems.
+
+@mirli-ai/soundbox
+Soundbox is a free alternative to ElevenLabs and Suno that runs open models on your computer. It generates sound effects, music and songs, text-to-speech and voice clones.
+- Sound effects and music generation
+- Text-to-speech and voice cloning
+- Runs locally
+> Best for: creators and game developers who need audio.
+
+@yannicschuller/flowplan
+Flowplan is an open-source alternative to Notion and Confluence with documents, databases, whiteboards, a daily journal, chat and calls. Self-host it in one container or use the German-hosted version.
+- Docs, databases and whiteboards
+- Team chat and calls
+- Self-hosted in one container
+> Best for: European teams who want data sovereignty.
+
+@TautvydasDerzinskas/Thingport
+Thingport is a self-hosted library that imports and organises 3D printing models from sites like MakerWorld, Printables and Thingiverse, so you never lose your favourites.
+- Import from major model sites
+- Organise your own collection
+- Self-hosted
+> Best for: 3D printing hobbyists.
+
+@letuandat131/whiteboard-animation-vi
+This tool turns an existing illustration into a hand-drawn whiteboard animation: lines are drawn first, then colours are filled with an animated hand.
+- Image to whiteboard animation
+- Smart colour grouping
+- Realistic drawing hand
+> Best for: teachers and explainer video creators.
+
+@oomol-lab/open-flow
+Open Flow is a self-hostable workflow automation platform built for teams using coding agents. You build and edit workflows with Codex or Claude Code through a CLI or MCP.
+- Workflows created by coding agents
+- Scheduling and integrations
+- Alternative to n8n
+> Best for: technical teams automating with AI agents.
+
+@cogsend/cogsend
+Cogsend is a self-hosted social media scheduler. Write a draft once, customise it per platform and publish or schedule it to Mastodon, Bluesky, LinkedIn, Instagram, YouTube, X and more.
+- Many platforms from one draft
+- Per-platform customisation
+- Runs on Cloudflare Workers
+> Best for: creators and small brands posting everywhere.
+
+@github/lever
+Lever is a set of GitHub Copilot skills to build feedback loops, delegate work safely and automate repeatable tasks. It installs from the Copilot marketplace.
+- Feedback loop skills
+- Safe delegation patterns
+- Official GitHub project
+> Best for: GitHub Copilot users improving their workflow.
+
+@andrealo20/crest
+Crest adds an iPhone-style Dynamic Island to the top of your screen on Windows and macOS, plus its own taskbar on Windows. It shows media controls, lyrics and quick search.
+- Dynamic Island for desktops
+- Media controls and lyrics
+- Custom Windows taskbar
+> Best for: users who like iPhone-style desktop touches.
+
+@SpikeCalls/FlyDrones
+FlyDrones uses the brain wiring (connectome) of a real fruit fly to pilot a drone. A live 3D browser demo lets you control it with hand gestures.
+- Fruit fly connectome simulation
+- Drone control in the browser
+- Works with ArduPilot and Betaflight
+> Best for: neuroscience and drone enthusiasts.
+
+@victaphu/glass-home-samsung-tv
+Glass Home is a minimal, Apple TV-style home screen for Samsung Tizen TVs with crossfading nature photos and a glass app dock. A small website on the TV lets you add photos.
+- Full-screen photo backgrounds
+- Clean app dock
+- No ads or tracking
+> Best for: Samsung TV owners who want a calmer home screen.
+
+@egoist/motionscript
+Motionscript is a single-binary CLI to make videos entirely in code with JavaScript, TypeScript or JSX, using GPU-accelerated rendering.
+- Videos from JS, TS and JSX
+- GPU rendering
+- Zero dependencies
+> Best for: developers generating videos programmatically.
+
+@adityaongit/pulse
+Pulse is a self-hosted Fitbit app that shows daily recovery, strain and sleep scores from what your Fitbit or Pixel Watch syncs, and explains why you feel the way you do.
+- Recovery, strain and sleep scores
+- Uses your Google Health data
+- One Docker container
+> Best for: Fitbit and Pixel Watch owners who want deeper insights.
+
+@iHaiDeeZ/WinePS4
+WinePS4 brings Wine to jailbroken PS4 consoles as a native app, so Windows programs and games run on the PS4's own CPU without Linux or a virtual machine.
+- Windows apps on PS4 hardware
+- No Linux or VM needed
+- Native desktop for windows
+> Best for: console homebrew enthusiasts.
+
+@gitbot-hq/GitBot
+GitBot lets you create reusable bots powered by Claude Code, Codex or OpenCode that work across your repositories. Each bot gets a job, a workspace and a conversation.
+- Reusable agent jobs
+- Works across many repos
+- Runs on your machine
+> Best for: developers automating repeated repo tasks.
+
+@Domush/antigravity-plugin-context-mode
+Antigravity Context Mode is a free, local plugin for Google's Antigravity app that keeps large logs and outputs from flooding your agent, cutting prompt tokens by more than 90%.
+- Big token savings
+- Keeps agents fast and focused
+- Local-first
+> Best for: Antigravity users working on large projects.
+
+@chienbm98/foxprofile
+FoxProfile manages browser profiles that each have their own fingerprint, cookies and proxy, with Firefox (Camoufox) and Chrome engines, a REST API and MCP.
+- Separate fingerprint per profile
+- Proxy and cookie isolation
+- Automation API and MCP
+> Best for: testers working with multiple isolated browser environments.
+
+@thesnarkitecht/rembrandt
+Rembrandt is a free photo editor with no account, subscription or tracking. It handles RAW files and masks, and lets you edit by typing instructions like "golden hour, shadows +25".
+- Natural-language editing
+- RAW and masks
+- On-device AI
+> Best for: photographers who want a free Lightroom alternative.
+
+@zephyr4123/speakmore
+SpeakMore is free voice dictation and translation for Mac and Windows that lives in the menu bar. Shortcuts trigger dictation in any app, and it works with many speech and AI models.
+- Dictation in any app
+- Voice translation
+- Choice of models
+> Best for: multilingual users who type a lot.
+
+@IsaacJoel06/qr-snip
+QR Snip is a privacy-focused browser extension that scans any QR code on your screen or in images and checks whether the link is safe, with no external network calls.
+- Scan QR codes on screen
+- Built-in link safety checks
+- Works offline
+> Best for: anyone who wants to open QR links safely.
+
+@Kurt-Chan/ai-job-scraper
+AI Job Scraper is an autonomous job-hunting pipeline. It reads your resume, searches for remote roles, scores each one against your profile with Claude and drafts tailored cover letters.
+- Finds matching remote jobs
+- Scores postings against your profile
+- Drafts cover letters
+> Best for: remote job seekers.
+
+@karlo-ks/Infradeck
+Infradeck is self-hosted monitoring for your homelab: every server, container and service in one dashboard. One machine runs the dashboard and small collectors report from the others.
+- All servers and containers in one view
+- Lightweight collectors
+- AI-assisted operations
+> Best for: homelab owners with several machines.
+
+@matank001/clodfarm
+clodfarm is a farm of Claude Code agents that split a mission into sub-agents and work around the clock on your subscription. It aims to build apps, deploy them and handle growth tasks.
+- Mission split into sub-agents
+- Runs all night
+- You talk to your Claude to steer it
+> Best for: experimenters exploring autonomous agent businesses.
+
+@devmuaz/CoreDeck
+CoreDeck is a fast desktop app that brings a sleek interface to the official Android SDK tools. Create and launch emulators, control devices and inspect apps.
+- Emulator management
+- Device control and debugging
+- Low-overhead native app
+> Best for: Android developers.
+
+@ig-imanish/mx-icons
+MX Icons is a modern, lightweight React icon library with clean SVG icons in several styles, such as linear, bold and bulk.
+- Many icon styles
+- Customisable React components
+- Lightweight SVGs
+> Best for: React developers and designers.
+
+@0xkuch/Fibo
+Fibo shows how wrong your time estimates are, using your Git history, and helps you estimate better. It works in the terminal with no database or account, and nothing leaves your machine.
+- Compares estimates with reality
+- Uses Git history
+- Private and dependency-free
+> Best for: developers who want more realistic estimates.
+
+@rit3zh/Slice
+Slice is a native screen recorder and video editor for Mac. Record your screen and edit the result in the same app.
+- Screen recording
+- Built-in editor
+- Native macOS app
+> Best for: Mac users making tutorials and demos.
+
+@opennavo/OpenNavo
+OpenNavo is a free graphical interface for Homebrew. Browse more than 7,700 apps with descriptions and install or update them in one click, with security tools built in.
+- One-click installs and updates
+- Large app catalogue
+- Built-in antivirus and firewall tools
+> Best for: Mac users who want an app store for open-source apps.
+
+@imbo-dev/imbo
+imbo provides instant messaging between coding agent sessions such as Claude Code, Codex, Cursor and OpenCode. One agent can ask another a question mid-task and get a reply.
+- Messages between agent sessions
+- Works across different agents
+- Wakes agents when replies arrive
+> Best for: developers coordinating several agents.
+
+@rfaile313/samsucks
+samsucks is a Plex client for Samsung TVs rebuilt from scratch because the official app is slow. Every animation is GPU-accelerated so browsing feels fast.
+- Fast Plex browsing on Samsung TVs
+- Smooth GPU animations
+- Built from scratch
+> Best for: Plex users with Samsung TVs.
+
+@phprs-cms/kaletacms
+KaletaCMS is an open-source CMS for business websites with a visual page builder and Claude integration over MCP. It also includes tools for enquiries and the small office behind the site.
+- Visual page builder
+- Enquiry and customer tools
+- AI editing via MCP
+> Best for: small businesses and agencies.
+
+@khan-umirzakoff/Mole-GUI
+Mole GUI is a free, open-source Mac cleaner and an alternative to CleanMyMac. Clean caches, uninstall apps with their leftovers, map your disk and check your Mac's health.
+- Cache cleaning
+- Full app uninstall
+- Disk map and health monitor
+> Best for: Mac users freeing up space.

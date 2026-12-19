@@ -1,0 +1,251 @@
+@DeadInternetStudios/100x-engineer-skill
+100x Engineer is a skill for coding agents that plans the work, builds the feature and then actually tries it. If something does not work, like a button that does nothing, the agent keeps going until it does.
+- Plan, build and verify loop
+- Plain-English requests
+- Checks results instead of claiming success
+> Best for: developers tired of agents saying "done" too early.
+
+@krisgfx9/Wireless-Device-Battery-Monitor
+Wireless Device Battery Monitor shows the battery level of your wireless mouse, headset, keyboard and controller right on the Windows taskbar. It is a tiny app of about 350 KB.
+- Battery levels on the taskbar
+- Supports mice, headsets, keyboards and controllers
+- Battery history and start-up option
+> Best for: Windows users with several wireless devices.
+
+@eternityspring/shuohao-skills
+Shuohao Skills is a set of agent skills for producing AI short dramas. It helps with characters, outlines, scripts and storyboards, step by step.
+- Character and story outline creation
+- Script and storyboard generation
+- Built for AI short-drama workflows
+> Best for: creators producing serialised AI video stories.
+
+@Louis-CFM/coucou
+coucou is a tiny character that lives in your Mac's notch, or at the top of the screen on Windows and Linux, and keeps an eye on your AI coding agent sessions. You can approve permissions and watch progress, now from your phone too.
+- Live status of Claude Code, Codex and others
+- Approve agent permissions quickly
+- Phone companion for iPhone and Android
+> Best for: developers who run agents in the background.
+
+@shiaho777/web-to-app
+Web to App turns any website into an Android app, right on your phone. It can also package local Node.js, PHP, Python or WordPress projects into an app.
+- Create apps from URLs on the phone
+- Advanced runtimes for local projects
+- No computer required
+> Best for: small site owners who want a simple Android app.
+
+@tokio-rs/topcoat
+Topcoat is a batteries-included Rust framework for building web apps, from the team behind Tokio. A single command creates an app and runs a development server.
+- Full-stack web framework for Rust
+- Project generator and dev server
+- Built on the Tokio ecosystem
+> Best for: Rust developers building web applications.
+
+@drumih/turbo-fieldfare
+Turbo Fieldfare is a custom Swift and Metal runtime that runs a 26-billion-parameter Gemma model in about 2 GB of RAM on Apple Silicon Macs, even an 8 GB MacBook Air.
+- Large model on a small memory budget
+- Optimised for M-series GPUs
+- Native Swift and Metal code
+> Best for: Mac users who want bigger local models on modest hardware.
+
+@Leonxlnx/earshot
+earshot makes sound effects for coding agents, which cannot hear. The agent describes a sound in words and earshot renders a fresh take from a catalogue of 922 designs built in code.
+- 922 sound designs
+- Sounds generated in code, many from real recordings
+- MCP server for agents
+> Best for: game and app developers who need sound effects fast.
+
+@harry0703/MangoDisk
+MangoDisk is an open-source disk cleaner and storage analyser for macOS, Windows and Linux. It safely clears caches and temporary files and shows what is taking up space.
+- System and user cache cleaning
+- Visual disk space analysis
+- App uninstaller
+> Best for: anyone running out of disk space.
+
+@dmtrKovalenko/fframes
+fframes is a framework for rendering videos from code that focuses on speed. It is built for fast iteration, especially when an AI agent writes the video code for you.
+- Programmatic video rendering
+- Much faster than browser-based tools
+- Motion graphics friendly
+> Best for: developers generating videos automatically.
+
+@Likely7/Veyra-NRVideo
+Veyra is a Windows video player and capture tool that sharpens and smooths video and gameplay in real time. The authors warn that only the official GitHub releases are safe to download.
+- Real-time upscaling and frame smoothing
+- Works for videos and live gameplay
+- Download only from official releases
+> Best for: Windows users who want better-looking video playback.
+
+@simbasjungles/free-my-tv
+Free My TV is a fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. It puts your own apps first, shows the weather and adapts its look to the time of day.
+- No ads or sponsored rows
+- Your apps front and centre
+- Works on major smart TV platforms
+> Best for: TV owners annoyed by ads on the home screen.
+
+@nexu-io/opengame
+OpenGame turns your coding agent, such as Claude Code, Codex or DeepSeek Harness, into a game studio. It supports Unity and Unreal Engine as well as web games, from a single idea to a playable world.
+- Unity and Unreal Engine support
+- From idea to 3D game world
+- Works with local coding agents
+> Best for: indie developers building games with AI.
+
+@ARahim3/DigUp
+DigUp lets you search the files on your computer by what is inside them: photos, PDFs, recordings and videos. It runs on-device with Google's EmbeddingGemma model, so you can type "zebra in a video" and jump to that moment.
+- Multimodal search across file types
+- Jumps to the right moment in videos
+- Fully local and private
+> Best for: anyone with a messy hard drive.
+
+@simplexai-labs/linger
+Linger is an open-source personal AI agent that runs entirely on your PC. Its own inference engine keeps the busiest parts of a large model on your GPU, making a capable local agent possible on consumer hardware.
+- Local agent with no cloud
+- Efficient MoE inference engine
+- MCP and agent teams
+> Best for: privacy-minded users with a decent PC.
+
+@CopilotKit/OpenDots
+OpenDots offered always-on AI coworkers that move between text, calls and Slack. It is no longer maintained and has been merged into OpenBot as a skin.
+- AI coworkers across channels
+- Identity and shared spaces
+- Now part of OpenBot
+> Best for: developers exploring the history of OpenBot.
+
+@Tencent/LoopForge
+LoopForge is a self-hosted workspace from Tencent where teams ship software with coding agents. You describe what you need in chat, and it orchestrates Claude Code, Codex or CodeBuddy in a sandbox, with human approval gates.
+- Docker sandboxes for agent work
+- Human approval at key steps
+- Code review workflows
+> Best for: engineering teams adopting agents safely.
+
+@The-Swarm-Corporation/AutoHedge
+AutoHedge is an open-source experiment in autonomous trading built with swarms of AI agents. Specialised agents handle market analysis, risk management and execution.
+- Multi-agent market analysis
+- Risk management agent
+- Automated execution
+> Best for: developers studying AI agents in finance (not financial advice; high risk).
+
+@twostraws/SwiftUI-Agent-Skill
+SwiftUI Agent Skill, by Paul Hudson of Hacking with Swift, teaches AI coding assistants to write smarter, simpler and more modern SwiftUI. It covers APIs, design, performance and accessibility.
+- Modern SwiftUI patterns
+- Avoids deprecated APIs
+- Navigation, state, animations and VoiceOver
+> Best for: iOS developers using AI to write SwiftUI.
+
+@InukaAsith/TwinDesk
+TwinDesk makes your Mac, PC, Linux computer and phone work as one desk. One mouse and keyboard control every computer, while screens, files, clipboard, notifications and calls are shared.
+- Shared mouse and keyboard
+- Files, clipboard and notifications
+- Works with Android and iPhone
+> Best for: people who work with several computers at once.
+
+@CopilotKit/openfuse
+OpenFuse was a self-hosted personal agent with its own browser, terminal and files that keeps working on its own. It is no longer maintained and is now a skin of OpenBot.
+- Browser, terminal and file tools
+- Long-running autonomous work
+- Merged into OpenBot
+> Best for: developers following CopilotKit's agent projects.
+
+@Clash-Projects/LastWave-Native
+LastWave is a fast, native YouTube Music client for Android with audiophile features. It offers bit-perfect playback, Automix, an equaliser and a modern Material design.
+- Bit-perfect playback
+- Automix and AutoEQ
+- Clean Material interface
+> Best for: Android music lovers who care about sound quality.
+
+@omlahore/RemoveMacAI
+RemoveMacAI turns off Apple Intelligence and deletes its models from your Mac. It can also stop analytics and ads, quiet pop-ups and free disk space, showing every change it makes.
+- Disables Apple Intelligence
+- Deletes AI models to free space
+- Optional debloat steps
+> Best for: Mac users who do not want built-in AI features.
+
+@microsoft/agent-governance-toolkit
+The Agent Governance Toolkit from Microsoft adds policy enforcement, zero-trust identity and sandboxing to autonomous AI agents. It works with any framework through one pip install.
+- Policies on what agents can do
+- Identity and sandboxing
+- Compliance and audit features
+> Best for: companies deploying AI agents in production.
+
+@Orkas-AI/Orkas
+Orkas is an open-source, local-first desktop app where a team of AI agents works for you. A Commander splits your goal across 16 specialist agents and keeps the work moving.
+- Commander plus specialist agents
+- Local-first desktop app
+- MIT licensed
+> Best for: users who want an AI team for complex tasks.
+
+@oomol-lab/open-connector
+OpenConnector is an open-source authentication gateway that connects more than 1,700 SaaS apps to AI agents. It is an alternative to Pipedream and Composio.
+- Large connector catalogue
+- Handles OAuth and API keys
+- Runs on Cloudflare Workers
+> Best for: developers giving agents access to many apps.
+
+@FlashML-org/FreeVideo
+FreeVideo lets you generate AI videos on your own computer with as little as 8 GB of VRAM. It runs the MiniMax H3 model locally on NVIDIA RTX 30-series cards or newer.
+- Local AI video generation
+- Works with 8 GB VRAM and 16 GB RAM
+- Optimised inference
+> Best for: creators who want free, private AI video.
+
+@expo/exact
+Exact, from the Expo team, is a Rust framework for building apps for web, iOS, Android, macOS, Windows and Linux from one source. It is designed so AI agents can build and test apps quickly.
+- One codebase for many platforms
+- High performance retained scene
+- Agent-friendly iteration
+> Best for: developers building cross-platform apps with AI.
+
+@anmolkapil/plexo
+Plexo speeds up downloads by combining several internet connections at once, such as Wi-Fi, Ethernet and mobile data. It works for normal files and torrents.
+- Bandwidth aggregation across connections
+- File and torrent downloads
+- Cross-platform desktop app
+> Best for: users with slow or multiple internet connections.
+
+@maziyarpanahi/openmed
+OpenMed is a local medical AI toolkit that extracts information from clinical text and removes patient data (de-identification). Everything runs on hardware you control.
+- Clinical entity extraction
+- De-identification of patient data
+- Local runtime for privacy
+> Best for: healthcare developers and researchers handling sensitive text.
+
+@usemoss/moss
+Moss provides low-latency LLM inference with built-in retrieval over your data. It is designed for real-time voice agents, web apps and long-running agents, with an OpenAI-compatible API.
+- Fast inference with retrieval built in
+- OpenAI-compatible client support
+- Benchmarks for agent reliability
+> Best for: developers building real-time AI agents.
+
+@brightdata/cli
+This is Bright Data's official command-line tool to scrape, search and extract structured web data from your terminal. It gives access to the full Bright Data API.
+- Scrape and search from the terminal
+- Structured data extraction
+- Works in scripts and agent workflows
+> Best for: Bright Data users automating web data collection.
+
+@Tencent/teamai-cli
+TeamAI CLI manages a team's AI skills, rules, agents, MCP servers and learnings in a Git repository. Once set up, every developer's tools stay in sync automatically.
+- Shared skills and rules for the whole team
+- Automatic sync to each developer
+- Works across agent tools
+> Best for: engineering teams standardising AI tooling.
+
+@nab138/iloader
+iloader is a user-friendly sideloader to install iPhone apps outside the App Store, such as SideStore. It also imports your pairing file with ease.
+- Simple sideloading of IPA files
+- Installs SideStore
+- Official downloads only from its website and GitHub
+> Best for: iPhone users installing open-source apps.
+
+@microsoft/skill-recorder
+Skill Recorder from Microsoft lets you record yourself doing a task once, then turns it into a skill your AI agent can repeat. It captures window switches, browser pages and actions.
+- Record a task, get a reusable skill
+- Tracks apps, windows and URLs
+- Works with Copilot and other agents
+> Best for: people automating repetitive computer tasks.
+
+@monid-ai/monid
+Monid is like OpenRouter for agent tools: one base URL and one key give your agent access to more than 2,000 tools across 72 providers, such as web search, scraping and data enrichment.
+- 2,000+ tools behind one key
+- 72+ providers
+- Easy to add new connectors
+> Best for: developers who want to give agents many capabilities quickly.

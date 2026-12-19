@@ -1,0 +1,251 @@
+@storytold/pdfcraft
+PDFCraft is an open-source PDF reader and editor built in pure Rust. It is a fast, native workbench to read, organise, combine, split and secure PDF files.
+- Sharp deep zoom with tiled rendering
+- Merge, split, reorder and annotate pages
+- Native app for macOS, Windows and Linux
+> Best for: anyone who wants a fast, free PDF tool without subscriptions.
+
+@andrewyng/openworker
+OpenWorker is Andrew Ng's open-source AI coworker. The desktop app works in a folder you choose and delivers finished tasks, and the harness SDK lets developers build their own agents on the same engine.
+- Desktop app for everyday work
+- Use any provider or a local model
+- Agent harness SDK for developers
+> Best for: professionals who want an AI assistant that completes real tasks.
+
+@pranshuparmar/witr
+witr ("why is this running?") traces any process, port, container or file back to what started it. It answers the common question of why something is running on your machine or server.
+- Traces processes, ports and containers to their origin
+- Works with Docker and system services
+- Single CLI for Linux, macOS and FreeBSD
+> Best for: developers and sysadmins debugging busy systems.
+
+@PrimeIntellect-ai/prime-agent
+Prime Agent is an open-source coding and research agent from Prime Intellect, designed for long-running, autonomous work. Everything is programmatic, with a persistent Python REPL as its main tool, and it can improve itself over time.
+- Persistent Python REPL as the core tool
+- Built for long autonomous tasks
+- One-command installer
+> Best for: developers experimenting with self-improving agents.
+
+@DarkFlippers/unleashed-firmware
+Unleashed is a popular custom firmware for the Flipper Zero multi-tool. It extends the stock firmware with extra radio, NFC and infrared features and many community apps.
+- Extended Sub-GHz and NFC support
+- Large set of bundled community apps
+- Regular updates from the community
+> Best for: Flipper Zero owners exploring radio and hardware (use legally).
+
+@ag-ui-protocol/ag-ui
+AG-UI is an open, lightweight, event-based protocol that standardises how AI agents connect to user-facing applications. It handles streaming, tool calls, shared state and human-in-the-loop moments.
+- Standard events between agents and front ends
+- Works with many agent frameworks
+- Streaming, state sync and human approvals
+> Best for: developers building interactive agent interfaces.
+
+@1jehuang/jcode
+jcode is a high-performance coding agent harness written in Rust. It lets you run dozens of agents in parallel with low memory use and no lag.
+- Many parallel agents on one machine
+- Token optimisation built in
+- Works in your existing terminal
+> Best for: developers running multi-agent coding workflows.
+
+@open-jarvis/OpenJarvis
+OpenJarvis is an open-source personal AI assistant that keeps your data on your own devices. It is built on research showing that local models can already handle most everyday requests.
+- Local-first personal agent
+- Uses on-device models whenever possible
+- Privacy by design
+> Best for: users who want a personal assistant without the cloud.
+
+@Open-Dev-Society/OpenStock
+OpenStock is a free, open-source stock market app. It tracks prices across several markets, lets you set alerts and shows company insights, as an alternative to paid platforms.
+- Dashboards for many stock markets
+- Watchlists and price alerts
+- Fast search across exchanges
+> Best for: individual investors following the market (not financial advice).
+
+@danielmiessler/LifeOS
+LifeOS is an AI-powered "life operating system" by Daniel Miessler. It tracks your goals, values and projects and uses AI to help you make steady progress toward where you want to go.
+- Goals and principles written in one document
+- AI helps plan and review your progress
+- Built on Claude Code and agent workflows
+> Best for: people who want to use AI for personal growth and productivity.
+
+@firecrawl/pdf-inspector
+PDF Inspector is a fast Rust library from Firecrawl that classifies PDFs and extracts their text. It detects whether a PDF is text-based or scanned and converts it to clean Markdown without OCR when possible.
+- Detects text versus scanned PDFs
+- Position-aware text extraction to Markdown
+- Bindings for Python and Node.js
+> Best for: developers processing large numbers of PDFs cheaply.
+
+@nexu-io/openmotion
+OpenMotion is an open-source agentic video studio and an alternative to CapCut. Upload a reference video or paste a link, and it recreates it as motion graphics in your own brand.
+- Remake reference videos in your style
+- Desktop app and agent skills
+- Works with Claude Code and Codex
+> Best for: marketers and creators making branded motion videos.
+
+@Wan-Video/Wan2.2
+Wan 2.2 is a family of open video generation models from Alibaba. It creates cinematic clips from text or images, with weights available on Hugging Face and ModelScope.
+- Text-to-video and image-to-video
+- Cinematic quality and motion
+- Open weights you can run yourself
+> Best for: creators and researchers using open video AI.
+
+@JuneYaooo/rea-video
+rea-video breaks a video down shot by shot to reveal how it was made: filmed, AI-generated or coded, and how to remake it. Each breakdown is written in an open VIDEO.md format that agents can read.
+- Shot-by-shot analysis of any video
+- Captions, stickers and effects documented
+- Agent skill for Claude Code and Codex
+> Best for: video editors and creators studying viral videos.
+
+@storytold/filmcraft
+FilmCraft is an open-source, professional non-linear video editor built in pure Rust. It covers editing, colour and sound, natively on macOS, Windows and Linux and in the browser through WebAssembly.
+- Three-point editing with source and program monitors
+- Colour grading and audio tools
+- Native and web versions
+> Best for: editors looking for a free, modern NLE.
+
+@KlingAIResearch/LivePortrait
+LivePortrait animates a portrait photo by driving it with a video of another face. It is efficient, precise and widely used for face animation in creative tools.
+- Realistic portrait animation from one photo
+- Stitching and retargeting control for eyes and lips
+- Also works on animals
+> Best for: creators and developers experimenting with face animation.
+
+@kvcache-ai/ktransformers
+KTransformers is a framework that runs huge models such as DeepSeek on a personal computer by splitting work between the CPU and GPU. It uses optimised kernels for mixture-of-experts models.
+- CPU/GPU hybrid inference
+- Optimised for MoE models
+- Supports fine-tuning as well
+> Best for: enthusiasts running very large models on local hardware.
+
+@Robbyant/lingbot-map
+LingBot-Map turns a live video stream into a 3D map in real time. It uses a geometric context transformer for streaming 3D reconstruction.
+- Real-time 3D reconstruction from video
+- Streaming, memory-efficient processing
+- Research code and models
+> Best for: robotics and computer vision researchers.
+
+@we-promise/sure
+Sure is an open-source personal finance app and a community fork of the abandoned Maybe Finance project. It helps you track accounts, budgets and net worth in one place.
+- Accounts, transactions and budgets
+- Net worth and investment tracking
+- Self-hostable
+> Best for: people who want to manage their money privately.
+
+@storytold/wordcraft
+WordCraft is an open-source word processor built in pure Rust that keeps a familiar Word-style ribbon. It opens and saves .docx files so you can work with documents from others.
+- Familiar ribbon, styles and shortcuts
+- Opens and saves Word (.docx) files
+- Fast native app
+> Best for: users who want a free, lightweight Word alternative.
+
+@google/artemis
+Artemis is a Google tool that lets AI assistants and test suites use real Android phones like a human. You describe a task in plain English and it is executed across apps.
+- Cross-app automation from natural language
+- Multimodal element targeting
+- Useful for testing and everyday tasks
+> Best for: QA engineers and developers automating Android.
+
+@lidge-jun/opencodex
+OpenCodex is a proxy that lets Codex, Claude Code, Claude Desktop and Grok Build use the models you choose, such as Gemini, DeepSeek or Ollama. It supports more than 40 providers.
+- Use any LLM with popular coding agents
+- Managed configs for many tools
+- Local models supported
+> Best for: developers who want to mix agents and model providers.
+
+@xtool-org/xtool
+xtool is a cross-platform replacement for Xcode. It lets you build and install iPhone apps with Swift Package Manager from Linux, Windows or macOS.
+- Build and deploy iOS apps without a Mac
+- SwiftPM based
+- Version 2.0 adds hot reloading
+> Best for: Swift developers who do not own a Mac.
+
+@getmaxun/maxun
+Maxun is an open-source web data platform that turns websites into structured data and APIs without code. It handles scraping, crawling, monitoring and AI data extraction.
+- No-code robots that record your actions
+- Scheduled scraping and monitoring
+- API access to the extracted data
+> Best for: non-developers and teams who need web data regularly.
+
+@Automattic/harper
+Harper is a fast, private English grammar checker made by Automattic. It runs offline, so your writing never leaves your computer, and works in many editors.
+- Offline and privacy-friendly
+- Extensions for VS Code, Obsidian, Chrome and more
+- Very fast and lightweight
+> Best for: writers and developers who want a private Grammarly alternative.
+
+@Tracer-Cloud/opensre
+OpenSRE is an open-source agent that investigates CI/CD failures. It reads the failed run, traces the root cause and pushes a fix for you to review, using your own models.
+- Root-cause analysis for broken pipelines
+- Proposes fixes as reviewable changes
+- Self-hosted, currently in public alpha
+> Best for: DevOps teams tired of debugging CI by hand.
+
+@libracoder/kiri
+Kiri is a tiny, fast container runtime and a lightweight replacement for Docker Desktop on macOS, Windows and Linux. It can also create free public links to share your running containers.
+- Very fast container start-up
+- Compatible with the Docker CLI
+- Public links for sharing apps
+> Best for: developers who find Docker Desktop heavy.
+
+@ersinkoc/phonebox
+PhoneBox turns an old Android phone into a touch control panel for your computer. It shows PC stats, AI coding sessions and music controls over USB or Wi-Fi, with more than 160 widgets.
+- 160+ widgets for stats and controls
+- Shows your AI coding sessions
+- Windows, macOS and Linux agents
+> Best for: anyone with a spare phone who wants a desk dashboard.
+
+@yihui-dev/awesome-opus5-5-videos
+This list collects hundreds of viral videos made with Claude Opus 5.5, each with the prompt the creator shared. All the videos were made by asking Claude to write the animation as code.
+- 700+ videos with their prompts
+- HTML, Canvas, SVG and Three.js animations
+- Copy a prompt and remix it
+> Best for: creators looking for inspiration for AI-coded videos.
+
+@kajisho5/ffmpeg-skill
+FFmpeg Skill turns your coding agent into a local video editor with 41 FFmpeg-based tools and an MCP server. The agent edits your footage and checks its own output.
+- Vertical shorts with captions
+- Podcast audiograms and clip clean-up
+- Works with Claude Code, Cursor and Codex
+> Best for: creators who want AI to handle repetitive video edits.
+
+@elayadesign/ai-design-skills
+AI Design Skills is a growing collection of design skills for AI coding tools such as Claude Code, Cursor, Codex and Windsurf. Each skill is a self-contained folder you install as needed.
+- Skills for layout, typography and UI polish
+- Works with any tool that reads markdown rules
+- Install only what you need
+> Best for: developers who want better-looking AI-generated interfaces.
+
+@coder/coder
+Coder is a self-hosted platform for cloud development environments and AI coding agents. Workspaces are defined with Terraform, connected through a secure tunnel and shut down automatically when unused.
+- Reproducible dev environments as code
+- Secure, isolated workspaces for agents
+- Works with VS Code, JetBrains and more
+> Best for: companies giving developers and agents standardised environments.
+
+@backnotprop/plannotator
+Plannotator lets you annotate and approve your AI agent's plans, review its code and send feedback back to it. You stay in the loop without reading long chat logs.
+- Comment on plans, specs and markdown
+- Review diffs and pull requests
+- Works with Claude Code, Codex and OpenCode
+> Best for: developers who supervise AI agents closely.
+
+@Lakr233/vphone-cli
+vphone-cli runs a virtual iPhone (iOS) on an Apple Silicon Mac. It is useful for development, testing and research without a physical device.
+- Virtual iOS on M-series Macs
+- Command-line control
+- No cryptocurrency or token affiliated with the project
+> Best for: iOS developers and security researchers.
+
+@erkamyaman/rust-anything
+Rust Anything helps you rewrite an app in Rust piece by piece. It records what the original program does, replays the same inputs against the Rust version and shows where they differ.
+- Record and replay to compare behaviour
+- Works with or without a coding agent
+- Free CLI, no account or telemetry
+> Best for: teams migrating legacy code to Rust safely.
+
+@storytold/lightcraft
+LightCraft is an open-source, non-destructive photo library and raw developer built in pure Rust, an alternative to Lightroom. It runs natively and in the browser, and AI agents can drive it over MCP.
+- Raw development and non-destructive edits
+- Photo library management
+- MCP control for AI agents
+> Best for: photographers looking for a free Lightroom alternative.

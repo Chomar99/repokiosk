@@ -1,0 +1,251 @@
+@yetone/alma-relay
+Alma Relay is a self-hosted relay that lets you control the Alma desktop app from your phone, from anywhere, without opening ports. The desktop keeps an outgoing connection open and traffic is end-to-end encrypted.
+- Remote control from your phone
+- No port forwarding needed
+- End-to-end encryption by default
+> Best for: Alma users who want access on the go.
+
+@Clearailhc/clearai-dsh
+ClearAI DSH is a DeepSeek Harness plugin that grows verified research into a browsable ontology. Claims are reviewed against evidence, scope and counter-evidence before they are kept.
+- Evidence-checked research claims
+- Browsable knowledge ontology
+- DeepSeek Harness plugin
+> Best for: researchers who need verifiable AI research.
+
+@omnichar/OmniChar
+OmniChar is an open-source studio to train character LoRAs and keep AI characters consistent across images and videos. Generate on your own GPU, in ComfyUI or with hosted models.
+- Built-in LoRA trainer
+- Character consistency across scenes
+- Supports FLUX models
+> Best for: creators making comics, stories or videos with recurring characters.
+
+@Flaminis/Dalaran
+Dalaran is a robotics-first observability and visualisation stack for multimodal time-series data such as ROS 2 topics, LiDAR sweeps and camera streams.
+- ROS 2 native
+- LiDAR, camera and sensor visualisation
+- Apache-2.0 licensed
+> Best for: robotics engineers debugging sensor data.
+
+@Razee4315/Paperling
+Paperling is a minimal, no-setup Markdown reader and editor. Open any .md file to read it beautifully or edit with live preview of maths, chemistry and diagrams, plus an optional free AI helper.
+- Live preview with KaTeX and diagrams
+- Distraction-free design
+- Optional AI edit suggestions
+> Best for: students and writers who work in Markdown.
+
+@dweep-desai/FaceGate-Mac
+FaceGate is a native macOS app locker that protects any app with on-device face recognition, Touch ID or a password.
+- Lock individual apps
+- Face unlock on the Neural Engine
+- Touch ID and password fallback
+> Best for: Mac users who share their computer.
+
+@CorgiCorner/bisibility
+Bisibility is an open-source SEO dashboard, hosted or self-hosted. Track Google rankings, research keywords and backlinks and monitor how AI answers mention your site.
+- Rank tracking by market and device
+- Keyword and backlink research
+- AI answer monitoring
+> Best for: site owners tracking their SEO progress.
+
+@askalf/dario
+dario is a local endpoint that lets tools such as Claude Code, Codex, Cline and Aider use the Claude and ChatGPT plans you already pay for. It tracks usage so you know what each tool spends.
+- One local endpoint for many tools
+- Uses existing subscriptions
+- Usage receipts
+> Best for: developers who want to reuse their plans across tools (check provider terms).
+
+@yanliudesign/offer-toolkit-skill
+Offer Toolkit is a pack of six job-hunting skills for AI agents: search, job description decoding, resume building, behavioural interview prep, offer comparison and negotiation.
+- Six job-hunt tools in one
+- Resume and interview help
+- Offer comparison and negotiation
+> Best for: job seekers using Claude to prepare applications.
+
+@xixihhhh/hotclip
+HotClip is a free, local-first AI clipping tool and an alternative to Opus Clip. It turns long videos and livestreams into vertical shorts with subtitles, with no credits, watermark or uploads.
+- Long video to vertical shorts
+- Local speech recognition and subtitles
+- No watermark
+> Best for: streamers and creators producing short clips.
+
+@Kotaro2211/huawei-API
+This project is a proxy server toolkit for running your own API proxy service, where each customer gets scoped proxies and an API key.
+- Proxy server with per-customer keys
+- Scoped access rules
+- Self-hosted
+> Best for: developers studying proxy infrastructure.
+
+@KnifeLemon/Droidline
+Droidline lets you automate real Android phones from code: test your apps, script repetitive tasks or let an AI agent use a phone. It needs no ADB, USB cable or root.
+- Python, Node.js, shell or HTTP control
+- No ADB or root required
+- Manage several phones
+> Best for: app testers and automation fans.
+
+@Vinsaeroy/gateway
+This WhatsApp Gateway turns your WhatsApp account into an API for your own apps, with a dashboard and automation system. It supports multiple sessions and is built with Next.js and Baileys.
+- Multi-session WhatsApp API
+- Dashboard and bot automation
+- Real-time messaging
+> Best for: developers building WhatsApp integrations (respect WhatsApp's terms).
+
+@sitor-ai/frametell
+Frametell turns an idea or your notes into an explainer video with moving pages, guided by an AI director agent. One sentence, such as "explain the uncertainty principle", is enough to start.
+- Explainer videos from one sentence
+- Uses your own material
+- Desktop app
+> Best for: teachers and educational creators.
+
+@opennookorg/betterwispr
+BetterWispr is free, local voice dictation for Mac. Hold a shortcut, speak and release, and the text is typed into whatever app you are using, transcribed on your Mac.
+- Works in any app
+- Local Whisper and Parakeet models
+- Meeting notes support
+> Best for: Mac users who prefer speaking to typing.
+
+@swarm-subnet/Langostino
+Langostino is an open-source autonomous drone platform with ROS 2 and AI flight control. It includes a bill of materials so you can build, understand and fly it yourself.
+- AI autopilot reference design
+- ROS 2 and INAV based
+- Parts list and build guide
+> Best for: drone hobbyists and robotics students.
+
+@GabrieleLozupone/kokon
+Kokon lets you edit photos by describing the change, on your own GPU, without uploading your images. It is a free alternative to Nano Banana and Generative Fill with one installer for every platform.
+- Edit images with text instructions
+- Generative fill on your GPU
+- Private, nothing uploaded
+> Best for: photographers and creators who want private AI editing.
+
+@hamzafer/claude-code-mods
+Claude Code Mods is a set of plugins and themes for Claude Code built on hooks. They add live info lines above the prompt, guards, panes, small games and desktop themes.
+- Live status lines
+- Guards and custom panes
+- Install only what you want
+> Best for: Claude Code users who like customising their tools.
+
+@vicoa-ai/vicoa
+Vicoa is an open-source agentic IDE to run a team of coding agents from your desktop, phone or a VPS. The mobile app shows sessions, live Git diffs and push notifications.
+- Orchestrate many coding agents
+- Real mobile coding app
+- Live diffs and notifications
+> Best for: developers managing agents away from their desk.
+
+@l5yth/potato-mesh
+Potato Mesh is a federated dashboard for local Meshtastic, Meshcore and Reticulum LoRa mesh networks. It shows a map, chat, nodes, positions, routes and telemetry for your community.
+- Map and chat for mesh networks
+- Node telemetry and trace routes
+- Federated between communities
+> Best for: off-grid radio and mesh network enthusiasts.
+
+@brijr/iris
+Iris takes clean screenshots of live web pages and individual elements from the command line or over MCP. The beta also adds layout checks.
+- Page and element screenshots
+- CLI and MCP server
+- Layout checks
+> Best for: developers documenting or testing websites.
+
+@privatenumber/mac-ocr
+mac-ocr is a command-line tool that uses Apple Vision to extract text from images and make scanned PDFs searchable, offline on your Mac.
+- Text from screenshots and receipts
+- Searchable PDFs
+- No uploads or API keys
+> Best for: Mac users digitising documents.
+
+@oriveo/oriveo
+Oriveo is an open-source, bring-your-own-key AI chat app for iOS, Android and the web. There is no account, no subscription and no middleman server in your requests.
+- Use your own API keys
+- Many AI providers
+- Mobile and web apps
+> Best for: users who want a cheap, private multi-model chat app.
+
+@savvyagents/larasend
+Larasend is a self-hosted alternative to SendGrid for Laravel teams. It sends email through your own AWS SES account with an API, dashboard, activity log and delivery events.
+- Transactional email API
+- Delivery events and suppressions
+- Laravel mail transport
+> Best for: Laravel teams cutting email costs.
+
+@jankeesvw/omarchy-meeting-recorder
+Omarchy Meeting Recorder records your microphone and computer audio, then transcribes the meeting locally with speakers, chapters and a player.
+- Two-track recording
+- Local transcription with speakers
+- Chapters and playback
+> Best for: Linux users who record calls and meetings.
+
+@evenfire-ai/evenfire
+Evenfire is an open-source platform for running AI agents that take real actions on your infrastructure. Choose your models, share agents with your team and set approvals, access and budgets.
+- Agents with tools and file access
+- Team sharing and approvals
+- Budgets and access control
+> Best for: companies deploying agents on their own systems.
+
+@joeseesun/qiaomu-seo
+Qiaomu SEO is a professional SEO skill for AI agents covering Google, Bing and AI search. It handles technical audits, keyword strategy, traffic diagnosis, site migrations and code fixes.
+- Technical SEO audits
+- Keyword-to-page strategy
+- Fix and verify results
+> Best for: SEO specialists and site owners using AI agents.
+
+@avansaber/seo-monster
+SEO Monster is a local MCP server that works as an SEO analyst inside your AI assistant. It uses your own Search Console, Google Analytics, PageSpeed and Cloudflare data.
+- Works with your real SEO data
+- Core Web Vitals and CrUX
+- Runs on your machine
+> Best for: site owners who want AI help with SEO decisions.
+
+@zacharytgray/HyprMac
+HyprMac is a keyboard-driven tiling window manager for macOS inspired by Hyprland. Windows arrange themselves automatically, and System Integrity Protection stays on.
+- Automatic BSP tiling
+- Keyboard shortcuts
+- Apple Silicon and Intel
+> Best for: Mac users who want a tiling workflow.
+
+@Kianuni/Camlo
+Camlo turns your photos into a moving, 3D-depth lock screen wallpaper for iPhone and iPad. Supported system versions are listed by the project.
+- Depth-effect animated wallpapers
+- Built with SwiftUI and Core Animation
+- iPhone and iPad
+> Best for: iPhone users who love lock screen customisation.
+
+@CatCatUncle/AijentraWork
+Aijentra Work is a local AI office agent that delivers editable PowerPoint, Word and Excel files. It is an alternative to Claude Cowork and works with your own API keys.
+- Produces real Office files
+- Local and bring-your-own-key
+- Agent-based workflow
+> Best for: office workers automating documents and slides.
+
+@xevrion/gyotaku
+gyotaku lets you search every screenshot you have ever taken by the text inside it. It runs offline and natively on Linux, macOS and Windows, with or without a GPU.
+- OCR search of all screenshots
+- Fully offline
+- Fast on any hardware
+> Best for: anyone with thousands of screenshots.
+
+@activeing123/mcptoon
+mcptoon lets all your AI agents share one set of skills and MCP servers, with built-in compression that saves up to 99% of the tokens used by tool descriptions.
+- Shared skills and MCP across agents
+- Massive token savings
+- Install thousands of tools locally
+> Best for: power users with many skills and MCP servers.
+
+@SouravBeraAkaSpeed/xiryn
+Xiryn is an open-source personal agent where each agent gets its own Linux desktop in Docker. It works in the background without interrupting you, like Muse or Grok Bot but on your computer.
+- One Linux desktop per agent
+- Background work
+- Bring your own model keys
+> Best for: users who want private computer-use agents.
+
+@timoncool/speech-studio
+Speech Studio is a free, offline AI voice studio for Windows, macOS and Linux. It voices any text with cloned or built-in voices and turns recordings into text with speakers.
+- Text-to-speech and voice cloning
+- Transcription with speaker labels
+- Portable and offline
+> Best for: creators and translators working with audio.
+
+@justrach/codegraff
+graff (CodeGraff) is a fast AI coding agent for the terminal written in Zig: one small binary with no dependencies. It supports many providers, MCP and workflows, with an optional desktop app.
+- Single small binary
+- Multi-provider with MCP
+- Optional desktop app
+> Best for: developers who want a lightweight coding agent.

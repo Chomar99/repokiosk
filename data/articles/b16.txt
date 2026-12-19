@@ -1,0 +1,251 @@
+@INSANE0777/Awwwards-mcp
+Awwwards MCP is a free MCP server that gives AI coding agents real design inspiration from Awwwards-winning websites. Your agent can study award-winning layouts and rebuild elements in your project.
+- Design references from Awwwards sites
+- Works with Claude Code, Codex and Cursor
+- Free and open source
+> Best for: developers who want AI-built sites with more creative design.
+
+@sumimakito/Mac-Duo
+Mac Duo brings an iPhone Duo-style fold effect to your MacBook. When you close the lid, the screen content tilts, blurs and fades with GPU rendering.
+- Playful lid-closing animation
+- Metal GPU rendering
+- Menu bar app
+> Best for: Mac users who enjoy fun visual touches.
+
+@furkankly/zoetrope
+zoetrope lets you watch a Claude Code or Codex session as a live flow graph, in your terminal or browser. Each agent and sub-agent becomes a node so you can follow what happens.
+- Live graph of agent activity
+- Terminal and browser views
+- Works with Claude Code and Codex
+> Best for: developers who want to understand what their agents do.
+
+@yejy53/Editable-Design
+Editable Design uses coding agents to turn a prompt into a polished, fully editable visual design. The result is a real artefact you can keep changing, not a flat image.
+- Prompt to editable design
+- Tasteful, crafted visuals
+- Works with Codex and other agents
+> Best for: makers who need designs they can edit afterwards.
+
+@Anil-matcha/open-genjutsu
+Open Genjutsu recasts the performer in a short video using AI video models, then exports a local MP4 with the original soundtrack restored. It is a local-first workspace.
+- Character replacement in video
+- Review takes before export
+- Keeps the original audio
+> Best for: creators experimenting with AI video effects (with consent).
+
+@OpenBMB/MiniCPM-OCR
+MiniCPM-OCR is a family of efficient models for document parsing and text recognition. It turns scans and PDFs in Chinese and English into text and includes a reliability check.
+- Accurate document parsing
+- Efficient models
+- Confidence and reliability checks
+> Best for: developers digitising documents.
+
+@aixisstudio/Wiretap
+Wiretap is an application firewall that detects data leaks by checking whether you were at your computer when data left. It tells the difference between normal sync and suspicious transfers.
+- Presence-aware network monitoring
+- eBPF-based detection
+- Local, token-protected API
+> Best for: privacy-conscious users and security enthusiasts.
+
+@pikpikcu/airecon
+AIRecon is an offline AI penetration testing agent that combines any OpenAI-compatible model, including local Ollama models, with a Kali Linux Docker sandbox. It is meant for authorised testing.
+- Autonomous recon and testing
+- Kali Linux sandbox
+- Works fully offline with local models
+> Best for: penetration testers on authorised engagements.
+
+@raymondchins/Bridgeplay
+Bridgeplay lets you play Windows-only Steam games on Apple Silicon Macs right inside the Steam app you already use. It relies on Wine and Apple's Game Porting Toolkit.
+- Same Steam library and Play button
+- No bottles or second launcher
+- Uses D3DMetal, DXMT and DXVK
+> Best for: Mac gamers with Windows-only games.
+
+@wassgha/rescript
+Rescript lets you edit video and audio like a text document: delete words in the transcript and the matching media is cut. Everything runs offline on your device.
+- Text-based video editing
+- Private: no uploads or login
+- Browser and desktop versions
+> Best for: podcasters and creators editing talking videos.
+
+@Player-YN/BrowserKitten
+Browser Kitten is a Chrome extension with an AI agent in the side panel. It reads signed-in pages, takes actions and creates files, using your own models.
+- Agent in Chrome's side panel
+- Bring your own API keys
+- MIT licensed
+> Best for: users who want a private browsing assistant.
+
+@athemeroy/awesome-claude-5-5-videos
+This list gathers more than 400 videos made with Claude 5.5, each linked to its workflow and prompts. It works as a field guide to making videos with Claude.
+- 400+ annotated video examples
+- Workflows and prompts included
+- Statistics on techniques used
+> Best for: creators learning to make videos with AI.
+
+@dimartarmizi/map-to-poster
+MapToPoster turns any location into a high-resolution map poster in your browser. Choose a city, a style and colours to create minimalist map art.
+- Custom map themes and colours
+- High-resolution export
+- Runs fully in the browser
+> Best for: anyone making personalised posters and gifts.
+
+@AgriciDaniel/jev-seo
+jev-seo runs a live SEO audit of any website from one URL. It crawls the site, checks 52 rules based on Google Search Central, measures Core Web Vitals and produces PDF, Excel or Markdown reports.
+- 52 SEO checks
+- Core Web Vitals measurement
+- Exportable reports
+> Best for: site owners and SEO freelancers.
+
+@sodiumsun/agenttrail
+Agenttrail draws a live map of your project and shows where your coding agents are working: which part is changing, which tasks each session reported and what it is doing now.
+- Live project map
+- Per-agent activity
+- One browser view
+> Best for: developers running several agents on one codebase.
+
+@Superior-Trade/trading-terminal
+This self-hosted AI trading terminal for Hyperliquid lets you sketch your market view on a chart and get a managed strategy back. It builds on tools like Freqtrade and NautilusTrader.
+- Draw your idea on the chart
+- AI turns it into a strategy
+- Self-hosted
+> Best for: crypto traders exploring AI tools (high risk, not financial advice).
+
+@ronaldo-avalos/Maya
+Maya is a Mac app that wraps iPhone screen recordings in a device frame with cinematic zooms and tap highlights. Adjust the pacing and export ready-to-share videos.
+- Device frames for recordings
+- Cinematic zooms and tap moments
+- Native macOS app
+> Best for: app makers creating promo videos.
+
+@SelmiAbderrahim/rankme.fast
+RankMeFast is a self-hosted SEO platform with plain-language audits for search engines and AI answers. It includes rank tracking, keyword research, backlinks and Search Console data.
+- Site audits and rank tracking
+- AI visibility checks
+- Bring your own API keys
+> Best for: site owners who want an affordable Semrush alternative.
+
+@TIGER-AI-Lab/WebsiteBench
+WebsiteBench is a research benchmark that tests whether AI agents can rebuild a full-stack website by exploring it in a browser. It includes 70 websites and tens of thousands of hidden tests.
+- 70 real-world websites
+- Appearance and behaviour tests
+- For evaluating coding agents
+> Best for: AI researchers comparing agents.
+
+@halcyon-video/halcyon-video
+Halcyon turns your Jellyfin or Plex library into a walkable 1990s video rental store. Browse the shelves of your own movies like in the old days.
+- Retro video store experience
+- Works with Jellyfin and Plex
+- Browser player
+> Best for: media server owners who love nostalgia.
+
+@Belluxx/Aleph
+Aleph gives your LLM access to satellite imagery, terrain, 3D buildings and Street View photos. It helps AI gather information about the physical world, or simply puts a piece of the Earth on your laptop.
+- Satellite and terrain data
+- 3D city models
+- Lightweight Python tool
+> Best for: developers building geospatial AI tools.
+
+@Kablex/ComfyUI-Ref2VA-VSA
+This ComfyUI workflow generates a 5-second character video from one reference photo in about 72 seconds on an RTX 4090. It speeds up MiniMax H3 reference-to-video inference.
+- Photo to 5-second video
+- Fast inference
+- ComfyUI integration
+> Best for: ComfyUI users creating character videos.
+
+@anishfn/shapeshift
+Shapeshift is one text box that morphs into the right interface as you type: an event card, a checklist, a timer, a colour picker, a bill splitter and more.
+- Intent-based UI generation
+- Many built-in widget types
+- Single input field
+> Best for: designers and developers exploring adaptive interfaces.
+
+@YashwanthKamireddi/Skykeep
+Skykeep brings iCloud Notes, Reminders, Calendar, Contacts, Drive and Photos to Windows, Linux and Android as native apps, synced both ways with your Apple devices.
+- iCloud apps on non-Apple devices
+- Two-way sync
+- Data kept on your device
+> Best for: iPhone users who also use Windows or Android.
+
+@AgriciDaniel/compass
+Compass is a complete Obsidian vault template to run your life: journaling, habits, tasks, planning and an AI assistant. It is based on a well-known personal productivity system.
+- Nightly journaling questions
+- Habits, tasks and planning
+- AI assistant with Claude Code
+> Best for: Obsidian users who want a ready-made life system.
+
+@farming-labs/farm.js
+Farm.js is a full-stack web framework that serves pages to both people and AI agents. It renders HTML, offers a Markdown copy of each page and llms.txt by default, and can expose server functions as MCP tools.
+- Agent-friendly pages by default
+- MCP tools from server functions
+- Works with React, Preact and more
+> Best for: developers building sites that AI agents can read.
+
+@nace-ai/kapitsa
+Kapitsa is a very fast inference engine for Apple Silicon Macs with OpenAI and Anthropic-compatible APIs. It runs recent open models such as Qwen 4 efficiently.
+- Optimised for Apple Silicon
+- OpenAI and Anthropic APIs
+- Supports latest open models
+> Best for: Mac users running local models with coding agents.
+
+@xuliang2024/video-watermark-remover
+This self-hosted studio removes logos and burned-in subtitles from videos with AI inpainting, and also translates and dubs videos in 31 languages.
+- Logo and hard-subtitle removal
+- Video translation and dubbing
+- Self-hosted studio
+> Best for: creators cleaning up their own footage.
+
+@ythx-101/x-tweet-fetcher
+x-tweet-fetcher is a Python CLI and library to fetch X (Twitter) tweets, replies and timelines without login or API keys. It has three backends with automatic fallback.
+- Tweets, replies and timelines
+- Unified JSON output
+- Built for AI agents
+> Best for: researchers and developers analysing public posts.
+
+@evolution-foundation/evolution-go
+Evolution Go is a high-performance, self-hostable WhatsApp API written in Go. It is part of the Evolution Foundation ecosystem used to connect WhatsApp to apps and automations.
+- Self-hosted WhatsApp API
+- High performance in Go
+- Integrations with automation tools
+> Best for: developers building WhatsApp bots and integrations.
+
+@Elaine-Lynn/GenTV
+GenTV is a free, ad-free launcher for Android TV and Google TV, with a companion phone app to install and control it. It removes sponsored rows and promotions from your home screen.
+- Ad-free TV home screen
+- Install and configure from your phone
+- Open source
+> Best for: TV owners tired of ads on their home screen.
+
+@SaarthurR/atticus-mac
+Atticus is a free voice assistant for Mac: hold a shortcut, speak, and it moves windows, finds files, reads your screen and gets things done. It learns your shortcuts over time.
+- Voice control of your Mac
+- No API key needed
+- Learns as you use it
+> Best for: Mac users who want hands-free control.
+
+@blendi-remade/dioramas
+Dioramas is a free framework for cinematic, interactive 3D websites with AI-generated hero assets. It ships with 20 complete example sites.
+- Choreographed 3D camera
+- AI-generated 3D assets
+- 20 example sites
+> Best for: designers building striking 3D landing pages.
+
+@TonF1917/claude-desktop-multiple-windows-different-api
+This tool lets you run several Claude Desktop windows at once, each using a different API. Keep your official subscription in one window and other providers in the others.
+- Multiple Claude Desktop windows
+- Different API per window
+- Easy switching
+> Best for: power users comparing providers.
+
+@TypeLLM/TypeLLM
+TypeLLM brings type-safe generation to existing LLMs without changing their architecture or weights. Models keep their free-form thinking but answer in exactly the shape you ask for.
+- Typed, schema-exact answers
+- Works with existing models
+- No retraining needed
+> Best for: developers who need reliable structured outputs.
+
+@keli-wen/agy-staff
+agy-staff "hires" Google's Antigravity CLI as a fast Gemini helper for Claude Code, Codex, DeepSeek Harness, Pi and OpenCode. Your main agent can delegate suitable tasks to it.
+- Gemini as a helper agent
+- Works with many main agents
+- Benchmarks and examples
+> Best for: developers mixing models to save time and cost.

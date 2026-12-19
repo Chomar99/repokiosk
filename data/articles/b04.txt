@@ -1,0 +1,251 @@
+@twentyhq/twenty
+Twenty is an open-source CRM and a modern alternative to Salesforce. It gives technical teams the building blocks to create a custom CRM that they build, ship and version like the rest of their code.
+- Custom objects, views and workflows
+- AI agents and logic functions
+- Self-hostable, built with TypeScript, NestJS and PostgreSQL
+> Best for: startups and teams who want a flexible CRM they fully control.
+
+@crewAIInc/crewAI
+CrewAI is an open-source Python framework to orchestrate teams of autonomous AI agents. Each agent has a role and goal, and "crews" collaborate on tasks while "flows" give precise, event-driven control.
+- Role-based multi-agent collaboration
+- Flows for production-grade control
+- Tracing and observability built in
+> Best for: developers building multi-agent automations.
+
+@microsoft/autogen
+AutoGen is Microsoft's framework for building multi-agent AI applications that act autonomously or alongside humans. The project is now archived, but it remains an influential reference for agent design.
+- Event-driven agents and distributed runtimes
+- AgentChat API for fast prototyping
+- AutoGen Studio no-code interface
+> Best for: researchers and developers studying multi-agent systems.
+
+@sharkdp/bat
+bat is a cat clone with wings: it prints files in the terminal with syntax highlighting, line numbers and Git change markers. It is a small upgrade that makes reading code in the terminal much nicer.
+- Syntax highlighting for hundreds of languages
+- Shows Git modifications in the margin
+- Automatic paging and themes
+> Best for: developers who read files in the terminal.
+
+@bojieli/ai-agent-book
+AI Agent Book is an open-source book on designing AI agents, originally written in Chinese and translated into many languages, including English and Arabic. The full text, PDF, EPUB and code examples are free.
+- Covers context engineering, memory and coding agents
+- Downloadable PDF and EPUB editions
+- Companion code for the examples
+> Best for: engineers who want a deep, structured guide to building agents.
+
+@pocketbase/pocketbase
+PocketBase is an open-source back end in a single file. It bundles a SQLite database with realtime subscriptions, user authentication, file storage and an admin dashboard.
+- One executable, nothing else to install
+- Realtime database, auth and files
+- JavaScript and Dart SDKs
+> Best for: indie developers who want a simple back end for web and mobile apps.
+
+@starship/starship
+Starship is a minimal, blazing-fast and highly customisable prompt for any shell. It shows useful information such as your Git branch, language versions and command duration, right where you type.
+- Works in Bash, Zsh, Fish, PowerShell and more
+- Fast, written in Rust
+- Configure everything with one TOML file
+> Best for: developers who want a beautiful, informative terminal prompt.
+
+@jellyfin/jellyfin
+Jellyfin is a free media server that lets you host your movies, shows and music and stream them to any device. It is a fully open-source alternative to Plex and Emby, with no paid features or tracking.
+- Apps for TV, phone, web and desktop
+- Live TV, DVR and hardware transcoding
+- Multiple users with parental controls
+> Best for: anyone who wants their own Netflix-style library at home.
+
+@go-gitea/gitea
+Gitea is a painless, self-hosted Git service that includes code review, issues, CI/CD and a package registry. It is lightweight enough to run on a small server and feels similar to GitHub.
+- Repositories, pull requests and issues
+- Gitea Actions compatible with GitHub Actions
+- Package and container registry
+> Best for: teams and individuals who want their own GitHub on their server.
+
+@alibaba/open-code-review
+Open Code Review is an AI-powered code review CLI from Alibaba. It started as Alibaba's internal official review assistant, used by tens of thousands of developers, and posts precise line-by-line comments.
+- Repository-level context for better reviews
+- Line-level comments on changes
+- Works as a CLI and as an agent skill
+> Best for: teams who want automated, high-quality code reviews.
+
+@appwrite/appwrite
+Appwrite is an open-source back-end platform for developers and AI agents. It provides authentication, databases, storage, functions, messaging, realtime and hosting in one place, with an MCP server included.
+- All-in-one back end for web and mobile apps
+- Agent-first with MCP support
+- Self-host with Docker or use Appwrite Cloud
+> Best for: developers who want a Firebase alternative they can host.
+
+@microsoft/VibeVoice
+VibeVoice is Microsoft's open-source voice AI family. It generates long, natural, multi-speaker speech and includes speech recognition models that transcribe "who said what" in real time.
+- Long-form, multi-speaker text-to-speech
+- Streaming speech recognition with speaker labels
+- Edge CPU inference options
+> Best for: podcast creators and developers building voice apps.
+
+@JustVugg/colibri
+colibri is a small inference engine that runs very large mixture-of-experts (MoE) models on a normal laptop. It streams the model's experts from disk instead of loading everything into memory.
+- Runs huge open models with limited RAM
+- Clear hardware requirement estimates
+- GPU acceleration where available
+> Best for: enthusiasts who want to try giant models on modest hardware.
+
+@upscayl/upscayl
+Upscayl is a free, open-source AI image upscaler for Windows, macOS and Linux. It enlarges and enhances low-resolution images without losing quality, all on your own computer.
+- Several AI models for photos and art
+- Batch upscaling of whole folders
+- Works offline with your GPU
+> Best for: photographers, designers and anyone fixing small images.
+
+@lllyasviel/Fooocus
+Fooocus is a free, offline image generator that focuses on prompts instead of settings, similar to Midjourney. Installation is simplified, and the defaults produce good results without manual tweaking.
+- Prompt-focused interface based on SDXL
+- Inpainting, outpainting and image prompts
+- Runs locally on your GPU
+> Best for: beginners who want local AI art without complex setups.
+
+@jesseduffield/lazydocker
+Lazydocker is a simple terminal UI to manage Docker and Docker Compose. You see your containers, logs, stats and images at a glance and control them with single key presses.
+- View logs, CPU and memory per container
+- Restart, stop, remove and rebuild in one key
+- Works with docker-compose projects
+> Best for: developers who use Docker every day.
+
+@run-llama/llama_index
+LlamaIndex is a framework for connecting LLMs to your documents and data. It is widely used for RAG, and the team now focuses on high-quality document parsing and extraction with LlamaParse.
+- Data connectors, indexes and query engines
+- Agents and workflows over your data
+- Advanced document parsing
+> Best for: developers building AI apps over private documents.
+
+@astral-sh/ruff
+Ruff is an extremely fast Python linter and code formatter written in Rust. It replaces Flake8, Black, isort and many other tools, and runs 10 to 100 times faster.
+- Hundreds of built-in lint rules
+- Drop-in replacement for Black formatting
+- Automatic fixes and pyproject.toml config
+> Best for: Python developers who want clean code without slow tools.
+
+@tldraw/tldraw
+tldraw is an SDK that provides a feature-complete infinite canvas for React apps. You can use the default whiteboard tools or build your own shapes, tools and interactions on top of it.
+- Infinite canvas with drawing and shapes
+- Self-hostable multiplayer collaboration
+- Custom shapes, tools and UI
+> Best for: developers building whiteboards, diagram tools or canvas apps.
+
+@mudler/LocalAI
+LocalAI runs open models for chat, images, speech and video on your own machines, behind an API that speaks the OpenAI and Anthropic formats. It runs on a laptop, a server, in Docker or on Kubernetes.
+- Drop-in OpenAI-compatible API
+- Text, image, audio and video models
+- Distributed mode across several machines
+> Best for: teams replacing paid AI APIs with self-hosted models.
+
+@calcom/cal.diy
+Cal.diy is the open-source community edition of Cal.com, the scheduling platform and Calendly alternative. You host it yourself to let people book meetings in your calendar.
+- Booking pages connected to your calendars
+- Event types, availability and reminders
+- Self-hosted, intended for personal use
+> Best for: developers and freelancers who want their own booking page.
+
+@Aider-AI/aider
+Aider lets you pair program with AI models directly in your terminal. It edits files in your Git repository, commits the changes and works with almost any model, including local ones.
+- Maps your whole codebase for context
+- Automatic Git commits for every change
+- Supports Claude, GPT, DeepSeek and local models
+> Best for: developers who prefer a terminal-based AI assistant.
+
+@shiyu-coder/Kronos
+Kronos is the first open-source foundation model for financial candlestick (K-line) data. It learns the "language" of markets and can forecast price movements, and was accepted at the AAAI 2026 conference.
+- Pretrained on large amounts of market data
+- Fine-tuning scripts for your own assets
+- Research paper and demo
+> Best for: quant researchers experimenting with AI forecasting (not financial advice).
+
+@paperless-ngx/paperless-ngx
+Paperless-ngx is a document management system that turns your paper documents into a searchable online archive. Scan bills, receipts and contracts, and it reads, tags and files them for you.
+- OCR makes every document searchable
+- Automatic tagging and matching rules
+- Self-hosted web app with mobile access
+> Best for: households and small offices going paperless.
+
+@exo-explore/exo
+exo connects your everyday devices, such as laptops and Macs, into one AI cluster. You can run models larger than any single device could handle, and they get faster as you add devices.
+- Automatic device discovery
+- Splits models across devices
+- Built-in dashboard and chat
+> Best for: enthusiasts running large models at home without a server.
+
+@AstrBotDevs/AstrBot
+AstrBot is an open-source chatbot platform that connects AI agents and plugins to popular messaging apps such as Telegram, Discord and QQ. It gives individuals and teams a reliable base for AI assistants.
+- Connects to many chat platforms
+- Plugin system and agent features
+- Works with many LLM providers
+> Best for: developers building AI bots for communities or customer service.
+
+@luongnv89/claude-howto
+Claude How-To is a visual, example-driven guide to Claude Code. It takes you from typing your first command to orchestrating agents, hooks, skills and MCP servers, with copy-paste templates.
+- 10 tutorial modules covering every feature
+- Diagrams and real examples
+- Guided learning path
+> Best for: anyone learning Claude Code.
+
+@oobabooga/textgen
+textgen (formerly text-generation-webui) is an open-source desktop app for running local LLMs. It offers chat, vision, tool calling and web search, with no telemetry.
+- Chat, instruct and notebook modes
+- Attach images for vision models
+- UI and OpenAI-compatible API
+> Best for: hobbyists who want a full-featured local LLM interface.
+
+@siyuan-note/siyuan
+SiYuan is a privacy-first, local-first knowledge management system. It supports block-level references, two-way links and Markdown, and now works with AI agents through MCP.
+- Block references and backlinks
+- Mind maps, flashcards and SQL queries
+- Self-hosted sync and end-to-end encryption
+> Best for: students and researchers building a personal knowledge base.
+
+@files-community/Files
+Files is a modern file manager for Windows with a clean design inspired by Windows 11. It adds features that File Explorer is missing, such as tabs, dual panes and tags.
+- Tabs, dual pane and column view
+- File tags and previews
+- Deep customisation and themes
+> Best for: Windows users who want a better File Explorer.
+
+@mifi/lossless-cut
+LosslessCut is a fast, cross-platform tool to cut and trim video and audio without re-encoding. Because nothing is re-encoded, cuts take seconds and quality stays exactly the same.
+- Lossless trimming and merging of segments
+- Extract or replace audio and subtitle tracks
+- Based on FFmpeg with a friendly interface
+> Best for: creators who need quick cuts on large video files.
+
+@janhq/jan
+Jan is an open-source ChatGPT alternative that runs 100% offline on your computer. It downloads and runs models like Llama, Gemma and Qwen, and can also connect to cloud models if you want.
+- One-click local model downloads
+- Private by default, no data leaves your device
+- Local API server compatible with OpenAI
+> Best for: users who want private AI chat on their own computer.
+
+@zhaoxuya520/reverse-skill
+Reverse Skill is a skill pack that guides AI agents through reverse engineering and authorised security research. When an agent meets an APK, a binary, encrypted front-end code or a CTF challenge, it routes it to the right method and tools.
+- Methodologies for APKs, binaries and JavaScript
+- Checks which tools are available
+- Works with Claude Code, Codex and Cursor
+> Best for: security researchers and CTF players (authorised targets only).
+
+@logseq/logseq
+Logseq is a privacy-first, open-source outliner and knowledge management app. Notes are organised in blocks with backlinks and a graph view, and the new database version adds mobile apps and sync.
+- Daily journals and linked notes
+- Graph view and queries
+- Local-first with plugins and themes
+> Best for: students and knowledge workers who think in outlines.
+
+@OpenBMB/VoxCPM
+VoxCPM is a tokenizer-free text-to-speech system that produces very natural speech in about 30 languages. It can design new voices from a description and clone a voice from a short sample.
+- Multilingual speech generation
+- Voice design and realistic voice cloning
+- Open weights you can run locally
+> Best for: creators and developers who need high-quality AI voices.
+
+@exelban/stats
+Stats is a free macOS system monitor that lives in your menu bar. It shows CPU, GPU, memory, disk, network, battery and sensor information at a glance.
+- Modular widgets for each metric
+- Fan and temperature readings
+- Lightweight and highly configurable
+> Best for: Mac users who want to keep an eye on their system.

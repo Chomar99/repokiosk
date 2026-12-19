@@ -1,0 +1,251 @@
+@openai/whisper
+Whisper is OpenAI's open-source speech recognition model. It transcribes audio in dozens of languages, translates speech to English and copes well with accents and background noise.
+- Multilingual transcription and translation to English
+- Several model sizes, from tiny to large, for speed or accuracy
+- Command-line tool and Python library
+> Best for: creators, journalists and developers who need accurate subtitles or transcripts for free.
+
+@tauri-apps/tauri
+Tauri is a framework to build small, fast and secure desktop and mobile apps with a web front end (HTML, CSS, JavaScript) and a Rust back end. Apps use the system webview, so they are much lighter than Electron apps.
+- Windows, macOS, Linux, Android and iOS from one codebase
+- Tiny installers and low memory usage
+- Built-in bundler, updater and security model
+> Best for: web developers who want to ship lightweight native apps.
+
+@heygen-com/hyperframes
+HyperFrames is HeyGen's open-source AI video editor for people and agents. You describe a video or bring your footage, and you get a real project you can change down to the frame, because underneath every video is written in HTML, CSS and JavaScript.
+- Make videos programmatically with web technologies
+- Ask for precise edits: bigger title, faster cut, new captions
+- Agent skills so AI coding tools can create videos
+> Best for: marketers and developers producing videos at scale.
+
+@google-gemini/gemini-cli
+Gemini CLI is Google's open-source AI agent that brings Gemini models into your terminal. It can query and edit large codebases, generate apps from PDFs or sketches and automate tasks, with a generous free tier.
+- Large context window for big projects
+- Built-in tools plus MCP server support
+- Free usage with a personal Google account
+> Best for: developers who want a free AI coding agent in the command line.
+
+@D4Vinci/Scrapling
+Scrapling is a Python web scraping framework that combines fast HTTP requests, stealth browsers, powerful parsing and concurrent crawling. Its selectors adapt when a website changes its layout, so your scrapers break less often.
+- Static pages, JavaScript rendering and page interaction
+- Adaptive element tracking after site redesigns
+- Sessions, proxy rotation and concurrent crawls
+> Best for: developers and data analysts who scrape websites regularly.
+
+@pingdotgg/t3code
+T3 Code runs your coding agents on your own machine and gives them one fast interface. Start a task at your desk and approve the next step from your phone, using your existing subscriptions.
+- Works with Claude Code, Codex, OpenCode, Antigravity and any ACP agent
+- Control sessions remotely from any computer or phone
+- No token reselling: uses your own accounts
+> Best for: developers who juggle several AI coding agents.
+
+@localsend/localsend
+LocalSend is a free, open-source alternative to AirDrop. It sends files and messages between devices on the same network, with no internet connection and no account.
+- Windows, macOS, Linux, Android and iOS
+- Encrypted, peer-to-peer transfers on your local network
+- No sign-up, no ads, no cloud
+> Best for: anyone moving files between a phone and a computer of different brands.
+
+@neovim/neovim
+Neovim is a modern, extensible fork of the Vim text editor. It keeps Vim's speed and keyboard workflow while adding Lua scripting, a built-in terminal and a clean API for plugins and GUIs.
+- Configuration and plugins in Lua
+- Built-in LSP client for code intelligence
+- Embedded terminal and asynchronous jobs
+> Best for: developers who love keyboard-driven editing and deep customisation.
+
+@Stirling-Tools/Stirling-PDF
+Stirling PDF is a powerful open-source PDF toolbox. Run it as a desktop app, in the browser or on your own server, and edit, sign, redact, convert and automate PDFs without sending documents to an outside service.
+- Merge, split, compress, rotate and convert PDFs
+- OCR, redaction, signatures and watermarks
+- Private API and automation pipelines
+> Best for: companies and individuals who handle sensitive PDF documents.
+
+@vllm-project/vllm
+vLLM is a fast, easy-to-use library to serve large language models in production. Its PagedAttention memory management and continuous batching give very high throughput on GPUs.
+- State-of-the-art serving throughput
+- OpenAI-compatible API server
+- Supports NVIDIA, AMD and other accelerators
+> Best for: teams hosting their own LLMs for many users.
+
+@oven-sh/bun
+Bun is an all-in-one toolkit for JavaScript and TypeScript: a runtime, bundler, test runner and package manager in one executable. It is designed as a drop-in replacement for Node.js with much faster start-up.
+- Runs TypeScript and JSX out of the box
+- Package installs many times faster than npm
+- Built-in test runner and bundler
+> Best for: JavaScript developers who want speed and fewer tools.
+
+@zed-industries/zed
+Zed is a high-performance code editor from the creators of Atom and Tree-sitter. Written in Rust, it opens instantly, supports real-time collaboration and has AI assistance built in.
+- Very fast, GPU-accelerated interface
+- Multiplayer editing with teammates
+- Built-in AI agent and language server support
+> Best for: developers looking for a fast, modern alternative to VS Code.
+
+@odysseus-dev/odysseus
+Odysseus is a self-hosted AI workspace that brings chat, agents, deep research, documents, email, notes and calendar together. It works with local models or APIs and recommends models based on your hardware.
+- Chat and agents with tools, MCP, files, shell and memory
+- Deep research and document workflows
+- Hardware-aware local model cookbook
+> Best for: privacy-minded users who want one AI workspace on their own server.
+
+@OpenHands/OpenHands
+OpenHands is an open-source platform for AI coding agents. It acts as a self-hosted control center where you run OpenHands, Claude Code, Codex, Gemini and other agents on your laptop, a dedicated machine or the cloud.
+- Runs many different agents in one place
+- Local, remote and cloud back ends
+- Automations for routine development work
+> Best for: developers and teams adopting AI agents for software tasks.
+
+@louislam/uptime-kuma
+Uptime Kuma is a self-hosted monitoring tool that checks your websites, APIs and servers and alerts you when something goes down. It is an easy, free alternative to services like UptimeRobot.
+- HTTP, TCP, keyword, ping, DNS and Docker checks
+- Notifications by Telegram, Discord, email and 90+ services
+- Beautiful status pages for your users
+> Best for: website owners and homelab users who want to know about downtime first.
+
+@infiniflow/ragflow
+RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine. It deeply understands complex documents and combines retrieval with agent workflows to give LLMs reliable context with citations.
+- Deep document parsing for PDFs, tables and scans
+- Grounded answers with traceable citations
+- Pre-built agent templates
+> Best for: companies building question-answering over their own documents.
+
+@cheaper-inference/OmniRoute
+OmniRoute is an AI gateway that puts the free tiers of hundreds of AI providers behind one OpenAI-compatible endpoint, alongside your paid keys. It picks a route for each request and falls back to another provider when one fails.
+- Hundreds of providers, many with free models
+- Automatic routing and failover
+- Works with OpenAI and Anthropic compatible clients
+> Best for: developers who want to cut AI costs and avoid rate limits.
+
+@PaddlePaddle/PaddleOCR
+PaddleOCR converts PDFs and images into structured, LLM-ready data (JSON or Markdown) with high accuracy. It supports over 100 languages, including Arabic, and powers projects like Dify and RAGFlow.
+- Text recognition, layout analysis and table extraction
+- Lightweight models that run on CPU
+- Document vision-language models for complex pages
+> Best for: developers digitising documents or building AI over scanned files.
+
+@astral-sh/uv
+uv is an extremely fast Python package and project manager written in Rust. A single tool replaces pip, pip-tools, pipx, poetry, pyenv, virtualenv and more, and it is 10 to 100 times faster than pip.
+- Installs and manages Python versions
+- Lockfiles and project management
+- Runs scripts with inline dependencies
+> Best for: every Python developer who is tired of slow installs and environment problems.
+
+@modelcontextprotocol/servers
+This is the official collection of reference servers for the Model Context Protocol (MCP), the open standard that connects AI assistants to tools and data. It is the best place to understand how MCP servers work.
+- Reference servers for files, Git, fetch, memory and more
+- Examples built with the official TypeScript and Python SDKs
+- Links to the MCP Registry of community servers
+> Best for: developers learning MCP or building their own server.
+
+@home-assistant/core
+Home Assistant is open-source home automation that puts local control and privacy first. It connects thousands of smart devices from different brands and lets you automate your whole home from one place.
+- Thousands of integrations for lights, sensors, cameras and more
+- Powerful automations and dashboards
+- Runs on a Raspberry Pi or local server
+> Best for: smart-home enthusiasts who want control without the cloud.
+
+@syncthing/syncthing
+Syncthing is a continuous file synchronisation program. It keeps folders in sync between your computers and phones directly, peer to peer, with no cloud server in the middle.
+- Encrypted, private sync between your own devices
+- Works on Windows, macOS, Linux and Android
+- No account and no storage limits
+> Best for: people who want a private alternative to Dropbox sync.
+
+@unclecode/crawl4ai
+Crawl4AI is an open-source web crawler and scraper built for LLMs and AI agents. It turns pages into clean Markdown for RAG and extracts structured JSON, with a hosted cloud API also available.
+- Clean Markdown output with headings, tables and code
+- Structured extraction with schemas or LLMs
+- Handles JavaScript pages, sessions and proxies
+> Best for: developers feeding web content to AI systems.
+
+@ChatGPTNextWeb/NextChat
+NextChat is a light and fast AI chat app that supports Claude, GPT, Gemini, DeepSeek and self-hosted models. You can deploy your own copy on Vercel in about a minute or use the small desktop client.
+- One-click deployment and a ~5 MB desktop app
+- Works with many providers and local LLMs
+- Privacy first: data stays in your browser
+> Best for: users who want their own clean ChatGPT-style interface.
+
+@666ghj/MiroFish
+MiroFish is a swarm intelligence engine that simulates many AI agents to predict outcomes. From real-world seed information such as news, policy drafts or market signals, it builds a digital parallel world and lets agents interact.
+- Multi-agent simulation with memory and knowledge graphs
+- Scenario rehearsal for decisions and forecasts
+- Reports generated from the simulation
+> Best for: researchers and analysts exploring AI-powered forecasting.
+
+@lobehub/lobehub
+LobeHub is an open-source AI platform where you add "super-agents" to your chats and team workflows. Agents can use MCP tools, plugins and many model providers to take on work by themselves.
+- Modern chat UI with many AI providers
+- Agent and MCP marketplaces
+- Self-hostable with knowledge bases and files
+> Best for: teams and power users who want a polished AI workspace.
+
+@mvanhorn/last30days-skill
+last30days is an AI agent skill that researches any topic across Reddit, X, YouTube, TikTok and more than 15 other sources. Results are ranked by real engagement, like upvotes and views, instead of editors.
+- Social search across many platforms at once
+- Reports on trends, products and opinions from the last 30 days
+- Works with Claude Code, Codex and other agents
+> Best for: marketers, creators and buyers who want to know what people really say.
+
+@opendatalab/MinerU
+MinerU converts complex PDFs, scans and Office documents into clean Markdown or JSON that LLMs can use. It handles layouts, tables, formulas and images better than generic PDF parsers.
+- Supports PDF, Word, PowerPoint, Excel, EPUB, HTML and more
+- OCR for scanned documents and long pages
+- Preserves tables, formulas and reading order
+> Best for: researchers and developers building AI over documents.
+
+@junegunn/fzf
+fzf is a general-purpose command-line fuzzy finder. Type a few letters and instantly filter files, command history, Git branches or any list, which makes the terminal much faster to use.
+- Single fast binary that handles millions of items
+- Integrates with Bash, Zsh, Fish, Vim and Neovim
+- Programmable for custom terminal tools
+> Best for: anyone who spends time in the terminal.
+
+@unslothai/unsloth
+Unsloth lets you run and fine-tune large language models locally, faster and with much less memory. It now ships a desktop app and supports text, vision, audio and diffusion models.
+- Fine-tune open models up to several times faster
+- Run GGUF and other formats with optimised kernels
+- Use local models with Claude Code, Codex and MCP
+> Best for: developers who want to customise open models on their own GPU.
+
+@jesseduffield/lazygit
+Lazygit is a simple terminal user interface for Git. It makes staging, committing, branching, rebasing and resolving conflicts visual and fast, without memorising commands.
+- Stage individual lines and hunks
+- Interactive rebase made easy
+- Keyboard-driven and works in any terminal
+> Best for: developers who use Git daily and want to move faster.
+
+@rohitg00/ai-engineering-from-scratch
+AI Engineering from Scratch is a free, open-source course with hundreds of lessons. You implement model internals, retrieval pipelines and agent runtimes yourself, test them and understand how they fail.
+- Build a ReAct agent loop in plain Python
+- Learn on the website, with a coding agent or locally
+- MIT licensed, completely free
+> Best for: developers who want to really understand how AI systems work.
+
+@toeverything/AFFiNE
+AFFiNE is a privacy-focused, local-first open-source alternative to Notion and Miro. It combines documents, whiteboards and databases in one workspace, so you can write and draw in the same place.
+- Docs and infinite canvas in one editor
+- Local-first: you always own your data
+- Turn outlines into presentations
+> Best for: students, writers and teams who want an all-in-one workspace.
+
+@cathrynlavery/diagram-design
+Diagram Design is an agent skill that makes AI coding agents draw clean, editorial diagrams. Each diagram is a self-contained HTML and SVG file in your brand style, with 54 diagram types available.
+- 54 types: flowcharts, timelines, architectures and more
+- Matches your brand colours and fonts
+- Import from and export to other formats
+> Best for: writers and developers who need professional diagrams fast.
+
+@blader/humanizer
+Humanizer is an editing skill that removes the typical signs of AI-generated writing from English text. It is based on research and Wikipedia's guide to spotting AI writing, to make drafts sound like you.
+- Works in Claude Code, Codex, Cursor and Claude Desktop
+- Removes clichés and repetitive AI patterns
+- Keeps your meaning while improving the style
+> Best for: writers who use AI for drafts but want a natural voice.
+
+@headroomlabs-ai/headroom
+Headroom compresses everything your AI agent reads, such as tool outputs, logs, RAG chunks, files and chat history, before it reaches the model. You save tokens and money while keeping the important information.
+- Library for Python and TypeScript
+- Proxy mode with zero code changes
+- Wraps Claude Code, Codex, Cursor, Aider and others
+> Best for: heavy AI agent users who want lower costs and longer sessions.

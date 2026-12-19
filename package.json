@@ -1,0 +1,11 @@
+{
+  "name": "repokiosk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curated directory of open-source GitHub tools, built as a static SEO site.",
+  "scripts": {
+    "build": "node tools/articles.js && node tools/build.js",
+    "serve": "node tools/serve.js 5180",
+    "refresh": "node tools/refresh.js && node tools/build.js"
+  }
+}

@@ -1,0 +1,167 @@
+@jtaoufik/tiger
+Tiger is a free, Git-native API client and a local-first alternative to Postman, Insomnia and Bruno. It tests REST, GraphQL and more on macOS, Windows and Linux, with a built-in MCP server and no account.
+- Requests stored in Git-friendly files
+- No account or cloud
+- Built-in MCP server
+> Best for: developers who want a private API client.
+
+@litmers-dev/litpage
+Litpage is an open-source workspace you run yourself, built on SQLite. Write in a block editor, organise pages and teams, track work in databases with many views and bring in AI.
+- Block editor and databases
+- Fine-grained sharing permissions
+- Simple SQLite deployment
+> Best for: small teams wanting a self-hosted Notion alternative.
+
+@rakesh0x/OpenCardboard
+OpenCardboard is a local AI video editor: drop in raw footage, describe the edit in chat and watch the real timeline update with cuts, captions, beat sync and motion graphics. Your files never leave your machine.
+- Chat-driven editing of real footage
+- Captions, beat sync and motion graphics
+- Local-first with MCP
+> Best for: creators who want AI help editing without uploads.
+
+@iCosiSenpai/age-of-decomp
+age-of-decomp recompiles Hyrule Warriors: Age of Imprisonment into a native Windows and Linux game from your own copy of the Switch 2 game. It adds full graphics settings and controller support.
+- Native PC port from your own copy
+- Complete graphics options
+- Xbox, PlayStation and Switch controllers
+> Best for: players who own the game and want to play on PC.
+
+@sventmueller/splat
+Splat is a native Mac Markdown editor that lets you write in the source or directly in a live, editable preview. It supports GitHub-flavoured Markdown, LaTeX and diagrams.
+- Editable live preview
+- LaTeX and diagram support
+- Native AppKit app
+> Best for: Mac writers and developers using Markdown.
+
+@varsity-tech-product/quandora-plugins
+Quandora Plugins connect AI agents like Claude and Codex to Quandora's research service for factor, strategy and portfolio research, backtests and read-only live monitoring.
+- Strategy and factor research
+- Backtest management
+- Read-only live analysis
+> Best for: quant researchers using AI agents (not financial advice).
+
+@curisama/The-Badge
+The Badge is firmware for a round ESP32-S3 AMOLED badge. It turns the device into a Bluetooth air mouse, clock, timer and mini game console.
+- Bluetooth air mouse
+- Clock, timer and games
+- For the Waveshare 1.75" AMOLED board
+> Best for: makers with an ESP32 badge.
+
+@trigora-dev/trigora
+Trigora is a lightweight durable execution platform for long-running AI agents and workflows. It restores program state from checkpoints so work survives crashes and restarts.
+- Checkpoint and restore
+- Fault-tolerant long tasks
+- High performance
+> Best for: developers running agents that must not lose progress.
+
+@shubhamgtm/Motion-Capture-By-Shubham
+Motion Capture is a small, simple Windows screen recorder written in C. It records the full screen or a single window to MP4 with no frameworks to install.
+- Full screen or single window
+- MP4 output
+- Tiny native app
+> Best for: Windows users who want a minimal recorder.
+
+@MaestroAI-Company/opera
+Maestro Opera is a privacy-first AI assistant for Android, Windows, Mac and Linux. Run a model on the device itself, on your own Ollama server or in the cloud if you choose.
+- On-device AI models
+- Ollama server support
+- Cross-platform apps
+> Best for: users who want a private AI assistant.
+
+@duriantaco/ravage
+Ravage is an evidence-first CLI for testing the security of web applications you own or are authorised to test. It combines deterministic checks with AI analysis.
+- AI-assisted web security testing
+- Evidence-based findings
+- For authorised targets only
+> Best for: developers and pentesters securing their own apps.
+
+@btahir/reelbird
+Reelbird is a free, open-source screen recorder for macOS that copies a share link the moment you stop recording. You can then polish the same take with auto zoom, a smooth cursor and captions.
+- Instant share links
+- Auto zoom and captions
+- Loom alternative
+> Best for: Mac users sharing quick video messages.
+
+@Andrea-Cavallo/adOmnia
+adOmnia is a local-first desktop IDE to run, test and debug the code your AI agent writes. Routes, API client, debugger, database and message brokers are in one window, with no cloud or telemetry.
+- Editor, API client and debugger together
+- Database and broker tools
+- No account or telemetry
+> Best for: back-end developers working with AI agents.
+
+@huipengli0708-dot/AGRec
+AGRec is a 4K screen recorder for Mac creators with smooth auto zoom, five cursor styles and a built-in editor. It aims to remove the need for re-editing.
+- Smooth automatic zoom
+- Custom cursor styles
+- Up to 4K recording
+> Best for: creators making tutorials and product demos.
+
+@Agoragentic/agoragentic-integrations
+Agoragentic Integrations provides adapters and a catalogue that connect agent frameworks, MCP and A2A protocols to Agoragentic's agent operating system, with governance and evidence tools.
+- Framework and protocol adapters
+- Governance of agent actions
+- MCP and A2A support
+> Best for: teams deploying agent swarms.
+
+@gettogo/togo
+Togo lets you watch and answer your coding agents from your iPhone, iPad or Apple Watch. Agents keep running on your own Mac or Linux machine, and the app is completely free.
+- Mobile and watch companion
+- Works with Claude Code, Codex and OpenCode
+- No subscription or account
+> Best for: developers who step away from their desk.
+
+@xorcise-ai/xorcise
+xorcise runs cybersecurity AI agents through real missions in isolated environments and grades the evidence. It shows what the agent actually did, including risky commands.
+- Realistic security missions
+- Full activity recording
+- Evidence-based grading
+> Best for: teams evaluating security AI agents.
+
+@elleryfamilia/loadout
+Loadout is an adaptive context engine for AI coding agents. You create named context kits that load automatically for each project or task, so agents get the right information.
+- Named context kits
+- Automatic loading per task
+- Works with Claude, Codex and Copilot
+> Best for: developers working on varied projects.
+
+@kimineechan/LazaScope
+LazaScope is a free, portable Windows utility that shows what your PC is doing and explains anything suspicious in plain English, such as start-up programs and unsigned files.
+- Clear view of processes and autoruns
+- Plain-English explanations
+- Portable, no installation
+> Best for: Windows users checking whether their PC is healthy.
+
+@attisvalentin/supacraft
+SupaCraft is an open-source backend in a single binary that your AI agent builds for you over MCP. You get a database, user accounts, social sign-in, REST endpoints, file uploads, emails and jobs.
+- Backend described by your agent
+- Auth, files, emails and jobs
+- One binary to deploy
+> Best for: makers building MVPs quickly with AI.
+
+@Agoragentic/agoragentic-desktop
+Agoragentic Desktop runs a team of AI agents on your computer with a bundled offline starter model. Give the team a goal and watch the work happen in a shared room.
+- Team of agents on your machine
+- Offline starter model included
+- Windows and Apple Silicon
+> Best for: users trying multi-agent teams locally.
+
+@Charcot-AI/marimba-api
+Marimba answers simple, typed questions about the last few seconds of a live audio stream, with calibrated decisions, for example whether someone has finished speaking.
+- Typed questions about live audio
+- Calibrated probabilities
+- Useful for voice agents
+> Best for: developers building real-time voice apps.
+
+@MilczekT1/Corral
+Corral turns your architecture rules into ArchUnit tests that your coding agent must pass. Violations fail in the test loop the agent already runs.
+- Architecture rules as tests
+- Fits the agent's existing loop
+- Java and ArchUnit based
+> Best for: Java teams keeping AI-written code clean.
+
+@Anil-matcha/awesome-jev-by-typesafe
+This list gathers use cases, prompts, patterns and starter code for Jev, TypeSafe AI's fast decision model. It shows practical things people have built with it.
+- Evidence-backed use cases
+- Prompts and starter code
+- Patterns for agent workflows
+> Best for: developers exploring fast AI decision models.

@@ -1,0 +1,251 @@
+@Homebrew/BrewUI
+BrewUI is Homebrew's official macOS app for people who prefer a graphical interface to the Terminal. It installs, updates and manages Homebrew packages while showing exactly which commands run underneath.
+- Browse, install and update packages visually
+- Full transparency on Homebrew operations
+- Official Homebrew project
+> Best for: Mac users who want Homebrew without the command line.
+
+@harry7557558/spirula-studio
+Spirula Studio trains 3D Gaussian Splatting models from photos or videos and turns them into textured meshes, all in one self-contained program. It needs no Python or separate tools and runs on most GPUs via Vulkan.
+- Photos or video to 3D scene
+- Exports splats and textured meshes
+- NVIDIA, AMD, Intel and Apple GPUs
+> Best for: 3D artists and makers capturing real places and objects.
+
+@D3voz/openjutsu
+OpenJutsu offers one-click character swaps in videos, running locally with ComfyUI. Drop in a video and a character photo, press Generate, and the main person is replaced by your character.
+- Character and object swap in video
+- Change hair or clothes, remove objects
+- Open-weight models, runs locally
+> Best for: creators making fun edits and visual effects (with consent).
+
+@pookjw/HermesEnabler
+HermesEnabler unlocks the Hermès watch faces on any Apple Watch. It supports specific watchOS and iOS versions listed in the project.
+- Enables Hermès faces on standard watches
+- Works on listed watchOS versions
+- Instructions in many languages
+> Best for: Apple Watch owners who like customisation.
+
+@yaklang/hack-skills
+Hack Skills is a knowledge base that turns AI agents into practical security testers. It includes 102 deep topic skills across 14 security domains, for authorised testing.
+- Web, API, auth and privilege escalation topics
+- Structured skills for agents
+- 14 security domains
+> Best for: security professionals using AI in authorised assessments.
+
+@ppmpreetham/BUI
+BUI takes Blender's GPU-accelerated interface engine and makes it usable in your own apps. It offers bindings for Python, Rust, JavaScript frameworks, C, C++, Go and more.
+- Blender-style native UI toolkit
+- GPU-accelerated drawing
+- Bindings for many languages
+> Best for: developers who love Blender's interface style.
+
+@LearnPrompt/awesome-seedance
+Awesome Seedance is a library of prompts for ByteDance's Seedance AI video model. Each prompt is traced to its source and retested, including those that did not hold up.
+- Curated, retested video prompts
+- Originals and reruns side by side
+- Installable as agent skills
+> Best for: creators generating AI videos with Seedance.
+
+@man15h/tellyscope
+Tellyscope is a phone companion app for Google TV, Android TV and Fire TV. It debloats the TV, installs apps and transfers files, with no root and no PC.
+- Debloat your TV from your phone
+- Sideload apps easily
+- Browse and transfer files
+> Best for: smart TV owners who want more control.
+
+@davidondrej/cloudroom
+Cloudroom runs coding agents like Claude Code, Codex, Pi and OpenCode in isolated cloud sandboxes, each with its own Git branch. A running session can move between your Mac and the cloud.
+- Isolated sandbox per agent
+- Separate Git branches
+- Move sessions between local and cloud
+> Best for: developers running many background agents.
+
+@JosssphZhou/poki
+Poki is an AI agent for iPhone that reads the screen and taps, types and swipes in your real apps. Connect your phone over USB and ask Poki to handle multi-app errands.
+- Controls real iPhone apps
+- Works with a free Apple Account
+- Ask by chat or Action Button
+> Best for: iPhone users who want to automate everyday tasks.
+
+@atuizz/posewear
+PoseWear is a library of pose, outfit and portrait references with an infinite AI canvas in the browser. Artists can find references and generate variations quickly.
+- Large reference library
+- Infinite AI canvas
+- Free online version
+> Best for: illustrators and digital artists.
+
+@leepokai/Codync
+Codync lets you message Claude Code, Codex, Gemini CLI, Cursor and 40+ other agents as bots from your phone. Bring your own agents and subscriptions and treat them like teammates.
+- 40+ agents supported
+- Chat with agents from your phone
+- Uses your own subscriptions
+> Best for: developers who want to direct agents on the go.
+
+@ahwootech/BRUTAL
+BRUTAL is a free, open-source C# framework for making games or your own game engine, with direct Vulkan access. The game Kitten Space Agency was built with it.
+- Modern C# and .NET
+- Direct Vulkan rendering
+- Use as a game or engine foundation
+> Best for: C# developers who want full control over rendering.
+
+@andrew-babo/muse4ai
+Muse4AI is a free desktop app that turns each of your Muse accounts into a named AI employee with its own identity, memory and skills. Claude, ChatGPT, Cursor or any MCP agent can brief and manage them.
+- AI employees with memory and skills
+- Managed by other agents via MCP or REST
+- Free and open source
+> Best for: users building an AI workforce on Muse.
+
+@voyager-so/vork
+vork is a 3D, VFX and motion graphics engine for AI agents, written in Rust on Vulkan and Metal. You describe a shot, the agent writes the scene, renders it and checks the result.
+- 3D scenes, VFX and motion graphics
+- Built for the agent render-and-review loop
+- Fast native rendering
+> Best for: creators producing 3D visuals with AI agents.
+
+@TNT-Likely/PanWatch
+PanWatch is a self-hosted AI stock monitor for China A-shares, Hong Kong and US markets. It manages portfolios and researches ideas with AI agents, using your provider or local models.
+- Multi-market stock monitoring
+- Portfolio management
+- AI research with local or cloud models
+> Best for: investors tracking Asian and US markets (not financial advice).
+
+@fayazara/Screendrop
+Screendrop is a free, native and self-hostable Loom alternative for Mac. It handles screenshots, screen recordings and annotations, and you can host your own sharing links.
+- Screenshots and screen recording
+- Annotation tools
+- Self-hostable sharing
+> Best for: Mac users who share screen recordings often.
+
+@CutWire-Studios/Drift
+Drift is a free, beginner-friendly video editor with no watermark for Linux, Windows, macOS and Android. Drop in clips and add effects, captions and stickers to make videos look finished.
+- Effects, captions and stickers
+- No watermark, free
+- Desktop and Android
+> Best for: beginners editing videos for social media.
+
+@QwinkleTee/fastsh
+fastsh speeds up AI coding agents on Windows. One standalone .exe combines a fast command runner, a web page distiller and an MCP server to reduce slow shell start-ups.
+- Faster command execution on Windows
+- Web distiller for cleaner pages
+- MCP server in one file
+> Best for: Windows developers using AI coding agents.
+
+@TianyuCodings/NanoJev
+NanoJev is a small 0.6B decision model that scores many options in parallel, giving full probability distributions without generating text. It comes with a training pipeline and a research benchmark.
+- Parallel scoring of options
+- No output-token decoding
+- Training pipeline included
+> Best for: researchers working on fast decision models.
+
+@redhat-et/ripwire
+ripwire, from Red Hat's emerging tech team, maps your code so agents read less and spend fewer tokens. It builds a ranked call graph showing what to touch, what it breaks and which tests to run.
+- Deterministic call graph
+- Impact analysis for edits
+- CLI and MCP server
+> Best for: teams using agents on large codebases.
+
+@leemysw/yovoice
+yovoice is a local-first AI audio studio for macOS, Windows and Linux. It does text-to-speech, voice cloning and songs with lyrics, entirely offline on your GPU.
+- Text-to-speech and voice cloning
+- AI songs with lyrics
+- CLI, API and MCP server
+> Best for: creators who want private AI audio tools.
+
+@tarpetos/mimvox
+mimvox clones your own voice locally to read text in about 70 languages and to dub your videos. It runs offline as a desktop app.
+- Local voice cloning
+- Multilingual text-to-speech
+- Video dubbing
+> Best for: creators who want to speak in many languages with their own voice.
+
+@InlitX/GymMane
+GymMane is a fully offline Android gym log with no account and no ads. Tap the muscles you want to train on a body map, log your sets and track calories and macros.
+- Muscle map workout builder
+- Sets, reps and progress tracking
+- Calories and macros with 500+ foods
+> Best for: gym-goers who want a private, simple tracker.
+
+@ErTasselli/OpenTerminal
+OpenTerminal is a free, Bloomberg-style trading terminal built on public market data, with no API keys or subscriptions. It is dark, dense and keyboard-driven.
+- Widget-based workspace
+- Free public market data
+- Keyboard-driven interface
+> Best for: retail traders who want a pro-style dashboard (not financial advice).
+
+@datawhalechina/zero-to-sglang
+Zero to SGLang is a free course that explains LLM inference by building a mini SGLang engine from scratch, then reading the real source. It is available in English and Chinese with companion videos.
+- Build an inference engine step by step
+- KV cache, batching and CUDA basics
+- Complete course and videos
+> Best for: engineers who want to understand how LLM serving works.
+
+@nitrocloudofficial/nitrostack
+NitroStack is an enterprise-grade TypeScript framework for building production-ready MCP servers and AI apps. It uses decorators, dependency injection and widgets.
+- Decorator-based tools, resources and prompts
+- Dependency injection
+- Build, test and deploy MCP servers
+> Best for: TypeScript developers building AI back ends.
+
+@Jarvis322/macos-sysdata
+macos-sysdata is a Mac app that shows what is really inside the mysterious "System Data" storage category and lets you delete items one by one.
+- Breaks down System Data storage
+- Delete items individually
+- Menu bar total
+> Best for: Mac users, especially developers, running out of space.
+
+@gauthierpiarrette/highball
+Highball runs Windows games on Apple Silicon Macs. It sets up Wine, DXMT, D3DMetal and DXVK for you and keeps an open compatibility database.
+- Native macOS app and CLI
+- Not locked to one Wine build
+- Public patches and compatibility data
+> Best for: Mac gamers who want to play Windows games.
+
+@EvoMap/AutoResearch
+AutoResearch is an open-source agent workflow for AI and machine learning research. Give it an idea, or let it find directions in recent papers, and it continues through experiments to paper-ready evidence.
+- Idea discovery from papers and trends
+- Automated experiments
+- Paper-ready results
+> Best for: ML researchers speeding up experimentation.
+
+@rushindrasinha/youtube-shorts-pipeline
+Verticals (youtube-shorts-pipeline) is an automated pipeline for YouTube Shorts. It researches news, writes a script, creates AI visuals, adds a voice-over and captions and uploads the result.
+- Research to upload in one pipeline
+- AI visuals and voice-over
+- Niche intelligence built in
+> Best for: faceless channel creators automating content.
+
+@HUANGCHIHHUNGLeo/claude-real-video
+Claude Real Video lets Claude or any LLM actually watch a video by extracting key frames, the transcript and audio. Paste a video link into your agent and ask questions about it.
+- Frames and transcript for any video
+- Runs locally, no API key
+- Works with Claude Code, Codex and ChatGPT
+> Best for: anyone who wants AI to analyse videos.
+
+@enesozturk/dimensional-drawing
+Dimensional Drawing creates Apple-style technical drawings of your UI components. Paddings, gaps, corner radii and layers are measured and labelled on one page.
+- Measured, labelled component drawings
+- Apple-inspired presentation
+- Agent skill
+> Best for: designers and developers documenting UI.
+
+@agentes-chat/agentes-chat
+Agentes Chat is a self-hosted Slack alternative where your team and AI agents like Claude, ChatGPT and Gemini work together. Agents join channels with a role, an owner and a budget.
+- Team chat with AI agents as members
+- Roles, owners and budgets for agents
+- Self-hosted
+> Best for: teams experimenting with AI coworkers.
+
+@QwenLM/Qwen-Image-2.1
+Qwen-Image 2.1 is the Qwen team's open-source model for image generation and editing. It handles text rendering in images particularly well and needs only 7B parameters for its visual generator.
+- Text-to-image and image editing
+- Strong text rendering
+- Open weights
+> Best for: creators and developers who want a top open image model.
+
+@bespokelabsai/nimble
+Nimble takes some text and a schema and makes typed decisions about the text, locally. It is also used for data curation and model evaluation.
+- Schema-based typed decisions
+- Local execution
+- Data curation and evaluation
+> Best for: ML engineers building data pipelines.

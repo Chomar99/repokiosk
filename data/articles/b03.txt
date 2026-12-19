@@ -1,0 +1,251 @@
+@ventoy/Ventoy
+Ventoy creates a bootable USB drive that can boot any ISO file you copy onto it. You no longer need to reformat your USB stick for every operating system: just drop several ISO files on it and pick one at boot.
+- Boots ISO, WIM, IMG, VHD(x) and EFI files
+- Holds many Windows and Linux installers on one drive
+- Works with UEFI and legacy BIOS
+> Best for: IT technicians and anyone who installs or tests operating systems.
+
+@ComposioHQ/awesome-claude-skills
+Awesome Claude Skills is a curated list of more than 1,000 practical skills and plugins for Claude and other AI agents. Skills teach your agent how to do specific work, from editing Word files to automating apps.
+- Skills for documents, development, marketing, data and more
+- Works with Claude.ai, Claude Code, Codex, Cursor and Gemini CLI
+- Links to tools and connectors for real apps
+> Best for: Claude users looking for ready-made skills to install.
+
+@obsproject/obs-studio
+OBS Studio is the free, open-source standard for live streaming and screen recording. Streamers, teachers and video creators use it to mix cameras, screens, images and audio into professional broadcasts.
+- Stream to YouTube, Twitch, Facebook and more
+- Unlimited scenes, sources, transitions and filters
+- High-quality recording with hardware encoding
+> Best for: streamers, YouTubers and anyone recording tutorials.
+
+@hoppscotch/hoppscotch
+Hoppscotch is an open-source API development platform and a lightweight alternative to Postman. It runs in the browser, on desktop or self-hosted, and lets you test REST, GraphQL and real-time APIs quickly.
+- REST, GraphQL, WebSocket, SSE and MQTT requests
+- Collections, environments and team workspaces
+- Fast, minimal interface that works offline
+> Best for: developers testing and documenting APIs.
+
+@AppFlowy-IO/AppFlowy
+AppFlowy is an open-source AI workspace and Notion alternative. You manage projects, wikis and documents while keeping full control of your data, with native apps for desktop and mobile.
+- Docs, databases, kanban boards and calendars
+- AI writing and chat features, including local models
+- Self-hostable, privacy-first and cross-platform
+> Best for: teams and individuals who want Notion features without lock-in.
+
+@caddyserver/caddy
+Caddy is a fast, extensible web server that enables HTTPS automatically. It gets and renews TLS certificates for your domains with zero configuration, making it one of the easiest servers to run.
+- Automatic HTTPS with Let's Encrypt and ZeroSSL
+- Simple Caddyfile or powerful JSON config
+- Reverse proxy, file server and load balancing
+> Best for: developers and self-hosters who want a secure web server in minutes.
+
+@hiyouga/LlamaFactory
+LlamaFactory is a unified framework to fine-tune more than 100 large language and vision models efficiently. It offers a web UI and a CLI, so you can customise a model without writing training code.
+- Supports Llama, Qwen, Mistral, DeepSeek, Gemma and many more
+- LoRA, QLoRA, full fine-tuning, DPO and other methods
+- No-code web interface (LlamaBoard)
+> Best for: developers and researchers who want to train their own model.
+
+@ai-job-search-dev/ai-job-search
+AI Job Search is a job application framework built on Claude Code. You fill in your profile, and the agent evaluates job postings, tailors your CV and writes cover letters, all running locally on your machine.
+- Scores job offers against your profile
+- Generates tailored CVs in LaTeX/PDF
+- Works with Codex, Antigravity and Gemini CLI too
+> Best for: job seekers who want to apply faster with AI.
+
+@openbq-org/OpenBB
+OpenBB's Open Data Platform is an open-source toolset for financial data. It connects public, licensed and proprietary data sources once and exposes them to AI copilots, research dashboards and Python.
+- Equities, crypto, economics, derivatives and more
+- "Connect once, consume everywhere" data layer
+- Python SDK, API and AI agent integrations
+> Best for: financial analysts, quants and developers building investing tools.
+
+@pallets/flask
+Flask is a lightweight Python web framework that lets you build a web app in a few lines of code. It is simple to start with but scales to complex applications thanks to a large ecosystem of extensions.
+- Minimal core with routing and Jinja templates
+- Built-in development server and debugger
+- Huge collection of extensions
+> Best for: Python developers building APIs, prototypes and web apps.
+
+@dani-garcia/vaultwarden
+Vaultwarden is a lightweight server compatible with the official Bitwarden apps, written in Rust. It lets you host your own password manager on a small server or Raspberry Pi.
+- Works with Bitwarden browser extensions and mobile apps
+- Organisations, attachments, 2FA and sends
+- Very low resource usage
+> Best for: self-hosters who want full control over their passwords.
+
+@cline/cline
+Cline is an open-source autonomous coding agent for your IDE, terminal and desktop. It understands your project structure, makes coordinated changes across files and fixes linter and compiler errors as it works.
+- VS Code extension, CLI and SDK
+- Plans before acting and asks for approval
+- Works with many model providers, including local ones
+> Best for: developers who want an AI agent inside their editor.
+
+@docling-project/docling
+Docling parses many document formats, with advanced PDF understanding, and turns them into clean structure ready for generative AI. It integrates with popular AI frameworks such as LangChain and LlamaIndex.
+- Supports PDF, DOCX, PPTX, XLSX, HTML, images and audio
+- Understands layout, tables, reading order and formulas
+- Exports to Markdown, HTML and JSON
+> Best for: developers preparing documents for RAG and AI pipelines.
+
+@Nutlope/hallmark
+Hallmark is a design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated. It gives your agent fifty distinct themes with their own type, colour and components.
+- 50 complete design themes
+- Designs built around the page's real job (book, sell, subscribe)
+- Redesign and audit commands
+> Best for: developers who want AI-built sites that look hand-crafted.
+
+@BurntSushi/ripgrep
+ripgrep is an extremely fast search tool that recursively searches your files for a pattern. It respects your .gitignore by default and is often many times faster than grep.
+- Very fast regex search across large codebases
+- Skips hidden, binary and ignored files automatically
+- Filter by file type
+> Best for: developers who search code from the command line.
+
+@mem0ai/mem0
+Mem0 is a memory layer for AI agents and apps. It stores what users tell your assistant and retrieves the relevant memories later, so conversations become personal and consistent over time.
+- Long-term memory with simple add and search APIs
+- Strong results on memory benchmarks
+- Open-source SDK plus a managed platform
+> Best for: developers building assistants that should remember users.
+
+@Mintplex-Labs/anything-llm
+AnythingLLM is an all-in-one private AI app: chat with your documents, use AI agents and run local models, with no complicated setup. It is available as a desktop app and as a multi-user server.
+- Built-in local LLM engine for CPU and GPU
+- Chat with PDFs, websites and files (RAG)
+- AI agents, model routing and multi-user permissions
+> Best for: individuals and companies who want a private ChatGPT with their data.
+
+@openinterpreter/openinterpreter
+Open Interpreter is a coding agent that runs in your terminal and is built for open models like Kimi, GLM, Qwen and DeepSeek. It executes commands in a native sandbox and lets you switch models on the fly.
+- Sandboxed command execution on macOS, Linux and Windows
+- Works with any OpenAI-compatible provider
+- Optimised for open-weight models
+> Best for: developers who prefer open models for their coding agent.
+
+@coollabsio/coolify
+Coolify is an open-source, self-hostable platform to deploy apps, databases and services on your own servers. It gives you a Vercel, Heroku or Netlify-like experience on a VPS or Raspberry Pi you control.
+- Git push to deploy any app with Docker
+- One-click databases and hundreds of services
+- Automatic SSL, backups and monitoring
+> Best for: indie hackers and teams tired of expensive cloud platforms.
+
+@ChrisTitusTech/winutil
+WinUtil by Chris Titus Tech is a popular Windows utility that installs programs, removes bloat, applies tweaks, fixes problems and manages updates from one interface. Many people run it on every fresh Windows install.
+- Install many apps at once with winget
+- Debloat and privacy tweaks
+- Repair tools and Windows update settings
+> Best for: Windows users setting up or cleaning a PC.
+
+@HKUDS/DeepTutor
+DeepTutor is a self-hosted AI tutor that adapts lessons to the way you learn. One runtime offers several learning modes, such as chat, quizzes and research, around your own study materials.
+- Personalised explanations and quizzes
+- Deep research on topics and documents
+- Runs on your own server with your choice of models
+> Best for: students and self-learners who want a private AI teacher.
+
+@coreyhaines31/marketingskills
+Marketing Skills is a collection of AI agent skills for marketing work: conversion optimisation, copywriting, SEO, analytics and growth. It is built for technical marketers and founders who use coding agents.
+- Skills for landing pages, emails, SEO and A/B tests
+- Works with Claude Code, Codex, Cursor and Windsurf
+- Fork and customise for your brand
+> Best for: founders and marketers who want AI help with growth.
+
+@ayghri/i-have-adhd
+I Have ADHD is a skill that changes how your coding assistant answers: action first, numbered steps and no filler. It keeps replies focused so you stay on track.
+- Leads with the next action
+- Numbers multi-step tasks and ends with one clear step
+- Cuts tangents and repeats the current state
+> Best for: developers with ADHD and anyone who wants shorter AI answers.
+
+@traefik/traefik
+Traefik is a modern reverse proxy and load balancer that configures itself automatically. It watches Docker, Kubernetes and other platforms and routes traffic to your services without restarts.
+- Automatic service discovery and dynamic config
+- Built-in Let's Encrypt HTTPS
+- Dashboard, metrics and middlewares
+> Best for: DevOps engineers and self-hosters running many services.
+
+@nocodb/nocodb
+NocoDB is a free, self-hostable Airtable alternative that turns any database into a smart spreadsheet. Connect PostgreSQL or MySQL and build views, internal apps and automations on your real tables.
+- Grid, kanban, gallery, form and calendar views
+- Automatic REST APIs
+- Internal apps, automations and AI agents
+> Best for: teams who want Airtable-style tools without data limits.
+
+@karpathy/nanoGPT
+nanoGPT by Andrej Karpathy is the simplest, fastest repository for training and fine-tuning medium-sized GPT models. It is now deprecated in favour of nanochat, but remains a classic learning resource.
+- Short, readable training code
+- Reproduces GPT-2 on OpenWebText
+- Great for understanding how GPTs are trained
+> Best for: students and engineers who want to learn LLM training hands-on.
+
+@Gathin23/cleanyourtv
+CleanYourTV debloats your Android TV over Wi-Fi and gives it a clean, Apple TV-style home screen. It started as a fix for the author's parents' TV and is now available in many languages.
+- Removes bloatware and ads without a computer cable
+- Installs a cleaner launcher
+- Step-by-step guided process
+> Best for: owners of slow or ad-filled Android TVs.
+
+@BerriAI/litellm
+LiteLLM is an open-source AI gateway that lets you call more than 100 LLM providers with the same OpenAI-style API. You can swap models without rewriting code and manage keys, budgets and logs centrally.
+- One unified API for OpenAI, Anthropic, Bedrock, Azure and more
+- Proxy server with virtual keys and spend tracking
+- Fallbacks, load balancing and caching
+> Best for: teams using several AI providers in production.
+
+@ghostty-org/ghostty
+Ghostty is a fast, native and feature-rich terminal emulator. It uses GPU rendering and real platform UI: SwiftUI and Metal on macOS, GTK on Linux.
+- Very fast GPU-accelerated rendering
+- Native tabs, splits and windows
+- Rich configuration and theme support
+> Best for: developers who want a modern, quick terminal.
+
+@usememos/memos
+Memos is a lightweight, self-hosted note-taking app that collects your everyday thoughts in a personal timeline. Writing a memo is as quick as posting a tweet, and your data stays yours.
+- Markdown notes in a timeline
+- Tags, search and private or shared memos
+- Tiny Docker image and API
+> Best for: people who want a private place for quick notes and ideas.
+
+@localstack/localstack
+LocalStack emulates AWS cloud services on your computer, so you can develop and test cloud and serverless apps without deploying to AWS. This repository is now archived in favour of a unified LocalStack image.
+- Local S3, Lambda, DynamoDB, SQS and more
+- Faster, cheaper testing and CI pipelines
+- Works with the AWS CLI and SDKs
+> Best for: cloud developers who want to test offline.
+
+@withastro/astro
+Astro is a web framework for building fast, content-driven websites like blogs, docs and marketing sites. It ships zero JavaScript by default and lets you use React, Vue or Svelte components only where needed.
+- Islands architecture for great performance
+- Markdown and MDX content collections
+- Static or server rendering
+> Best for: developers building SEO-friendly websites.
+
+@ultralytics/ultralytics
+Ultralytics provides state-of-the-art YOLO models for computer vision. With a few lines of Python you can detect objects, segment images, estimate poses and track objects in video.
+- Detection, segmentation, classification and pose estimation
+- Pretrained models and easy custom training
+- Export to many formats for edge devices
+> Best for: developers adding vision AI to apps or cameras.
+
+@boykopovar/AnyPS5
+AnyPS5 is a research project that automatically ports PS5 game executables to native Linux and Windows programs. It includes a relinker and reimplementations of the system libraries that games expect.
+- Converts executables to the target system's native format
+- Reimplements PS5 system libraries
+- Graphics translation through SPIR-V
+> Best for: emulation and game-preservation enthusiasts.
+
+@penpot/penpot
+Penpot is an open-source design and prototyping platform and a well-known alternative to Figma. It runs in the browser, can be self-hosted and uses open standards like SVG, CSS and HTML.
+- Design, prototyping and collaboration in real time
+- Design tokens, components and inspect mode for developers
+- Free and self-hostable
+> Best for: designers and product teams who want an open Figma alternative.
+
+@pi-hole/pi-hole
+Pi-hole is a network-wide ad blocker that works as your own DNS sinkhole. Installed on a Raspberry Pi or small server, it blocks ads and trackers for every device in your home, without installing anything on them.
+- Blocks ads on phones, TVs and computers
+- Web dashboard with statistics
+- Optional DHCP server
+> Best for: families and homelab users who want a faster, cleaner internet.

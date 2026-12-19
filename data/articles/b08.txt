@@ -1,0 +1,251 @@
+@paperswithbacktest/awesome-systematic-trading
+Awesome Systematic Trading is a curated list of resources for quantitative trading: libraries, strategies, research papers, books and tutorials. It helps you find tools for research, backtesting and live trading.
+- 100+ libraries and packages, organised by use
+- Strategies with links to papers and code
+- Books, courses and data sources
+> Best for: aspiring quants and algorithmic traders (not financial advice).
+
+@gamedev-skills/awesome-gamedev-agent-skills
+This collection offers 82 game development skills for AI coding agents, across 12 engines including Godot, Unity, Unreal, Bevy, Phaser and three.js. Describe a whole game or just how a jump should feel.
+- Detects your engine from project files
+- Skills for gameplay, physics, UI and more
+- Works with Claude Code, Codex and Cursor
+> Best for: game developers who build with AI agents.
+
+@mvt-project/mvt
+Mobile Verification Toolkit (MVT) was developed by Amnesty International's Security Lab to check Android and iOS devices for signs of spyware such as Pegasus. It gathers forensic traces that help identify a compromise.
+- Analyses iPhone backups and Android devices
+- Checks against known spyware indicators
+- Used by journalists and human-rights defenders
+> Best for: security researchers and people who fear they are being targeted.
+
+@tiann/iDroid
+iDroid runs an unmodified iOS system on an Android phone, inside an ordinary app. It boots up to the Home Screen and apps natively, without flashing or rooting your phone.
+- No root or flashing required
+- iOS code runs natively on the phone's ARM chip
+- Your Android system and data stay untouched
+> Best for: tinkerers curious to try iOS on Android hardware.
+
+@dottxt-ai/outlines
+Outlines guarantees structured outputs from language models: valid JSON, regular expressions, grammars or specific choices. Your code always gets data in the format it expects.
+- JSON schema and Pydantic model outputs
+- Regex and grammar-constrained generation
+- Works with many models and providers
+> Best for: developers who need reliable, parseable AI outputs.
+
+@memstechtips/Winhance
+Winhance is a Windows app to debloat, optimise and customise Windows 10 and 11. It brings software management, system tweaks and personalisation together in one interface.
+- Remove bloatware and unwanted apps
+- Privacy and performance optimisations
+- Customise the taskbar, Start menu and themes
+> Best for: Windows users who want a cleaner, faster system.
+
+@l0ng-ai/openidea
+OpenIDEA brings the IntelliJ IDEA way of working, with its keymap and tool windows, to a fast native IDE rebuilt in Rust. It includes a debugger and a database client.
+- Familiar IntelliJ keymap and layout
+- Debugger (DAP) and database client
+- Native performance on all platforms
+> Best for: JetBrains fans who want something lighter.
+
+@oblien/openship
+Openship is an open-source, self-hostable deployment platform with built-in CI/CD. Ship your code to your own VPS in one command, or use the managed cloud.
+- One-command deploys to any VPS
+- Built-in CI/CD pipelines
+- Agent-friendly workflows
+> Best for: developers who want Vercel-like deploys on their own servers.
+
+@cactus-compute/cactus
+Cactus runs text, voice and vision AI models locally on phones and small devices, with models under 50 MB. It provides tool calling, transcription, image understanding and fine-tuning.
+- On-device inference for mobile and edge
+- Tool calling and structured extraction
+- Speech transcription and vision
+> Best for: app developers adding private, offline AI.
+
+@Open-LLM-VTuber/Open-LLM-VTuber
+Open-LLM-VTuber lets you talk hands-free with an AI that has a Live2D avatar, running locally on your computer. It supports voice input, interruptions and many LLM and speech engines.
+- Voice conversation with an animated avatar
+- Works offline with local models
+- Customisable characters and voices
+> Best for: users who want an AI companion or virtual streamer.
+
+@horizon-rust/horizon
+Horizon is a reimplementation of Minecraft: Java Edition written in Rust, focused on performance. You still need your own copy of the game, and it includes a Rust server.
+- Rust client and server
+- Compatible with Java Edition clients
+- Requires a legitimate game copy
+> Best for: Minecraft players and modders interested in performance.
+
+@e2e-inc/e2e
+e2e is an end-to-end testing framework for web, mobile and desktop apps. You describe a goal in plain language, an AI agent drives the app, and you check the result with locators and assertions.
+- Natural-language test steps
+- Web, mobile and desktop apps
+- Uses your Claude Code, Codex or Copilot subscription
+> Best for: QA teams who want tests that are easy to write and maintain.
+
+@tonhowtf/omniget
+OmniGet is a free downloader for videos, music and courses from more than 1,800 sites, triggered with one hotkey. It also works as a local MCP server so your coding agent can fetch content with your own accounts.
+- 1,800+ supported sites
+- One-hotkey downloads
+- MCP server for AI agents
+> Best for: users who save online content for offline use.
+
+@gelenmedya/rustyfiles
+RustyFiles is a fast file manager for Windows and Mac with tabs, dual panes and archives that open like folders. Copying thousands of small files is many times faster than File Explorer.
+- Tabs, dual panes and saved sessions
+- Bulk rename, undo/redo and previews
+- Archives browsed like folders
+> Best for: power users who manage lots of files.
+
+@openvinotoolkit/openvino
+OpenVINO is Intel's open-source toolkit for optimising and deploying AI models. It speeds up inference for vision, speech and generative AI on CPUs, GPUs and NPUs.
+- Model optimisation and quantisation
+- Runs on Intel CPUs, GPUs and NPUs
+- Integrations with Hugging Face and more
+> Best for: developers deploying AI efficiently on Intel hardware.
+
+@zoicware/RemoveWindowsAI
+RemoveWindowsAI is a script that removes Copilot, Recall and other AI features from Windows 11, including many undocumented components. The goal is better privacy, performance and user control.
+- Disables Copilot, Recall and AI services
+- Covers undocumented AI components
+- Improves privacy and system resources
+> Best for: Windows 11 users who do not want built-in AI.
+
+@abus-aikorea/voice-pro
+Voice-Pro is a web app for speech recognition, translation, multilingual dubbing and voice cloning. It can also download YouTube videos and separate voices from music.
+- Transcription with Whisper models
+- Translation and dubbing in 100+ languages
+- Voice separation with Demucs
+> Best for: creators localising videos into other languages.
+
+@microsoft/FreeHand
+FreeHand is a minimal agent harness from Microsoft. It gives a frontier model a short runtime description and a single terminal tool, and lets the AI plan its own work.
+- One bash tool, minimal scaffolding
+- Part of Microsoft's AgentOpt research series
+- Shows how capable models are with little help
+> Best for: researchers and developers studying agent design.
+
+@Pumpkin-MC/Pumpkin
+Pumpkin is a fast, lightweight Minecraft server written entirely in Rust. It focuses on performance while following the core mechanics of the game.
+- High performance and low resource use
+- Java and Bedrock protocol support
+- Easy TOML configuration and Docker image
+> Best for: server owners who want a faster Minecraft server.
+
+@patch-gg/pixelfx
+PixelFX is a library of 244 pixel art effects and animations, each written as a small piece of code. It also ships a Claude Code skill to create new effects on request.
+- Fire, explosions, magic, weather and UI effects
+- Recolour and mirror effects live
+- Agent skill to generate custom effects
+> Best for: indie game developers working with pixel art.
+
+@vercel-labs/portless
+Portless gives local development servers stable, named .localhost URLs instead of port numbers. Your bookmarks and test scripts keep working even when an app changes ports.
+- Named URLs like myapp.localhost
+- Automatic port assignment
+- Local reverse proxy by hostname
+> Best for: developers running several projects locally.
+
+@RoutineMiku/apkstart
+APKStart lets you install an Android app on Windows by double-clicking its APK file. The app then opens in its own window, like a normal desktop program.
+- Double-click APKs to install
+- Apps run in their own windows
+- Interface in many languages
+> Best for: Windows users who want to run Android apps easily.
+
+@cloudflare/quiche
+quiche is Cloudflare's implementation of the QUIC transport protocol and HTTP/3. It provides a low-level API that powers HTTP/3 in many products.
+- QUIC and HTTP/3 as specified by the IETF
+- Written in Rust
+- Used in production at Cloudflare
+> Best for: network engineers and developers building HTTP/3 software.
+
+@viarotel-org/escrcpy
+Escrcpy is a graphical app built on scrcpy to display and control your Android phone from your computer. It adds a friendly interface for wireless connection, recording and managing several devices.
+- Mirror and control Android from PC
+- Wireless connection and screen recording
+- Multiple devices at once
+> Best for: developers, testers and anyone who uses their phone from the PC.
+
+@zyronon/TypeWords
+TypeWords helps you learn English vocabulary by typing words and sentences. Built-in word lists cover exams such as IELTS, TOEFL, GRE and SAT.
+- Typing practice for vocabulary and articles
+- Exam word lists built in
+- Smart review for memorisation
+> Best for: English learners preparing for exams.
+
+@doorlessai/stickman-video-director
+Stickman Video Director is an agent skill that turns any script into an animated stickman video for YouTube and TikTok. It also produces a matching thumbnail, to help faceless channels publish more.
+- Script to stickman animation automatically
+- Matching 16:9 thumbnail
+- Works with Claude Code and other agents
+> Best for: faceless YouTube and TikTok creators.
+
+@storytold/vectorcraft
+VectorCraft is an open-source vector illustration app built in pure Rust, an alternative to Adobe Illustrator. It offers familiar tools like the Pen and Direct Selection with fast, multithreaded rendering.
+- Familiar Illustrator-like tools and shortcuts
+- Fast SIMD rendering
+- SVG import and export
+> Best for: designers looking for a free vector editor.
+
+@Jakeschincariol/replica-skill
+Replica is a set of eleven Claude skills that clone an app: one reverse-engineers it, one rebuilds it, one tests it, and others fix what its users complain about. It is free and MIT-licensed.
+- Analyse and rebuild an existing app
+- Automated testing of the clone
+- Improves on user complaints
+> Best for: indie hackers validating app ideas quickly.
+
+@SnailSploit/Claude-Red
+Claude-Red is a curated library of offensive security skills for Claude. Each skill is a SKILL.md file that prepares Claude to assist with authorised red-team and penetration-testing work.
+- Drop-in skills for the Claude Skills system
+- Covers common red-team techniques
+- Context-aware guidance
+> Best for: professional penetration testers working on authorised engagements.
+
+@trycompai/crm
+This open-source CRM is agent-first: AI does the research and data entry instead of a human filling forms. It focuses on finding out what is true about your contacts and deals.
+- AI agents research leads and accounts
+- Automatic data entry
+- Open source and self-hostable
+> Best for: small sales teams who hate updating their CRM.
+
+@getagentseal/codeburn
+CodeBurn tracks the token usage and cost of AI coding tools locally, across dozens of tools like Claude Code, Codex and Cursor. It breaks your spending down by project, model and task.
+- Cost per project, model and task
+- Supports 37+ AI coding tools
+- Runs locally on your machine
+> Best for: developers who want to understand and reduce their AI bills.
+
+@anomalyco/rune
+Rune is a native, GPU-rendered UI framework written in Rust for desktop, mobile and the web. Every app can run headless, so an AI agent can render screenshots and drive the interface with scripted input.
+- Own renderer, text and layout engine
+- macOS, Windows, Linux, iOS, Android and web
+- Headless mode for agents and tests
+> Best for: Rust developers building cross-platform apps.
+
+@cloudflare/cloudflare-os
+Cloudflare OS is an "operating system" for AI productivity developed inside Cloudflare and used daily by much of its workforce. It is a workspace for creating documents, building apps and running agents.
+- Docs, apps and agents in one workspace
+- Proven inside a large company
+- Open source
+> Best for: teams who want an internal AI workspace.
+
+@AgriciDaniel/claude-ads
+Paid Ads (formerly Claude Ads) is a free plugin for Claude Code and Codex that audits paid advertising. Give it your ad account exports and it finds waste, checks budgets and scores Google and Meta campaigns.
+- Audits across 12 ad platforms
+- Waste, budget and MER diagnostics
+- Clear, prioritised recommendations
+> Best for: marketers and agencies managing ad spend.
+
+@moonshine-ai/moonshine
+Moonshine Voice is an open-source toolkit for real-time voice agents. Its speech-to-text and text-to-speech models run on-device with very low latency, with no account or API key needed.
+- Fast on-device speech recognition
+- Text-to-speech and intent recognition
+- Private, no cloud required
+> Best for: developers building voice assistants and apps.
+
+@miqdadbadjuber/anti-slop
+anti-slop is a rulebook your AI coding agent reads when it writes UI, web pages, copy or code comments. It filters out generic "AI-looking" results without imposing a particular style.
+- Stops generic UI, text and code patterns
+- Not a style guide: keeps your direction
+- Works with most coding agents
+> Best for: developers who want AI output that feels human-made.

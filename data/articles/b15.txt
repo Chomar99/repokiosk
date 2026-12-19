@@ -1,0 +1,251 @@
+@saragordic/window-sweaters
+Window Sweaters is a playful Mac app that wraps your windows in knitted borders. Colours are inspired by your favourite apps, for a cosier desktop.
+- Knitted borders around app windows
+- Colour themes per app
+- Menu bar controls
+> Best for: Mac users who want a fun, personal desktop.
+
+@OpenTodoApp/OpenTodo
+OpenTodo is a free, open-source to-do app you run on your own server or have hosted for you. It works offline on phone and computer, shares lists with family or team, and keeps your data with you.
+- Lists, kanban and GTD workflows
+- End-to-end encryption and CalDAV
+- Offline-first apps
+> Best for: people who want a private Todoist alternative.
+
+@JayWebtech/autoshorts
+AutoShorts is a local-first desktop app that turns long videos or podcasts into vertical short clips. AI ranks the moments most likely to perform well.
+- 9:16 clip candidates from long content
+- AI viral-moment ranking
+- Runs locally
+> Best for: podcasters and creators repurposing content.
+
+@autonomous-ai/openharness
+OpenHarness is a command center for all your coding agents across all your machines: Claude Code at work, Codex at home and other agents in the cloud. It supports more than a dozen agents with a fast interface.
+- One dashboard for many agents
+- Local and remote machines
+- Very responsive UI
+> Best for: developers juggling agents on several computers.
+
+@armanlife/arman-vpn-client
+Arman VPN is an unofficial, independent open-source VPN client for Android, Windows, macOS and Linux that connects to Firefox VPN infrastructure. It is not made or endorsed by Mozilla.
+- Clients for four platforms
+- MASQUE-based connection
+- Independent, unofficial project
+> Best for: users exploring VPN clients (check the provider's terms first).
+
+@scrolltide/ai-studio-skill
+AI Studio Skill is a free Claude skill for websites that react when you scroll. Instead of stacked sections that fade in, you get parallax, scroll-driven films and paths that draw themselves.
+- Scroll-driven animations
+- Parallax and self-drawing paths
+- Plans the page's key scroll moments
+> Best for: designers and founders building memorable landing pages.
+
+@wotschofsky/domain-digger
+Domain Digger is a full domain analysis toolkit. Look up DNS records, WHOIS data, IP details, SSL certificates and subdomains for any domain in a few clicks.
+- Comprehensive DNS lookup
+- WHOIS, IP geolocation and certificates
+- Subdomain discovery
+> Best for: web developers, sysadmins and OSINT researchers.
+
+@respanai/respan-gateway
+Respan Gateway is an open-source AI gateway in a single Rust binary. It sits between your code and every AI API, including chat, realtime voice and images, from OpenAI, Anthropic, Gemini and others.
+- One endpoint for all AI vendors
+- Fast Rust binary
+- Chat, voice and image APIs
+> Best for: teams standardising access to AI providers.
+
+@tintinweb/pi-subagents
+pi-subagents is an extension for the Pi coding agent that adds Claude Code-style sub-agents and parallel workflows. You can spawn specialised agents that run in isolated sessions.
+- Autonomous sub-agents
+- Parallel workflow orchestration
+- Isolated sessions
+> Best for: Pi users handling complex tasks.
+
+@Katzca/AutoSocial
+AutoSocial Studio is a local, multi-account dashboard to schedule and post short videos to TikTok, Instagram and YouTube. It is aimed at indie hackers and creators running several accounts.
+- Multi-account scheduling
+- TikTok, Instagram and YouTube
+- Runs locally
+> Best for: creators posting the same videos on many platforms.
+
+@anomalyco/browse
+browse lets your AI agents use your real browser, with your tabs, logins and extensions. A small native MCP server and a Chromium extension connect it to OpenCode, Claude Code, Codex, Cursor and more.
+- Uses your real browser session
+- Small native MCP server
+- Works with any MCP client
+> Best for: developers who want agents to act on logged-in websites.
+
+@petergyang/human-review
+Human Review lets you edit HTML and Markdown files visually and leave comments like in a Google Doc, then send all your feedback to your AI agent at once.
+- Visual editing of HTML and Markdown
+- Google Doc-style comments
+- One-click feedback to your agent
+> Best for: people reviewing documents written by AI.
+
+@cutetailbud/ff-ruyijs
+ff-ruyijs is a minimalist headless browser built for AI-driven automation. It runs any site's JavaScript from Python using the real Firefox engine.
+- Real Firefox engine
+- Simple Python API
+- Lightweight automation
+> Best for: Python developers automating web tasks.
+
+@fizzyedit/fizzy
+Fizzy is a cross-platform, modular pixel art editor and plugin framework written in Zig. It supports sprites and animation for game development.
+- Pixel art and animation editing
+- Plugin framework
+- Fast native app in Zig
+> Best for: indie game developers and pixel artists.
+
+@Ryder-Sun/Meldwork
+Meldwork is a local workspace where your existing AI agents collaborate. They share context, discuss approaches, do the work and check each other's results, with scoped permissions and human sign-off.
+- Multi-agent collaboration space
+- Scoped permissions
+- Human approval at key points
+> Best for: teams who want agents to work together safely.
+
+@blixvip/NullMotion
+NullMotion shows how a finished motion-graphics ad was built, draft by draft and frame by frame. The final film plays on top with the drafts underneath, and you can export the breakdown as an MP4.
+- Side-by-side drafts and final film
+- Frame-by-frame breakdown
+- Export as MP4
+> Best for: motion designers sharing their process.
+
+@DayuanJiang/PecoFence
+PecoFence is a free alternative to Stardock Fences for Windows. It organises your desktop into glass panels, lets you switch projects with tabs and can be configured by your AI agent.
+- Desktop zones and panels
+- Tabs for different projects
+- Fast, written in Rust
+> Best for: Windows users with cluttered desktops.
+
+@H-mmer/pentest-agents
+Pentest Agents is an autonomous bug bounty framework for Claude Code and other AI coding tools, with about 50 agents, commands, CLI tools and MCP servers. It is meant for authorised programmes.
+- ~50 specialised agents
+- Commands, tools and MCP servers
+- Works with 7 coding tools
+> Best for: bug bounty hunters working within programme rules.
+
+@ClaudioDrews/memory-os
+Memory OS is a seven-layer, fully local persistent memory system for Hermes Agent. It injects relevant context automatically and stores structured facts with trust scores.
+- Seven memory layers
+- Automatic context injection
+- Local and provider-agnostic
+> Best for: Hermes Agent users who want long-term memory.
+
+@ShyVortex/dlss-unlocked
+DLSS Unlocked enables DLSS frame generation, multi-frame generation and neural rendering features on more NVIDIA RTX and Intel Arc cards in DirectX 12 games.
+- Frame generation on older RTX cards
+- Supports several upscaling technologies
+- DirectX 12 games
+> Best for: PC gamers who want more performance from their GPU.
+
+@agentverse-os/AgentVerse-OS
+AgentVerse OS turns one server into a personal cloud with a browser desktop for you and your AI agents. You use it from any device through the browser.
+- Personal cloud on one server
+- Browser-based desktop
+- Built for AI agent workflows
+> Best for: developers who want a private cloud workspace.
+
+@raroque/boop-agent
+Boop Agent turns iMessage into a personal AI agent powered by your Claude Code or Codex subscription, without needing an API key.
+- Chat with your agent in iMessage
+- Uses your existing subscription
+- Personal tasks from your phone
+> Best for: Apple users who want an assistant in their messages.
+
+@renezander030/capcut-cli
+capcut-cli is an unofficial command-line tool to create and edit CapCut and JianYing projects from the terminal or an AI agent. The result opens in CapCut with every track still editable.
+- Edit subtitles, timing and speed
+- Templates and automation
+- Works directly on local drafts
+> Best for: creators automating CapCut editing.
+
+@realZachi/pg-jev
+pg-jev is a PostgreSQL extension that lets you filter, rank and classify rows with plain-language conditions. A small model judges each row against what you write.
+- Natural-language WHERE conditions
+- Classification and ranking in SQL
+- Runs inside Postgres
+> Best for: developers and analysts working with text data.
+
+@deepfounder-ai/desigma
+Desigma is an independent, local-first design tool written in Rust and a free alternative to Figma. It offers frames, auto layout, components, prototyping, collaboration and motion.
+- Auto layout, components and variants
+- Prototyping and keyframe motion
+- Works offline
+> Best for: designers who want a fast, free Figma alternative.
+
+@danielravina/stemkit
+StemKit splits any YouTube song into stems such as vocals, drums, bass, guitar and piano, right on your machine. You then play the result like a mini audio workstation.
+- AI stem separation
+- Search YouTube or paste a link
+- Mini DAW-style playback
+> Best for: musicians practising or remixing songs.
+
+@NarYuki/Dextop
+Dextop is an open-source Android app that creates a virtual display and a desktop-like workspace on your smartphone, similar to Samsung DeX.
+- Desktop mode on any Android phone
+- Virtual external display
+- Built-in privileged runtime
+> Best for: Android users who want a PC-like experience.
+
+@kalkman-code/beamer
+Beamer lets you use one keyboard and mouse across Macs, Windows PCs and Linux machines on the same network. Push the pointer off the screen edge and it continues on the other computer.
+- Software KVM over the network
+- Clipboard sync
+- Works in both directions
+> Best for: people with several computers on one desk.
+
+@awlevin/typesafe-computer-use
+typesafe-computer-use drives your Mac toward a goal you type in plain English for about $0.0002 per step. It reads the screen deterministically and uses a small model only for decisions.
+- Very low cost per action
+- Deterministic screen reading with OCR
+- Plain-English goals
+> Best for: developers experimenting with cheap Mac automation.
+
+@BareBrowser/bare-browser
+Bare is a de-Googled Chromium browser for Android. It removes Google sign-in, telemetry and AI features and supports desktop extensions.
+- No Google sign-in or telemetry
+- Desktop extension support
+- Gesture tab switching
+> Best for: privacy-focused Android users.
+
+@chrisgreg/boop
+Boop is a tiny, self-hosted notification inbox for developers. When something happens in one of your apps, it pings your phone, using one Go binary and one SQLite file.
+- Simple push notifications from your apps
+- One binary, one database
+- Docker-friendly
+> Best for: indie developers monitoring their apps.
+
+@chasmlol/SkyCraft
+SkyCraft is a mod that lets you play Skyrim as a Minecraft player, with Minecraft movement, inventory, HUD and the ability to place and break blocks in Skyrim's world.
+- Minecraft physics and inventory in Skyrim
+- Place and break blocks
+- Fight Skyrim's NPCs Minecraft-style
+> Best for: gamers who love both Skyrim and Minecraft.
+
+@codingstella/Lightswind-UI-Library
+Lightswind UI is a library of animated React components, blocks and templates for Tailwind CSS. It includes an MCP server so AI assistants can add components to your project.
+- Hundreds of animated components
+- Production-ready blocks and templates
+- MCP server for AI assistants
+> Best for: React developers building animated interfaces.
+
+@Anionex/agent-vision-toolkit
+Agent Vision Toolkit gives text-only AI models the ability to understand images and screenshots. It offers image Q&A, long-screenshot OCR, UI restoration from images and GUI automation.
+- Vision for text-only models
+- OCR and UI reconstruction
+- Works with Claude Code, Codex and DeepSeek
+> Best for: developers using models without native vision.
+
+@rerun-build/rerun
+Rerun offers self-hostable AI coworkers that run your work for you. They use your tools, work on a schedule, remember context and check with you before anything important.
+- Coworkers with memory and skills
+- Scheduled work and approvals
+- Thousands of app integrations
+> Best for: small teams automating recurring work.
+
+@cloud-in-a-bottle/cloud-in-a-bottle
+Cloud in a Bottle lets you deploy, use and share web apps on a server you control, without fighting infrastructure. It aims to give everyone their own personal cloud.
+- Simple app deployment
+- Share apps with others
+- Runs on your own home server
+> Best for: non-experts who want to self-host web apps.

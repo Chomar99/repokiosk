@@ -1,0 +1,251 @@
+@FluentRead/FluentRead
+FluentRead is an open-source, privacy-first browser extension for reading and translating the web. It shows translations next to the original text, which makes it great for reading foreign pages and learning languages.
+- Side-by-side bilingual translation
+- Works with many translation engines and AI models
+- Language-learning features
+> Best for: readers and language learners browsing foreign websites.
+
+@spinabot/brigade
+Brigade runs a crew of AI agents with shared memory, built to enterprise standards but open to everyone. It is designed as an ecosystem with thin clients and a resilient agent runtime.
+- Multiple agents sharing one memory
+- Terminal UI and remote connections
+- Resilient, turn-by-turn execution
+> Best for: developers and teams running persistent agent crews.
+
+@MoonshotAI/kimi-cli
+Kimi CLI was Moonshot AI's Python coding agent for the terminal, powered by the Kimi models. It is now archived and replaced by the newer Kimi Code CLI from the same team.
+- Terminal AI agent for coding tasks
+- Built for Kimi models
+- Archived: use Kimi Code CLI instead
+> Best for: users of Kimi models looking at the history of the tool.
+
+@averygan/reclip
+ReClip is a self-hosted, open-source video and audio downloader with a clean web interface. Paste links from YouTube, TikTok, Instagram, X and over 1,000 other sites, then download as MP4 or MP3.
+- Simple web UI for any device
+- MP4 video or MP3 audio
+- Self-hosted on your server
+> Best for: households that want one private downloader for everyone.
+
+@superdesigndev/treg
+treg is like OpenRouter, but for agent tools instead of models. Your agent uses one base URL and one token to reach thousands of API endpoints from many providers, such as SEO, search and data services.
+- One key for thousands of tool endpoints
+- Curated catalogue across providers
+- Teams can register their own tools
+> Best for: developers giving agents access to many APIs without key juggling.
+
+@tradermonty/claude-trading-skills
+Claude Trading Skills is a toolkit of Claude skills for busy individual investors. It focuses on long-term investing, ETFs and dividend stocks, with disciplined swing trading as a side strategy.
+- Market analysis and chart reading
+- Economic calendars and stock screeners
+- Structured workflows for investors
+> Best for: individual investors organising their research (not financial advice).
+
+@aws/aws-emulator
+AWS Emulator is an official local emulator of the AWS APIs. Your code talks to the emulator instead of AWS, so you can test on your machine or in CI without an AWS account or costs.
+- Local AWS API emulation
+- No AWS account needed
+- Ideal for CI pipelines
+> Best for: developers testing AWS applications locally.
+
+@Edge0-AI/Edge0
+Edge0 runs very large AI models on laptops and phones by streaming model weights from the SSD instead of loading them all into memory. One program supports macOS, iOS, Android, Linux and Windows.
+- Huge mixture-of-experts models on small devices
+- Weight streaming from storage
+- Cross-platform app
+> Best for: enthusiasts who want big models without a big GPU.
+
+@zortos293/Lichii
+Lichii is an open-source, very experimental Nintendo Switch 2 emulator. The project runs a compatibility website and only distributes downloads through its GitHub releases.
+- Early-stage Switch 2 emulation
+- Community compatibility reports
+- Official downloads only on GitHub
+> Best for: emulation developers and enthusiasts following progress.
+
+@OpenPipe/ART
+ART (Agent Reinforcement Trainer) trains multi-step AI agents with reinforcement learning on real tasks. It helps small open models become reliable at specific jobs.
+- GRPO reinforcement learning for agents
+- LoRA training on models like Qwen
+- Works with serverless training services
+> Best for: AI engineers improving agents beyond prompting.
+
+@DeanChensj/jiangshan-map
+Jiangshan Map is an interactive historical atlas of China from 403 BCE to the present. Scrub through time to see dynasties, trace ancient cities and explore places from classical poetry.
+- Timeline across 2,400 years
+- Ancient cities mapped to today's geography
+- English, Chinese and Japanese versions
+> Best for: history lovers, students and teachers.
+
+@jaredpalmer/kev
+Kev is a family of small decision models you can train and run yourself, built on Qwen. They make fast, typed decisions such as choices and scores, and you can use the pretrained weights or train your own.
+- Small, fast decision models
+- Pretrained weights or custom training
+- Simple API
+> Best for: developers adding cheap classification to apps and agents.
+
+@Fei-Craft/DS-Bot
+DS Bot turns DeepSeek Harness into a team of long-lived bots that you create and talk to. Bots can message each other and join group chats, as a desktop app or a DSH plugin.
+- Persistent bots with their own roles
+- Bot-to-bot messages and group chats
+- Desktop app or plugin
+> Best for: DeepSeek users experimenting with multi-agent teams.
+
+@HarnessMD/munder-difflin
+Munder Difflin lets you run a whole "office" of AI agents on your own computer using the subscriptions you already pay for. Each agent runs the real CLI, like Claude Code or Codex, signed in with your account.
+- Works with Claude, ChatGPT, Grok, Gemini and more
+- Agents collaborate as a team
+- Free and open source
+> Best for: developers who want a multi-agent team without extra API costs.
+
+@LNPANDY/NX2Apple
+NX2Apple is a Mac or Windows app that converts your own Switch games so you can play them on iPhone and iPad. It is not an emulator: a few clicks handle the whole build, with no terminal.
+- One-click build process
+- Several engines to choose from
+- Runs without JIT on iOS
+> Best for: gamers who want to play games they own on Apple devices.
+
+@abue-ammar/tinycast
+TinyCast is a fast, lightweight, native launcher for macOS built with SwiftUI and AppKit. It has no dependencies, no Electron and no telemetry.
+- Quick app launching and search
+- Clipboard manager
+- Native and privacy-friendly
+> Best for: Mac users who want a light Spotlight or Raycast alternative.
+
+@antiwork/gumroad
+This is the source code of Gumroad, the e-commerce platform that lets creators sell products directly to their audience. It is now open source, so you can study it or run your own digital product store.
+- Full creator storefront and checkout
+- Digital products, memberships and courses
+- Production code of a real company
+> Best for: developers building marketplaces and creators curious about the platform.
+
+@Companion-Inc/feynman
+Feynman is an open-source AI research agent that turns a question into a cited brief. It runs literature reviews and deep research, and saves drafts with sources you can verify.
+- Literature review from arXiv and the web
+- Cited, provenance-tracked outputs
+- Works with local models and editors
+> Best for: researchers and students who need sourced answers.
+
+@thtbee/nectarlink
+NectarLink connects your Android phone and your computer: notifications, messages, calls, clipboard, files and photos, all end-to-end encrypted. It works with Windows, Linux and Mac.
+- Notifications and SMS on your PC
+- File and clipboard sharing
+- Screen mirroring and phone apps in windows
+> Best for: Android users who want a free Phone Link alternative.
+
+@rehan-remade/universal-modder
+Universal Modder gives AI coding agents the skills and knowledge to build mods for almost any PC game you own. The agent identifies the engine, reads the code and creates the mod, including art, 3D and sound.
+- Detects game engines and modding routes
+- Generates code, art and audio for mods
+- Examples for popular games
+> Best for: gamers who want custom mods without deep modding skills.
+
+@huami1314/GestaltX
+GestaltX is a MobileGestalt editor for iPhone and iPad. It lets you change settings such as the region code, apply device presets and make backups, for example to try features limited to certain regions.
+- Region code editing
+- Device presets
+- Backup and restore
+> Best for: advanced iOS users comfortable with system tweaks.
+
+@kaankiziltug/logo-design-skill
+Logo Design Skill turns Claude, Gemini CLI, Codex or Cursor into a disciplined identity designer. It covers the whole process, from the brief and concepts to clean SVG logos.
+- Discovery, briefs and concept exploration
+- Design principles and SVG craft
+- Works with any Agent Skills host
+> Best for: founders and designers creating brand marks with AI.
+
+@microsoft/TokenEconomizer
+TokenEconomizer is a Microsoft research project that cuts the cost of coding agents by learning from their past runs. On SWE-Bench tasks it lowered average costs by about 18 to 31 percent.
+- Experience-driven cost control
+- Works with Claude Code and Codex
+- No changes to the model needed
+> Best for: teams spending a lot on AI coding agents.
+
+@coworkinc/mailflare
+Mailflare is a self-hosted alternative to Google Workspace that you deploy to Cloudflare, Vercel or Docker. It includes email on your own domain, calendar, drive, booking and calls, with built-in AI agents.
+- Email with custom domains
+- Calendar, Drive, booking and calls
+- AI agents and skills to add features
+> Best for: small businesses that want their own workspace.
+
+@4lwayz/portwatch-vi
+PortWatch VI is a static website that tracks community efforts to get GTA VI running on PC through recompilation and emulation. Each effort is scored on one scale and the data refreshes every few hours.
+- Tracker of community porting projects
+- Single scoring ladder for progress
+- Automatic data refresh
+> Best for: gamers following the GTA VI on PC story.
+
+@CoreBunch/Instatic
+Instatic is an open-source visual CMS that you host yourself, an alternative to Webflow, Framer and WordPress. Version 1.0 is stable and ready for production.
+- Visual page builder
+- Brand colour scales and design system
+- Self-hosted static output
+> Best for: designers and agencies building client websites.
+
+@vercel-labs/ui
+Vercel's UI library provides tested interface behaviours, like keyboard navigation, focus, selection, popups and drag and drop, for coding agents. Adapters exist for React, Vue, Svelte, Solid, Angular and Web Components.
+- Accessible behaviours with correct ARIA
+- Framework adapters
+- Designed for AI agents building UIs
+> Best for: front-end developers who want accessible components by default.
+
+@qybaihe/bla
+bla is a defensive MCP server and CLI that protects your code, whether JavaScript, Python or binaries, from being analysed by large language models. It helps developers guard their intellectual property.
+- Protection for JS, Python and binaries
+- MCP server and command-line tool
+- Focused on AI-driven code analysis
+> Best for: developers who want to protect proprietary code.
+
+@kushagrasinghx/BitChord
+BitChord is an unofficial YouTube Music client for Android with a clean design inspired by Apple Music. It is not affiliated with YouTube or Google.
+- Search and browse YouTube Music
+- Apple Music-style interface
+- Signed APK releases
+> Best for: Android users who want a nicer music player interface.
+
+@alphaXiv/OpenResearch
+OpenResearch from alphaXiv turns your coding agents into research agents. Whether you want a research copilot or a fully automated research loop, it helps you find, read and analyse papers.
+- Research agents built on coding agents
+- Copilot and autoresearch modes
+- Available in many languages
+> Best for: researchers and students working with scientific papers.
+
+@agegr/pi-web
+Pi Web is a local browser dashboard for the Pi coding agent. It uses the same configuration and sessions as Pi, so you can browse and resume conversations, run turns and inspect files from a browser.
+- Browse and resume Pi sessions
+- Configure models and resources
+- Inspect project files
+> Best for: Pi users who prefer a web interface.
+
+@mornyeapp/Mornye
+Mornye is a music app built with Flutter and Rust to manage and play a high-quality personal library, with no ads. It supports lossless formats and smart features like AutoMix.
+- Lossless playback (FLAC and more)
+- AutoMix with beat detection
+- Home screen widgets on Android and iOS
+> Best for: music lovers with their own audio collection.
+
+@haydenschmitty/floorplan
+Floorplan lets Claude or Codex read your codebase and draw an interactive map of it. Every part, file and web request gets a plain-English name, and every connection is shown.
+- Interactive architecture diagram
+- Plain-English names for every component
+- Works as a Claude Code plugin
+> Best for: developers onboarding onto unfamiliar code.
+
+@homeassistant-ai/ha-mcp
+ha-mcp is an MCP server that lets Claude, ChatGPT and other AI assistants configure and automate Home Assistant. You can ask in plain language for new automations, dashboards or device changes.
+- Natural-language control of Home Assistant
+- Create and edit automations
+- Works with many AI assistants
+> Best for: smart-home owners who want an AI helper.
+
+@HKUDS/Game-Anything
+Game-Anything turns any topic you want to learn into an interactive browser game with AI. Ask your assistant for a game about a subject and play it right away.
+- Learning games generated on demand
+- Runs in the browser
+- Many example scenarios
+> Best for: teachers, students and self-learners.
+
+@BuilderIO/agent-native
+Agent-Native from Builder.io is an open-source framework and store of apps driven by AI agents. You pick an app and customise it by telling your agent what to change or by installing community mods.
+- Store of free, open-source apps
+- Customise apps by talking to your agent
+- Community mods
+> Best for: makers who want software they can reshape with AI.

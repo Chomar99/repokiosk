@@ -1,0 +1,287 @@
+@codecrafters-io/build-your-own-x
+~ Lerne Programmieren, indem du deine Lieblingstechnologien von Grund auf nachbaust: Git, Redis, Docker und mehr.
+Build Your Own X gehört zu den GitHub-Repositorys mit den meisten Sternen: eine Sammlung von Schritt-für-Schritt-Tutorials, die zeigen, wie man bekannte Technologien von Grund auf nachbaut. Statt Tools nur zu benutzen, verstehst du ihr Innenleben, indem du deine eigene Version baust.
+- Anleitungen für Git, Docker, Redis, Datenbanken, Webserver, Blockchains, Spiele und mehr
+- Tutorials in vielen Sprachen: C, Python, Go, Rust, JavaScript und weitere
+- Nach Technologie sortiert, damit du ein Projekt auf deinem Niveau findest
+> Entwickler, die durch Praxis lernen und ihre täglichen Werkzeuge wirklich verstehen wollen.
+
+@public-apis/public-apis
+~ Riesige gemeinschaftliche Liste kostenloser öffentlicher APIs für deine Projekte.
+Public APIs ist ein riesiges, von der Community gepflegtes Verzeichnis kostenloser APIs für deine Apps. Jeder Eintrag zeigt, ob ein Schlüssel nötig ist und ob HTTPS und CORS unterstützt werden, sodass du in Sekunden auswählen kannst.
+- Hunderte Kategorien: Wetter, Finanzen, Spiele, offene Daten, KI und mehr
+- Filter für Authentifizierung, HTTPS und CORS
+- Eine Liste von APIs, die ganz ohne Schlüssel oder Anmeldung funktionieren
+> Entwickler, Studierende und Hackathon-Teams, die Datenquellen für ein Projekt suchen.
+
+@morluto/rea
+~ Dein KI-Agent zerlegt jede App und erklärt, wie sie funktioniert.
+REA gibt deinem KI-Coding-Agenten die Fähigkeit, jede App, jedes Spiel oder jede Website auf deinem Computer zu untersuchen und zu erklären, wie eine Funktion wirklich arbeitet, bis hinunter zur Binärebene. Du stellst eine Frage, und REA sammelt die Belege mit Reverse-Engineering-Tools wie Ghidra und Hopper.
+- Funktioniert als Skill für Agenten wie Claude Code
+- Untersucht native Apps, Android-Apps, Spiele und Websites
+- Dein Agent liest den echten Code und erklärt ihn oder baut die Funktion nach
+> Neugierige Entwickler und Sicherheitsforscher, die verstehen wollen, wie Software gebaut ist.
+
+@freeCodeCamp/freeCodeCamp
+~ Der Open-Source-Lehrplan von freeCodeCamp, um kostenlos Programmieren zu lernen.
+freeCodeCamp ist der Quellcode und Lehrplan hinter freeCodeCamp.org, einer gemeinnützigen Lernplattform, die über 100.000 Menschen zu ihrem ersten Job als Entwickler verholfen hat. Alle Kurse und Zertifikate sind komplett kostenlos.
+- Lernpfade für Full-Stack-Webentwicklung, Python, Data Science und Machine Learning
+- Interaktive Lektionen im Browser mit Projekten und Zertifikaten
+- Große, freundliche Community mit Hilfeforum
+> Einsteiger und Quereinsteiger, die kostenlos programmieren lernen wollen.
+
+@EbookFoundation/free-programming-books
+~ Tausende kostenlose Programmierbücher in vielen Sprachen.
+Free Programming Books ist eine riesige Liste legal kostenloser Bücher, Kurse, Podcasts und interaktiver Tutorials zum Programmieren, gepflegt von der Free Ebook Foundation. Sie ist in Dutzenden Sprachen verfügbar, auch auf Deutsch.
+- Bücher nach Programmiersprache und Thema sortiert
+- Kostenlose Kurse, Spickzettel, Podcasts und Code-Spielwiesen
+- Eine durchsuchbare Website-Version der gesamten Liste
+> Alle, die eine neue Sprache oder ein neues Thema lernen wollen, ohne Bücher zu kaufen.
+
+@donnemartin/system-design-primer
+~ Lerne, große Systeme zu entwerfen, und bereite dich auf System-Design-Interviews vor.
+The System Design Primer bringt dir bei, Systeme im großen Maßstab zu entwerfen. Er erklärt die Bausteine moderner Backends und ist eine der besten kostenlosen Ressourcen zur Vorbereitung auf System-Design-Interviews.
+- Skalierung, Load Balancing, Caching, Replikation und Partitionierung
+- Echte Interviewfragen mit Musterlösungen und Diagrammen
+- Anki-Karteikarten zum Einprägen der Kernkonzepte
+> Softwareentwickler, die sich auf Interviews bei großen Tech-Firmen vorbereiten.
+
+@nilbuild/developer-roadmap
+~ Interaktive Roadmaps und Guides für deine Karriere als Entwickler.
+Developer Roadmap (roadmap.sh) bietet interaktive Roadmaps aus der Community, die zeigen, was du lernen musst, um Frontend-, Backend-, DevOps- oder Full-Stack-Entwickler zu werden. Klick auf ein Thema, um mehr zu lesen und Ressourcen zu finden.
+- Roadmaps für Frontend, Backend, DevOps, DevSecOps, KI, Daten und mehr
+- Einsteigerversionen der wichtigsten Roadmaps
+- Guides, Artikel und Best-Practice-Checklisten
+> Einsteiger, die nicht wissen, was sie als Nächstes lernen sollen, und Entwickler, die ihre Karriere planen.
+
+@affaan-m/ECC
+~ Performance-System für Coding-Agenten: Skills, Gedächtnis, Sicherheit und recherchebasierte Workflows.
+ECC ist ein Performance-System für Coding-Agenten: Es ergänzt Tools wie Claude Code, Codex und Kimi Code um Skills, Gedächtnis, Sicherheitsprüfungen und recherchebasierte Workflows. Eine geführte, manifestbasierte Installation richtet alles einheitlich für deine Agenten ein.
+- Gemeinsamer Gedächtnisspeicher und Planprüfung im Browser
+- Sicherheitsscans mit dem Paket AgentShield
+- Funktioniert mit Claude Code, Codex, Kimi Code und Antigravity
+> Entwickler, die täglich KI-Agenten nutzen und sie schneller und sicherer machen wollen.
+
+@firecrawl/firecrawl
+~ Verwandelt jede Website in saubere, LLM-taugliche Daten für deine KI-Agenten.
+Firecrawl verbindet KI-Agenten mit dem Web. Es sucht, scrapt und crawlt Websites und liefert sauberes Markdown oder strukturierte Daten, die ein Sprachmodell direkt nutzen kann, ohne Kampf mit HTML, JavaScript oder Bot-Sperren.
+- Suchen, scrapen, crawlen und mit Seiten interagieren über eine API
+- Liefert LLM-taugliches Markdown oder JSON
+- Agentenmodus für selbstständiges Datensammeln
+> Entwickler, die KI-Agenten, RAG-Pipelines oder Tools zur Datensammlung bauen.
+
+@yt-dlp/yt-dlp
+~ Funktionsreicher Kommandozeilen-Downloader für Video und Audio von Tausenden Seiten.
+yt-dlp ist das beliebteste Kommandozeilen-Tool, um Video und Audio von YouTube und Tausenden anderen Websites herunterzuladen. Es ist ein Fork von youtube-dl mit deutlich mehr Funktionen und viel aktiverer Entwicklung.
+- Unterstützt Tausende Seiten, Playlists und Kanäle
+- Wählt automatisch die beste Qualität, mit feiner Formatsteuerung
+- SponsorBlock-Integration zum Markieren oder Entfernen von Werbeabschnitten
+> Alle, die Videos speichern oder Audio für die Offline-Nutzung extrahieren wollen.
+
+@n8n-io/n8n
+~ Workflow-Automatisierung mit integrierter KI: visuelles Bauen trifft auf Code.
+n8n ist eine Plattform zur Workflow-Automatisierung und gilt oft als Open-Source-Alternative zu Zapier und Make. Du verbindest Apps visuell, fügst KI-Agenten hinzu und wechselst zu JavaScript oder Python, wenn du mehr Kontrolle brauchst.
+- Über 400 Integrationen und native KI-Agenten-Knoten
+- Funktioniert mit OpenAI, Anthropic, Google und Open-Source-Modellen
+- Kostenlos selbst hosten oder die Cloud-Version nutzen
+> Macher, Marketer und Entwickler, die wiederkehrende Arbeit automatisieren wollen.
+
+@microsoft/markitdown
+~ Wandelt PDFs, Office-Dokumente und andere Dateien für LLMs in Markdown um.
+MarkItDown ist ein kleines Python-Tool von Microsoft, das PDFs, Word, PowerPoint, Excel, Bilder und andere Dateien in Markdown umwandelt. Markdown verstehen Sprachmodelle am besten, daher ist es ein praktischer erster Schritt für KI-Pipelines.
+- Unterstützt PDF, DOCX, PPTX, XLSX, HTML, Bilder und Audio
+- Kommandozeilen-Tool und Python-Bibliothek
+- Optionale Erweiterungen, damit du nur installierst, was du brauchst
+> Entwickler, die Dokumente an LLMs übergeben oder RAG-Systeme bauen.
+
+@ollama/ollama
+~ Offene KI-Modelle wie Qwen, DeepSeek, Gemma und gpt-oss mit einem Befehl lokal ausführen.
+Ollama ist der einfachste Weg, große Sprachmodelle auf dem eigenen Computer auszuführen. Ein Befehl lädt offene Modelle wie Qwen, DeepSeek, Gemma oder gpt-oss herunter und startet sie, ganz ohne Cloud-Konto und ohne dass Daten deinen Rechner verlassen.
+- Einfache CLI und lokale REST-API
+- Große Bibliothek einsatzbereiter offener Modelle
+- Verbindet sich mit Claude Code, Codex, Open WebUI und anderen Tools
+> Alle, die private Offline-KI unter Windows, macOS oder Linux wollen.
+
+@Significant-Gravitas/AutoGPT
+~ Plattform zum Bauen und Betreiben autonomer KI-Agenten für Recherche, Content und Betrieb.
+AutoGPT war eines der ersten Projekte für autonome KI-Agenten und ist zu einer vollständigen Plattform zum Erstellen, Bereitstellen und Ausführen von Agenten gewachsen. Du beschreibst die Arbeit, und Agenten übernehmen Aufgaben in Recherche, Content, Vertrieb oder Betrieb.
+- Visueller Baukasten mit Blöcken und Verzweigungslogik
+- Marktplatz mit fertigen Agenten-Workflows
+- API und MCP-Server, um Agenten aus deinem eigenen Code zu starten
+> Teams und Macher, die ganze Geschäftsprozesse mit KI automatisieren wollen.
+
+@f/prompts.chat
+~ Früher Awesome ChatGPT Prompts: KI-Prompts teilen, entdecken und sammeln.
+Prompts.chat, früher Awesome ChatGPT Prompts, ist eine der bekanntesten Prompt-Sammlungen für KI-Chatmodelle. Die Prompts wurden für ChatGPT geschrieben, funktionieren aber auch mit Claude, Gemini und jedem modernen Assistenten.
+- Hunderte Community-Prompts, von „Agiere als Linux-Terminal“ bis zu Rollenspielen
+- Eine Website zum Stöbern, Teilen und Einreichen von Prompts
+- Bots und Bot-Teams zum Entdecken und Wiederverwenden
+> Alle, die bessere Antworten von KI-Assistenten wollen.
+
+@huggingface/transformers
+~ Die Referenzbibliothek für hochmoderne Machine-Learning-Modelle.
+Transformers von Hugging Face ist die Referenzbibliothek für moderne Machine-Learning-Modelle für Text, Bild, Audio und multimodale Aufgaben. Tausende vortrainierte Modelle lassen sich mit wenigen Zeilen Python laden und nutzen.
+- Pipelines für Textgenerierung, Übersetzung, Klassifizierung, Sprache und mehr
+- Inferenz und Training mit PyTorch
+- Mit Modellen chatten und sie über die Kommandozeile bereitstellen
+> KI-Entwickler und Forschende, die mit offenen Modellen arbeiten.
+
+@AUTOMATIC1111/stable-diffusion-webui
+~ Die klassische Weboberfläche zum Erzeugen von Bildern mit Stable Diffusion.
+Stable Diffusion WebUI von AUTOMATIC1111 ist die klassische Browser-Oberfläche, um mit Stable Diffusion Bilder auf der eigenen GPU zu erzeugen. Sie hat lokale KI-Bildgenerierung für Millionen Menschen zugänglich gemacht.
+- Text-zu-Bild und Bild-zu-Bild
+- Inpainting, Outpainting und Hochskalierung
+- Riesiges Ökosystem aus Erweiterungen und eigenen Modellen
+> Künstler und Hobbyisten, die kostenlos lokal KI-Bilder erstellen wollen.
+
+@langgenius/dify
+~ Agenten-Workflows und RAG-Pipelines auf einer gemeinsamen Plattform bauen.
+Dify ist eine Open-Source-Plattform, um KI-Apps und Agenten-Workflows mit einem visuellen Editor zu bauen. Du verbindest Modelle, Tools und Dokumente und veröffentlichst das Ergebnis als Web-App, Chatbot oder API.
+- Visueller Workflow-Editor mit RAG- und Agenten-Knoten
+- Funktioniert mit den meisten kommerziellen und Open-Source-Modellen
+- Ausführungsprotokolle, Token-Verbrauch und Tracing mit Langfuse oder Opik
+> Teams, die KI-Funktionen liefern wollen, ohne alles selbst zu bauen.
+
+@open-webui/open-webui
+~ Selbst gehostete ChatGPT-ähnliche Oberfläche für Ollama und OpenAI-kompatible Modelle.
+Open WebUI ist eine selbst gehostete Oberfläche im Stil von ChatGPT, die komplett offline läuft. Sie verbindet sich über Ollama mit lokalen Modellen oder mit jeder OpenAI-kompatiblen API und ergänzt Dokumente, Tools und Agenten.
+- Ausgereifte Chat-Oberfläche mit Mehrbenutzer-Unterstützung
+- Wissensdatenbanken und RAG über deine Dateien
+- MCP-Tools, Plugins und Agenten
+> Privatpersonen und Firmen, die ein privates ChatGPT auf dem eigenen Server wollen.
+
+@anthropics/claude-code
+~ Das agentische Coding-Tool von Anthropic, das in deinem Terminal lebt und deine Codebasis versteht.
+Claude Code ist das agentische Coding-Tool von Anthropic. Es lebt in deinem Terminal, versteht deine gesamte Codebasis und hilft dir, Funktionen zu schreiben, Fehler zu beheben, Code zu erklären und Git zu bedienen, alles in natürlicher Sprache.
+- Funktioniert im Terminal, in deiner IDE und auf GitHub
+- Bearbeitet Dateien, führt Befehle aus und erstellt Commits
+- Erweiterbar mit Skills, Plugins, Hooks und MCP-Servern
+> Entwickler, die einen KI-Pair-Programmer wollen, der in ihrem Projekt handeln kann.
+
+@Comfy-Org/ComfyUI
+~ Die leistungsstärkste knotenbasierte Oberfläche für Bild- und Video-Diffusionsmodelle.
+ComfyUI ist eine leistungsstarke knotenbasierte Oberfläche für KI-Bilder, Videos, Audio und 3D. Du baust Workflows, indem du Knoten verbindest, und hast so volle Kontrolle über jedes Modell und jeden Parameter.
+- Unterstützt Stable Diffusion, SDXL, Flux, Qwen Image, Video- und 3D-Modelle
+- Wiederverwendbare, teilbare Workflows
+- Läuft lokal auf deiner eigenen GPU
+> Kreative und Bildprofis, die maximale Kontrolle über KI-Generierung wollen.
+
+@langchain-ai/langchain
+~ Framework und Plattform zum Bauen von LLM-basierten Agenten und Apps.
+LangChain ist ein beliebtes Framework, um KI-Agenten und Anwendungen auf Basis großer Sprachmodelle zu bauen. Es bietet fertige Komponenten und Integrationen, um Modelle mit deinen Daten und Tools zu verbinden.
+- Hunderte Integrationen mit Modellen, Vektordatenbanken und Tools
+- Modelle wechseln, ohne die App neu zu schreiben
+- Ergänzt durch LangGraph und LangSmith für Agenten und Monitoring
+> Entwickler, die Chatbots, RAG-Apps und KI-Agenten in Python oder JavaScript bauen.
+
+@microsoft/PowerToys
+~ Microsofts Werkzeugsammlung für mehr Produktivität unter Windows.
+Microsoft PowerToys ist ein kostenloses Paket aus über 30 Werkzeugen, mit denen du Windows anpasst und schneller arbeitest. Es stammt von Microsoft und ist ein Muss für Power-User.
+- FancyZones-Fensterlayouts und der Starter Command Palette
+- Farbwähler, Bildgrößenänderung, Tastatur-Manager und erweitertes Einfügen
+- Textextraktion (OCR), File Locksmith und viele weitere Tools
+> Windows-Nutzer, die produktiver werden wollen.
+
+@ggml-org/llama.cpp
+~ Schnelle LLM-Inferenz in C/C++, die auf fast jeder Hardware läuft.
+Mit llama.cpp führst du große Sprachmodelle lokal aus, mit minimalem Aufwand und hervorragender Leistung. In C/C++ geschrieben, läuft es auf CPUs, GPUs und Apple Silicon und steckt hinter vielen beliebten lokalen KI-Apps.
+- Quantisierte GGUF-Modelle für wenig Speicherbedarf
+- Eingebauter Server mit OpenAI-kompatibler API
+- Läuft unter Windows, macOS, Linux, Android und mehr
+> Entwickler und Enthusiasten, die schnelle, private KI auf eigener Hardware wollen.
+
+@openai/codex
+~ Der Coding-Agent von OpenAI, der in deinem Terminal läuft.
+Codex CLI ist der Coding-Agent von OpenAI, der lokal in deinem Terminal läuft. Er liest dein Projekt, schreibt und bearbeitet Code und führt Befehle aus; außerdem gibt es ihn als Erweiterung für VS Code, Cursor und Windsurf.
+- Arbeitet direkt mit deinen lokalen Dateien
+- Verfügbar für macOS, Linux und Windows
+- Erweiterung für beliebte Code-Editoren
+> Entwickler, die den Coding-Agenten von OpenAI in ihren Workflow holen wollen.
+
+@excalidraw/excalidraw
+~ Virtuelles Whiteboard für Diagramme und Skizzen im handgezeichneten Stil.
+Excalidraw ist ein kostenloses virtuelles Whiteboard, um Diagramme im handgezeichneten Look zu skizzieren. Es ist kollaborativ, Ende-zu-Ende verschlüsselt und lässt sich als React-Komponente in deine App einbinden.
+- Unendliche Zeichenfläche mit Formen, Pfeilen und Text
+- Zusammenarbeit in Echtzeit und verschlüsseltes Teilen
+- Export als PNG oder SVG und eine Formenbibliothek
+> Entwickler, Lehrkräfte und Teams, die schnell Diagramme und Wireframes brauchen.
+
+@rustdesk/rustdesk
+~ Open-Source-Fernwartungs-App zum Selbsthosten, eine Alternative zu TeamViewer.
+RustDesk ist eine Open-Source-Fernwartungs-App und eine kostenlose Alternative zu TeamViewer und AnyDesk. Sie funktioniert sofort, und du kannst deinen eigenen Relay-Server betreiben, um die volle Kontrolle über deine Daten zu behalten.
+- Clients für Windows, macOS, Linux, Android und iOS
+- Selbst hostbarer Server für mehr Datenschutz
+- Dateiübertragung, Chat und Mehrmonitor-Unterstützung
+> IT-Support, Familien und Firmen, die sicheren Fernzugriff brauchen.
+
+@shadcn-ui/ui
+~ Schöne, barrierefreie React-Komponenten, die du in dein eigenes Projekt kopierst.
+shadcn/ui ist eine Sammlung schön gestalteter, barrierefreier React-Komponenten, die du in dein Projekt kopierst, statt sie als Paket zu installieren. Der Code gehört dir, du kannst also alles anpassen.
+- Basiert auf Radix/Base UI und Tailwind CSS
+- CLI zum Hinzufügen von Komponenten
+- Fertige Themes, Blöcke und Diagramme
+> React- und Next.js-Entwickler, die moderne Oberflächen bauen.
+
+@debpalash/VoiceStudio
+~ Komplett lokale ElevenLabs-Alternative: Stimmklonen, Synchronisation, Diktat und Transkription.
+VoiceStudio ist eine vollständig lokale Alternative zu ElevenLabs. Es klont und gestaltet Stimmen, synchronisiert Videos, diktiert und transkribiert in Hunderten Sprachen, alles auf deinem Laptop, PC oder Server.
+- Stimmklonen, Synchronisation und Hörbuch-Erzählung
+- Schwebendes Diktat-Widget und lokale Transkription
+- Lokale API, MCP-Server und überwachte Ordner zur Automatisierung
+> Content-Creator, die KI-Stimmen ohne Abo und ohne Uploads wollen.
+
+@pbakaus/impeccable
+~ Bringt deinem Coding-Agenten besseres UI-Design bei und vermeidet den typischen KI-Einheitslook.
+Impeccable bringt deinem KI-Coding-Agenten bei, bessere Benutzeroberflächen zu gestalten und den generischen KI-Look zu vermeiden. Es installiert Skills, die das Design dessen verbessern, erstellen, kritisieren und prüfen, was dein Agent baut.
+- Design-Befehle wie „bolder“ für präzise Änderungen
+- Kritik, die Designs nach Usability-Heuristiken bewertet
+- „Slop“-Detektor mit Dutzenden festen Regeln
+> Entwickler, die Frontends mit KI-Agenten bauen und Wert auf Qualität legen.
+
+@microsoft/generative-ai-for-beginners
+~ Kostenloser Microsoft-Kurs mit 21 Lektionen für den Einstieg in generative KI.
+Generative AI for Beginners ist ein kostenloser Microsoft-Kurs mit 21 Lektionen, der zeigt, wie man Anwendungen mit generativer KI baut. Jede Lektion enthält Videos, Texte und Codebeispiele.
+- Prompts, Chat-Apps, RAG, Agenten und Fine-Tuning
+- Code für Azure OpenAI, die OpenAI-API und lokale Modelle
+- In Dutzende Sprachen übersetzt
+> Entwickler, die mit KI anfangen und einen strukturierten, kostenlosen Kurs suchen.
+
+@browser-use/browser-use
+~ Lässt KI-Agenten einen Webbrowser steuern, um Aufgaben online zu erledigen.
+Browser Use lässt KI-Agenten einen echten Webbrowser steuern, um Online-Aufgaben zu erledigen, etwa Formulare ausfüllen, Preise vergleichen oder Daten auslesen. Es ist einer der führenden Open-Source-Browser-Agenten.
+- Python-Bibliothek, um Browser-Agenten lokal auszuführen
+- CLI zum Automatisieren eigener Browser-Aufgaben
+- Typisierte, strukturierte Ergebnisse und eine gehostete Cloud-Option
+> Entwickler, die Web-Aufgaben mit KI automatisieren.
+
+@sherlock-project/sherlock
+~ Findet Social-Media-Konten zu einem Benutzernamen auf Hunderten Websites.
+Sherlock ist ein beliebtes OSINT-Tool, das Social-Media-Konten zu einem Benutzernamen auf über 400 Websites findet. Du gibst einen Namen ein, und es prüft, wo er registriert ist.
+- Durchsucht über 400 soziale Netzwerke in Sekunden
+- Kommandozeilen-Tool, einfach mit pip installiert
+- Export der Ergebnisse als Text oder CSV
+> OSINT-Rechercheure, Journalisten und alle, die ihre eigenen Online-Spuren prüfen wollen.
+
+@paperclipai/paperclip
+~ Open-Source-App, um Teams aus KI-Agenten bei der Arbeit zu steuern.
+Paperclip ist eine Open-Source-App, um ein Team aus KI-Agenten bei der Arbeit zu verwalten. Ein Node.js-Server und ein React-Dashboard erlauben es, Agenten Ziele zuzuweisen, Arbeit und Kosten zu verfolgen und Skills sowie Berechtigungen zu organisieren.
+- Eigene Agenten einbinden und pro Agent das Modell wählen
+- Skill-Manager, geplante Routinen und Plugins
+- Ganze „Firmen“ aus Agenten importieren oder exportieren
+> Gründer und Teams, die mit KI-Agenten als virtuellen Mitarbeitern experimentieren.
+
+@immich-app/immich
+~ Selbst gehostete Alternative zu Google Fotos für deine Bilder und Videos.
+Immich ist eine leistungsstarke, selbst gehostete Alternative zu Google Fotos. Es sichert die Fotos und Videos deines Smartphones auf deinem eigenen Server und bietet eine schnelle, moderne App zum Durchstöbern.
+- Automatische Sicherung aus den iOS- und Android-Apps
+- Gesichtserkennung, Karten, Alben und intelligente Suche
+- Mehrbenutzer-Unterstützung und geteilte Alben
+> Familien und datenschutzbewusste Menschen, die ihre Fotobibliothek selbst besitzen wollen.
+
+@supabase/supabase
+~ Open-Source-Alternative zu Firebase auf Basis von Postgres: Datenbank, Auth, Speicher und mehr.
+Supabase ist eine Open-Source-Alternative zu Firebase auf Basis von PostgreSQL. Du bekommst in Minuten eine Datenbank, Authentifizierung, Dateispeicher, Echtzeit-Updates und automatisch erzeugte APIs.
+- Gehostetes Postgres mit automatisch erzeugten REST- und GraphQL-APIs
+- Authentifizierung, Speicher und Edge Functions
+- Vektor-Embeddings für KI-Apps
+> Entwickler, die ein komplettes Backend ohne eigene Server wollen.

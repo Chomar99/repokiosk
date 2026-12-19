@@ -1,0 +1,251 @@
+@totec448-spec/chat-on-steroids
+Chat on Steroids gives ChatGPT local MCP powers: it can read and edit your project files, run tests, keep terminals open, use Chrome and run multi-agent workflows on your desktop. It is an independent beta to use within your provider's rules.
+- ChatGPT works on your real local files
+- Terminal, browser and desktop control
+- Multi-agent workflows
+> Best for: ChatGPT users who want agent-like abilities on their computer.
+
+@melgarafael/DeskcommCRM
+DeskcommCRM is an open-source, self-hosted AI sales CRM built around WhatsApp. AI agents answer, qualify and sell to customers inside the CRM running on your own server.
+- WhatsApp sales and support agents
+- Full CRM pipeline
+- Self-hosted, alternative to Kommo
+> Best for: small businesses selling through WhatsApp.
+
+@KnockOutEZ/wigolo
+wigolo gives AI agents local web search, page fetching and crawling over MCP, with no API keys, no cloud and no metered bill. One call can fan out many queries at once.
+- Local-first web intelligence
+- No keys or paid APIs needed
+- Works with Claude Code, Cursor, Codex and more
+> Best for: developers who want free web access for their agents.
+
+@FortoGraphy/prism-download-manager
+Prism is a fast, open-source download manager for Windows, macOS and Linux and a free alternative to IDM. It splits each download into up to 32 parallel connections and also handles videos, MP3s and torrents.
+- Up to 32 connections per download
+- Video, audio and torrent support
+- Browser extension
+> Best for: users who download large files often.
+
+@armory3d/armory
+Armory is a set of free 3D creation tools, including the Armory engine for Blender and ArmorPaint for painting PBR textures directly onto 3D models.
+- ArmorPaint: 3D texture painting
+- Game engine integrated with Blender
+- Open source editor
+> Best for: 3D artists and indie game developers.
+
+@dramaclaw/dramaclaw
+DramaClaw is a self-hosted AI video engine that takes you from a script to a finished film, drama series or ad. A built-in director agent plans the workflow and coordinates the generation steps.
+- Script to finished video pipeline
+- Built-in director agent
+- Self-hosted for full control
+> Best for: creators producing AI dramas and ads at scale.
+
+@vitali87/code-graph-rag
+Code-Graph-RAG parses a multi-language codebase with Tree-sitter, builds a knowledge graph of its structure and lets you ask questions and make edits in plain English.
+- Knowledge graph of your code
+- Embedded graph database, no server
+- Natural-language queries and edits
+> Best for: developers working on large, unfamiliar codebases.
+
+@sandbox-quantum/switch
+Switch brings AI agents such as Claude Code, Codex, Gemini and Cursor into Slack, Teams, Discord, Telegram and Mattermost. Each channel can become an AI teammate that works alongside your team.
+- Any agent, any model
+- Works in your team's chat apps
+- Self-host or use the cloud
+> Best for: teams who want AI coworkers inside their chat.
+
+@kirodotdev/KiroCrew
+Kiro Crew is an open-source, persistent development workspace that keeps improving and continues beyond a single session. It runs locally or remotely.
+- Persistent agent workspace
+- Self-improving over time
+- Local or remote execution
+> Best for: developers running long-term agent projects.
+
+@jordan-gibbs/hyperresearch
+Hyperresearch turns Claude Code or Codex into a deep research agent with a persistent knowledge base. It produces long, cited research reports and ranks highly on deep-research benchmarks.
+- Deep research skill for coding agents
+- Persistent knowledge base
+- Cited sources in every report
+> Best for: analysts and researchers who need thorough reports.
+
+@TNTcraftHIM/Piik
+Piik is your own online living room: free, open-source and self-hosted. Share your screen, talk by voice and watch together with friends right in the browser.
+- Screen sharing and voice rooms
+- Watch-together and co-play
+- Self-hosted, peer-to-peer
+> Best for: friends and communities who want a private hangout space.
+
+@feitangyuan/onetake
+OneTake is a Claude skill that makes product launch films, teasers and feature demos in one continuous shot. Every beat grows out of the previous one instead of cutting between slides.
+- Continuous-take motion design
+- Launch films and feature demos
+- Built with code (Canvas animation)
+> Best for: founders and marketers announcing products.
+
+@scenario-labs/skills
+Scenario Skills teach AI coding agents how to produce images, video, audio, textures, skyboxes and 3D models with the right model through the Scenario MCP server.
+- Works with Claude Code, Cursor, Codex and 70+ agents
+- Image, video, audio and 3D generation
+- Picks suitable models for each task
+> Best for: game developers and creators generating assets with AI.
+
+@flectar/mail
+Flectar Mail is an ultra-fast, native email app that uses about 20 MB of memory at idle. It also handles calendars and contacts, on desktop and Android.
+- Instant start-up and low memory
+- Email, CalDAV calendars and contacts
+- Built with the native Slint toolkit
+> Best for: users who find email apps slow and heavy.
+
+@TheoLeeCJ/SemIf-OpenJev
+SemIf (formerly OpenJev) is an independent research project where a small 4B model scores your options in plain language, running on a home GPU. It is not affiliated with TypeSafe.
+- Plain-language option scoring
+- Runs on consumer GPUs
+- Open research and measurements
+> Best for: researchers exploring small decision models.
+
+@NVIDIA/SkillEvaluator
+SkillEvaluator from NVIDIA checks whether AI agent skills and plugins are useful, safe and compatible. It measures quality, security, overlap and the real impact of a skill across agents.
+- Quality and security checks
+- Detects overlapping skills
+- Measures real impact on agent results
+> Best for: skill authors and teams curating agent plugins.
+
+@net-merge/net-merge
+net-merge combines all your internet connections, such as Wi-Fi, Ethernet and phone hotspots, so downloads, games and browsers get the combined speed.
+- Bandwidth aggregation
+- Works with Android hotspots
+- Mac, Linux and Android support
+> Best for: people with slow or unreliable internet.
+
+@Vincentwei1021/mg-styles-15
+MG Styles 15 presents fifteen motion design styles, each a 10-second film coded by Claude Opus 5.5. Every film comes with style notes, the full prompt and the complete source code.
+- 15 distinct motion design styles
+- Prompts and source included
+- SVG, Canvas, WebGL and Three.js
+> Best for: motion designers learning to create videos with AI and code.
+
+@oil-oil/oil-ui
+oil-ui is a full-lifecycle UI design skill for AI coding agents. It explores three directions, compares them, recreates screenshots, reviews designs in a real browser and renovates existing code.
+- Three-direction design comparison
+- Screenshot recreation and browser review
+- DESIGN.md governance
+> Best for: developers designing interfaces with Claude Code or Codex.
+
+@RitOnchain/awesome-claude-trading
+Awesome Claude Trading is a free course and toolkit that takes you from basic concepts like the Sharpe ratio to designing and backtesting systematic trading strategies, with Claude one click away.
+- Beginner-to-advanced learning path
+- Strategy design and backtesting
+- "Ask Claude" buttons on every page
+> Best for: beginners learning quantitative trading (not financial advice).
+
+@SoMarkAI/OXR
+OXR (Optical Everything Recognition) is an open-source model that converts messy PDFs and scanned documents into clean Markdown or JSON for AI agents, with state-of-the-art accuracy and speed.
+- High-accuracy document parsing
+- Agent-friendly output
+- Open model you can run yourself
+> Best for: developers processing documents for AI.
+
+@nano-muse/nanoMuse
+nanoMuse is an open-source personal agent for all your devices. It has its own name and look, acts instead of just answering, keeps working while the app is closed and remembers you.
+- One agent across desktop and phone
+- Background work and memory
+- Computer-use abilities
+> Best for: users who want an always-on personal assistant.
+
+@yynxxxxx/Codex-X
+Codex-X is a cross-platform desktop manager for OpenAI Codex. It puts prompt templates, API providers, session sync, skills, MCP servers and TOML configuration into a visual interface.
+- Switch between API providers
+- Manage skills, MCP and prompts
+- Sync sessions without editing files
+> Best for: Codex users who manage many settings.
+
+@ACE-Music/ACE-Music-V1-Flash
+ACE Music v1 Flash turns a short description into a full song generated locally on your computer. It is the edition of ACE Music trained for fast local inference with high song quality.
+- Text-to-song generation
+- Runs locally with llama.cpp or MLX
+- Strong prompt adherence
+> Best for: musicians and creators experimenting with AI music.
+
+@elliothux/open-compute
+open-compute is a self-hosted platform compatible with Cloudflare Workers that runs on a single machine. It supports familiar bindings such as KV, D1, R2, Queues and Durable Objects.
+- Cloudflare Workers programming model
+- KV, D1, R2 and Queues bindings
+- Runs on your own server
+> Best for: developers who want Workers without the Cloudflare cloud.
+
+@erkamyaman/unslop-anything
+Unslop Anything is an agent skill that finds and fixes what makes an app or website look AI-generated, starting with what users actually notice first.
+- Detects generic AI design patterns
+- Prioritises visible problems
+- Improves accessibility too
+> Best for: developers polishing AI-built products.
+
+@tobi/disktree
+disktree, by Shopify's Tobi Lütke, is a treemap tool to find what is filling your disk, mark what should go and remove it. It was built for the Omarchy Linux setup.
+- Visual treemap of disk usage
+- Accurate sizes, hardlinks counted once
+- Mark and delete in one place
+> Best for: Linux users cleaning up their drives.
+
+@XinaTian/MROffice
+MROffice is a suite of six open-source editors for documents, spreadsheets and slides that feel like Microsoft Office. They are designed to work with AI agents such as Claude Code, Codex and Cursor.
+- Office-like editors for docs, sheets and slides
+- Familiar interface
+- Agent integrations
+> Best for: users who want a free Office-style suite.
+
+@zvec-ai/zvec-grep
+zvec-grep provides local semantic and full-text search across your workspace for both humans and AI agents. Install once, index once, then search by meaning.
+- Semantic plus BM25 search
+- Local-first indexing
+- CLI for people and agents
+> Best for: developers searching large codebases and notes.
+
+@s1dashu/quiet-md
+Quiet is a beautiful, lightweight local notes app built in Rust. Your notes are plain files on your computer, and AI agents can read and write them too.
+- Plain-file notes you own
+- Native Rust and GPUI performance
+- Optional sync and agent access
+> Best for: people who want fast, private note-taking.
+
+@CookSleep/gpt_image_playground
+GPT Image Playground is a web and Windows app to generate and edit images with GPT Image, Gemini, Grok, Seedream and other providers. It supports OpenAI-compatible and custom APIs.
+- Many image models in one interface
+- Image generation and editing
+- Web UI and Windows client
+> Best for: creators comparing AI image models.
+
+@reacher-z/Awesome-REA
+Awesome REA is a collection of tools, case studies and research papers for reverse engineering websites, games, apps, binaries, firmware and protocols. It includes a searchable website.
+- Thousands of curated resources
+- Real-world case studies
+- Research papers and an API
+> Best for: security researchers and reverse engineers.
+
+@mw00/project-maya
+Project Maya runs giant AI models with hundreds of billions of parameters, such as GLM, DeepSeek and MiniMax variants, on a consumer graphics card. It exposes an Anthropic-compatible API.
+- Very large models on one GPU
+- Supports many recent open models
+- Anthropic API compatible
+> Best for: enthusiasts pushing the limits of local AI.
+
+@marcelroed/gigatoken
+gigatoken tokenises text for language models at gigabytes per second, about 1,000 times faster than Hugging Face tokenizers. It is a drop-in replacement for popular model families.
+- Extremely fast tokenisation
+- Drop-in replacement
+- Supports Llama and many other models
+> Best for: ML engineers processing huge datasets.
+
+@cpamp-hq/cpamp
+cpamp is a self-hosted dashboard to monitor every request through your AI gateway. It tracks usage, cost and failures across Codex, Claude, Gemini, xAI and OpenAI-compatible credentials.
+- Request traces stored in SQLite
+- Usage and cost analysis
+- Failure monitoring
+> Best for: teams running their own AI gateway.
+
+@clipy-recorder/clipy
+Clipy is an open-source, AI-native screen recorder. Your AI agents, from ChatGPT and Claude to Claude Code and Cursor, get the transcript and key moments of each recording.
+- Record and share bug videos
+- Agents can "watch" recordings
+- Transcript and key moments extracted
+> Best for: developers and support teams reporting bugs.

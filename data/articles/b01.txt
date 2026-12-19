@@ -1,0 +1,251 @@
+@codecrafters-io/build-your-own-x
+Build Your Own X is one of the most starred repositories on GitHub: a curated collection of step-by-step tutorials that show you how to recreate well-known technologies from scratch. Instead of only using tools, you learn how they work inside by building your own version.
+- Guides for Git, Docker, Redis, databases, web servers, blockchains, games and more
+- Tutorials in many languages: C, Python, Go, Rust, JavaScript and others
+- Organised by technology so you can pick a project at your level
+> Best for: developers who learn by doing and want to deeply understand the tools they use every day.
+
+@public-apis/public-apis
+Public APIs is a huge, community-maintained directory of free APIs you can plug into your apps. Each entry tells you whether it needs a key, supports HTTPS and allows CORS, so you can pick one in seconds.
+- Hundreds of categories: weather, finance, games, open data, AI and more
+- Filters for authentication, HTTPS and CORS support
+- A list of APIs that work with no key or sign-up at all
+> Best for: developers, students and hackathon teams looking for data sources for a side project.
+
+@morluto/rea
+REA gives your AI coding agent the ability to look inside any app, game or website on your computer and explain how a feature really works, down to the binary level. You ask your agent a question and REA gathers the evidence with reverse-engineering tools such as Ghidra and Hopper.
+- Works as a skill for agents like Claude Code
+- Inspects native apps, Android apps, games and websites
+- Your agent reads the real code and explains it, or rebuilds the feature
+> Best for: curious developers and security researchers who want to understand how existing software is built.
+
+@freeCodeCamp/freeCodeCamp
+freeCodeCamp is the open-source codebase and curriculum behind freeCodeCamp.org, a non-profit learning platform that has helped more than 100,000 people get their first developer job. All courses and certifications are completely free.
+- Full-stack web development, Python, data science and machine learning tracks
+- Interactive lessons in the browser with projects and certifications
+- Large, friendly community and forum for help
+> Best for: beginners and career changers who want to learn to code for free.
+
+@EbookFoundation/free-programming-books
+Free Programming Books is a massive list of legally free books, courses, podcasts and interactive tutorials about programming, maintained by the Free Ebook Foundation. It is available in dozens of human languages, including Arabic and French.
+- Books sorted by programming language and topic
+- Free courses, cheat sheets, podcasts and coding playgrounds
+- A searchable website version of the whole list
+> Best for: anyone who wants to learn a new language or topic without paying for books.
+
+@donnemartin/system-design-primer
+The System Design Primer teaches you how to design large-scale systems. It explains the building blocks of modern back ends and is one of the best free resources to prepare for system design interviews.
+- Covers scaling, load balancing, caching, replication and partitioning
+- Real interview questions with sample solutions and diagrams
+- Anki flashcards to memorise the key concepts
+> Best for: software engineers preparing for interviews at big tech companies.
+
+@nilbuild/developer-roadmap
+Developer Roadmap (roadmap.sh) offers community-driven, interactive roadmaps that show what to learn to become a frontend, backend, DevOps or full-stack developer. Click any node to read about the topic and find resources.
+- Roadmaps for frontend, backend, DevOps, DevSecOps, AI, data and more
+- Beginner versions of the main roadmaps
+- Guides, articles and best-practice checklists
+> Best for: beginners who do not know what to learn next and developers planning their career.
+
+@affaan-m/ECC
+ECC is a performance system for coding agents: it adds skills, memory, security checks and research-first workflows to tools like Claude Code, Codex and Kimi Code. A guided, manifest-driven setup installs everything consistently across your agents.
+- Shared memory vault and plan review in the browser
+- Security scanning with the AgentShield package
+- Works with Claude Code, Codex, Kimi Code and Antigravity
+> Best for: developers who use AI coding agents every day and want them faster and safer.
+
+@firecrawl/firecrawl
+Firecrawl connects AI agents to the web. It searches, scrapes and crawls websites and returns clean Markdown or structured data that a language model can use directly, without fighting HTML, JavaScript or anti-bot pages.
+- Search, scrape, crawl and interact with pages through one API
+- Returns LLM-ready Markdown or JSON
+- Agent mode for autonomous data gathering
+> Best for: developers building AI agents, RAG pipelines or data-collection tools.
+
+@yt-dlp/yt-dlp
+yt-dlp is the most popular command-line tool to download video and audio from YouTube and thousands of other websites. It is a fork of youtube-dl with many more features and much more active development.
+- Supports thousands of sites, playlists and channels
+- Chooses the best quality automatically, with fine format control
+- SponsorBlock integration to mark or remove sponsor segments
+> Best for: anyone who wants to save videos or extract audio for offline use.
+
+@n8n-io/n8n
+n8n is a workflow automation platform, often described as an open-source alternative to Zapier and Make. You connect apps visually, add AI agents and drop into JavaScript or Python whenever you need more control.
+- 400+ integrations and native AI agent nodes
+- Works with OpenAI, Anthropic, Google and open-source models
+- Self-host it for free or use the cloud version
+> Best for: makers, marketers and developers who want to automate repetitive work.
+
+@microsoft/markitdown
+MarkItDown is a small Python tool from Microsoft that converts PDFs, Word, PowerPoint, Excel, images and other files into Markdown. Markdown is the format language models understand best, so this is a handy first step for AI pipelines.
+- Supports PDF, DOCX, PPTX, XLSX, HTML, images and audio
+- Command-line tool and Python library
+- Optional extras so you only install what you need
+> Best for: developers feeding documents to LLMs or building RAG systems.
+
+@ollama/ollama
+Ollama is the easiest way to run large language models on your own computer. One command downloads and runs open models such as Qwen, DeepSeek, Gemma or gpt-oss, with no cloud account and no data leaving your machine.
+- Simple CLI and a local REST API
+- Large library of ready-to-use open models
+- Connects to tools like Claude Code, Codex and Open WebUI
+> Best for: anyone who wants private, offline AI on Windows, macOS or Linux.
+
+@Significant-Gravitas/AutoGPT
+AutoGPT was one of the first autonomous AI agent projects and has grown into a full platform to build, deploy and run AI agents. You describe the work and agents handle research, content, sales or operations tasks for you.
+- Visual builder with blocks and branching logic
+- Marketplace of ready-made agent workflows
+- API and MCP server to run agents from your own code
+> Best for: teams and builders who want to automate whole business processes with AI.
+
+@f/prompts.chat
+Prompts.chat, formerly Awesome ChatGPT Prompts, is one of the best-known collections of prompts for AI chat models. The prompts were written for ChatGPT but work with Claude, Gemini and any modern assistant.
+- Hundreds of community prompts, from "act as a Linux terminal" to role-plays
+- A website to browse, share and submit prompts
+- Bots and bot teams you can discover and reuse
+> Best for: anyone who wants better answers from AI assistants.
+
+@huggingface/transformers
+Transformers by Hugging Face is the reference library for state-of-the-art machine learning models in text, vision, audio and multimodal tasks. Thousands of pretrained models can be loaded and used in a few lines of Python.
+- Pipelines for text generation, translation, classification, speech and more
+- Works for both inference and training with PyTorch
+- Chat with models and serve them from the command line
+> Best for: AI developers and researchers working with open models.
+
+@AUTOMATIC1111/stable-diffusion-webui
+Stable Diffusion WebUI by AUTOMATIC1111 is the classic browser interface for generating images with Stable Diffusion on your own GPU. It made local AI image generation accessible to millions of users.
+- Text-to-image and image-to-image generation
+- Inpainting, outpainting and upscaling
+- Huge ecosystem of extensions and custom models
+> Best for: artists and hobbyists who want to create AI images locally for free.
+
+@langgenius/dify
+Dify is an open-source platform to build AI apps and agentic workflows with a visual editor. You connect models, tools and your documents, then publish the result as a web app, a chatbot or an API.
+- Visual workflow editor with RAG and agent nodes
+- Works with most commercial and open-source models
+- Run logs, token usage and tracing with Langfuse or Opik
+> Best for: teams who want to ship AI features without building everything from scratch.
+
+@open-webui/open-webui
+Open WebUI is a self-hosted, ChatGPT-style interface that runs entirely offline. It connects to local models through Ollama or to any OpenAI-compatible API, and adds documents, tools and agents on top.
+- Polished chat UI with multi-user support
+- Knowledge bases and RAG over your files
+- MCP tools, plugins and agent support
+> Best for: people and companies who want a private ChatGPT on their own server.
+
+@anthropics/claude-code
+Claude Code is Anthropic's agentic coding tool. It lives in your terminal, understands your whole codebase and helps you write features, fix bugs, explain code and handle Git, all through natural-language commands.
+- Works in the terminal, in your IDE and on GitHub
+- Edits files, runs commands and creates commits
+- Extensible with skills, plugins, hooks and MCP servers
+> Best for: developers who want an AI pair programmer that can act on their project.
+
+@Comfy-Org/ComfyUI
+ComfyUI is a powerful node-based interface for AI image, video, audio and 3D generation. You build workflows by connecting nodes, which gives you full control over every model and parameter.
+- Supports Stable Diffusion, SDXL, Flux, Qwen Image, video and 3D models
+- Reusable, shareable workflows
+- Runs locally on your own GPU
+> Best for: creators and visual professionals who want maximum control over AI generation.
+
+@langchain-ai/langchain
+LangChain is a popular framework for building AI agents and applications powered by large language models. It provides ready-made components and integrations so you can connect models to your data and tools.
+- Hundreds of integrations with models, vector stores and tools
+- Swap models easily without rewriting your app
+- Pairs with LangGraph and LangSmith for agents and monitoring
+> Best for: developers building chatbots, RAG apps and AI agents in Python or JavaScript.
+
+@microsoft/PowerToys
+Microsoft PowerToys is a free set of more than 30 utilities that help you customise Windows and work faster. It is made by Microsoft and is a must-have for power users.
+- FancyZones window layouts and a command palette launcher
+- Color picker, image resizer, keyboard manager and advanced paste
+- Text extractor (OCR), file locksmith and many more tools
+> Best for: Windows users who want to be more productive.
+
+@ggml-org/llama.cpp
+llama.cpp lets you run large language models locally with minimal setup and excellent performance. Written in C/C++, it runs on CPUs, GPUs and Apple Silicon, and powers many popular local AI apps.
+- Supports GGUF quantized models for low memory usage
+- Built-in server with an OpenAI-compatible API
+- Runs on Windows, macOS, Linux, Android and more
+> Best for: developers and enthusiasts who want fast, private AI on their own hardware.
+
+@openai/codex
+Codex CLI is OpenAI's coding agent that runs locally in your terminal. It reads your project, writes and edits code and runs commands, and it is also available as an extension for VS Code, Cursor and Windsurf.
+- Works directly on your local files
+- Available for macOS, Linux and Windows
+- IDE extension for popular code editors
+> Best for: developers who want an AI coding agent from OpenAI in their workflow.
+
+@excalidraw/excalidraw
+Excalidraw is a free virtual whiteboard for sketching diagrams with a hand-drawn look. It is collaborative, end-to-end encrypted and can be embedded in your own app as a React component.
+- Infinite canvas with shapes, arrows and text
+- Real-time collaboration and encrypted sharing
+- Export to PNG or SVG and a library of shapes
+> Best for: developers, teachers and teams who need quick diagrams and wireframes.
+
+@rustdesk/rustdesk
+RustDesk is an open-source remote desktop app and a free alternative to TeamViewer and AnyDesk. It works out of the box, and you can host your own relay server to keep full control of your data.
+- Windows, macOS, Linux, Android and iOS clients
+- Self-hostable server for privacy
+- File transfer, chat and multi-monitor support
+> Best for: IT support, families and companies who need secure remote access.
+
+@shadcn-ui/ui
+shadcn/ui is a set of beautifully designed, accessible React components that you copy into your project instead of installing as a package. You own the code, so you can customise everything.
+- Built on Radix/Base UI and Tailwind CSS
+- CLI to add components to your project
+- Themes, blocks and charts ready to use
+> Best for: React and Next.js developers building modern interfaces.
+
+@debpalash/VoiceStudio
+VoiceStudio is a fully local alternative to ElevenLabs. It can clone and design voices, dub videos, dictate and transcribe in hundreds of languages, all on your own laptop, desktop or server.
+- Voice cloning, dubbing and narration for audiobooks
+- Floating dictation widget and local transcription
+- Local API, MCP server and watch folders for automation
+> Best for: content creators who want AI voices without subscriptions or uploads.
+
+@pbakaus/impeccable
+Impeccable teaches your AI coding agent to design better user interfaces and avoid the generic "AI slop" look. It installs skills that improve, create, critique and audit the design of what your agent builds.
+- Design vocabulary commands like "bolder" for precise changes
+- Critique that scores designs against usability heuristics
+- Slop detector with dozens of deterministic rules
+> Best for: developers who build front ends with AI agents and care about quality.
+
+@microsoft/generative-ai-for-beginners
+Generative AI for Beginners is a free Microsoft course of 21 lessons that teaches you how to build applications with generative AI. Each lesson includes videos, written content and code samples.
+- Covers prompts, chat apps, RAG, agents and fine-tuning
+- Code for Azure OpenAI, OpenAI API and local models
+- Translated into dozens of languages
+> Best for: developers starting with AI who want a structured, free course.
+
+@browser-use/browser-use
+Browser Use lets AI agents control a real web browser to complete tasks online, like filling forms, comparing prices or extracting data. It is one of the leading open-source browser agents.
+- Python library to run browser agents locally
+- CLI to automate your own browser tasks
+- Typed, structured results and a hosted cloud option
+> Best for: developers automating web tasks with AI.
+
+@sherlock-project/sherlock
+Sherlock is a popular OSINT tool that finds social media accounts linked to a username across more than 400 websites. You type a username and it checks where that name is registered.
+- Searches 400+ social networks in seconds
+- Command-line tool, easy to install with pip
+- Export results to text or CSV
+> Best for: OSINT researchers, journalists and people checking their own online footprint.
+
+@paperclipai/paperclip
+Paperclip is an open-source app to manage a team of AI agents at work. A Node.js server and React dashboard let you assign goals to agents, track their work and costs, and organise skills and permissions.
+- Bring your own agents and choose models per agent
+- Skills manager, scheduled routines and plugins
+- Import or export whole "companies" of agents
+> Best for: founders and teams experimenting with AI agents as virtual employees.
+
+@immich-app/immich
+Immich is a high-performance, self-hosted alternative to Google Photos. It backs up the photos and videos from your phone to your own server and gives you a fast, modern app to browse them.
+- Automatic backup from iOS and Android apps
+- Face recognition, maps, albums and smart search
+- Multi-user support and shared albums
+> Best for: families and privacy-minded users who want to own their photo library.
+
+@supabase/supabase
+Supabase is an open-source Firebase alternative built on PostgreSQL. It gives you a database, authentication, file storage, realtime updates and auto-generated APIs in minutes.
+- Hosted Postgres with auto-generated REST and GraphQL APIs
+- Authentication, storage and edge functions
+- Vector embeddings for AI apps
+> Best for: developers who want a full back end without managing servers.

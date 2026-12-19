@@ -1,0 +1,251 @@
+@markfulton/ai-employees
+AI Employees offers eight open-source AI employees that each run a whole business role, such as marketing, sales or support. They run 60 scheduled routines on your own machine with the AI agent you already use.
+- Eight ready-made business roles
+- 60 scheduled routines
+- Improves with every run
+> Best for: solo founders and small businesses automating operations.
+
+@NousResearch/hermes-official-plugins
+This repository holds the official plugins for Hermes Agent, built by Nous Research. Every first-party plugin, such as Home Assistant and Spotify, installs in one line from the plugin catalogue.
+- Official first-party plugins
+- One-line installs
+- Smaller, faster packages
+> Best for: Hermes Agent users extending their assistant.
+
+@duriantaco/skylos
+Skylos is a free code checker for code written by humans and AI coding agents. It runs locally, inside your agent's loop and as a pull request gate, to catch problems before merge.
+- Checks what agents changed
+- Runs locally and in CI
+- Security and quality findings
+> Best for: teams merging AI-generated code.
+
+@flaqai/backlink_skills
+Backlink Skills is an open-source workflow from the Flaq AI team for promoting products. It includes a list of free directories, skills that submit your site to them and SEO writing skills.
+- Curated backlink channels
+- Directory submission skills
+- SEO writing helpers
+> Best for: indie makers promoting a new website.
+
+@Valen-Team/Valen
+Valen-Decision is a multimodal decision model: text, images and video go in, and structured decision probabilities come out. You can score your own options and fine-tune the model.
+- Text, image and video inputs
+- Calibrated decision probabilities
+- GGUF and ONNX formats
+> Best for: developers adding classification to multimodal apps.
+
+@0xK3vin/MegaMemory
+MegaMemory is an MCP server that lets your coding agent build and query a graph of your project's concepts, architecture and decisions, so it remembers across sessions.
+- Persistent project knowledge graph
+- The LLM itself does the indexing
+- Works as an MCP server
+> Best for: developers tired of re-explaining their project to agents.
+
+@lumtekvn/lumreels
+LumReels turns a piece of text into a vertical video in one of more than 160 styles. The AI codes a new animated scene for your words and renders it to MP4 with music and voice-over.
+- 160+ visual styles
+- Music and voice-over included
+- Built on HyperFrames and Claude Code
+> Best for: faceless content creators.
+
+@ganeshmshetty/openclip
+OpenClip is a floating Mac popup that appears when you select text in any app. It offers contextual actions such as transforming text, running scripts, evaluating maths or asking AI models.
+- Actions on any selected text
+- Scripts, shortcuts and AI queries
+- Simple folder-based extensions
+> Best for: Mac power users who work with text a lot.
+
+@danilo-znamerovszkij/draw-your-font
+Draw Your Font turns a photo of your handwriting into a real, installable font (TTF, WOFF or WOFF2). It is free, open source and works without uploads or credits.
+- One photo to a full font
+- TTF and web font formats
+- Private, local processing
+> Best for: anyone who wants a personal handwriting font.
+
+@feitangyuan/motion-web
+Motion Web is a Claude skill for motion-first creative websites built with Three.js, Canvas and WebGL. It includes seven complete examples, a physics damping solver and automated checks.
+- Motion-first interaction system
+- Seven full example sites
+- Headless verification
+> Best for: front-end developers building creative websites.
+
+@HelpCode-ai/anythingmcp
+AnythingMCP is an open-source, self-hosted MCP gateway that connects Claude, ChatGPT, Copilot and Gemini to your company's APIs, databases and more than 600 business apps such as SAP and Odoo.
+- 600+ business app connectors
+- Governance and audit logs
+- Self-hosted company "brain"
+> Best for: companies connecting AI assistants to internal systems.
+
+@islandmed/SculptForge
+SculptForge is free 3D sculpting software for Windows, Mac and Linux, with familiar brushes, symmetry and navigation. It also offers image-to-3D and text-to-3D AI.
+- Digital sculpting brushes
+- AI image and text to 3D
+- Free, no subscription
+> Best for: 3D artists and hobbyists.
+
+@ersinkoc/AI-Video-Factory
+AI Video Factory turns one topic into a narrated, animated YouTube video in several languages. Claude agents write the script, plan shots, design vector art and review the result, rendered with Remotion.
+- Topic to finished video
+- Multilingual narration
+- Agent-based review
+> Best for: educational and faceless YouTube channels.
+
+@openvetta/open-vetta
+Open Vetta is an open-source, local-first desktop AI agent for real work. It brings models, project files, local tools and reusable capabilities into one workspace.
+- Local-first desktop agent
+- Bring your own model keys
+- Extensible capabilities
+> Best for: professionals who want an AI agent under their control.
+
+@Deepender25/Edge-Drop
+Edge-Drop is a clipboard shelf that opens when you move the pointer to the edge of the screen. Everything you copy, including text, images and files, is ready to paste or drag.
+- Clipboard history at the screen edge
+- Drag and drop into any app
+- Text, images and files
+> Best for: people who copy and paste a lot.
+
+@jwuthri-cloud/Tracely-ai
+Tracely is trace-native CI/CD for AI agents. It grades every agent trace, groups failures into issues, turns bad runs into replayable tests and blocks pull requests that would regress.
+- Automatic grading of agent traces
+- Failures become regression tests
+- PR blocking in CI
+> Best for: teams shipping AI agents to production.
+
+@pwhjy/Port_SLAP_Simulator
+Port SLAP Simulator is a research tool that simulates container port operations. It models container arrivals, yard capacity and storage location decisions for planning and scheduling.
+- Container yard simulation
+- Storage assignment strategies
+- Research and planning use
+> Best for: logistics researchers and port planners.
+
+@gszhangwei/open-spdd
+OpenSPDD (Structured Prompt-Driven Development) turns AI coding prompts into structured design documents that act as executable contracts. It is a methodology plus a cross-platform CLI.
+- Prompts become design contracts
+- Templates for consistent work
+- Cross-platform CLI
+> Best for: teams who want more discipline in AI-assisted coding.
+
+@bruin-data/dac
+DAC (Dashboards as Code) lets you define, validate and serve interactive dashboards from YAML and TSX files. It is designed so AI agents can build dashboards reliably.
+- Dashboards in version control
+- Validation before deployment
+- Agent-friendly format
+> Best for: data teams building BI dashboards with code.
+
+@Moh4696/open-3d-skills
+Open 3D Skills teach your AI assistant to build 3D and animated websites with three.js: real-time scenes, scroll-scrubbed films, transparent video and characters that follow the cursor.
+- three.js scenes from code
+- Scroll-driven animations
+- Works with Claude Code, Codex and Cursor
+> Best for: developers adding 3D to websites.
+
+@sylearn/AIUsage
+AIUsage is a Mac menu bar dashboard for your AI coding subscriptions. Check quotas and speed, switch accounts and models and resume sessions for Codex, Claude Code and OpenCode.
+- Quotas and costs at a glance
+- Account and model switching
+- Menu bar app
+> Best for: developers managing several AI subscriptions.
+
+@Jeomon/Windows-Use
+Windows-Use is an AI agent that controls Windows through the interface: it reads the screen using the UI Automation API and uses any LLM to decide what to click, type or open.
+- GUI automation on Windows
+- Works with any LLM
+- No computer-vision model needed
+> Best for: developers automating Windows tasks.
+
+@HaichaoLihc/create-photo-flipbook-ui
+This Codex skill turns a folder of photos into a 3D flipbook website. It curates your images, designs photobook spreads and builds an interactive page.
+- Automatic photo curation
+- Expressive photobook layouts
+- 3D flipbook website
+> Best for: anyone sharing travel or event photos online.
+
+@sa4hnd/YouDash
+YouDash brings a YouTube app to Apple CarPlay with a responsive feed, an on-screen keyboard and ad blocking. Video playback should only be used when the car is parked.
+- YouTube interface for CarPlay
+- Playlist beside the video
+- Build guide included
+> Best for: CarPlay users who want YouTube while parked.
+
+@qunqin24/Pulse
+Pulse is a free macOS monitor that sits on the edge of your screen and shows how much usage you have left in Claude Code, Codex, Grok Build, Cursor and more than 70 other tools.
+- Usage limits for 70+ tools
+- Always visible on screen edge
+- Free and open source
+> Best for: developers who use many AI coding tools.
+
+@Nehanth/pooled
+Pooled lets you pool your devices peer-to-peer in the browser to run big open models for chat and coding agents. Each device contributes part of the computation.
+- Distributed inference in the browser
+- Peer-to-peer device pooling
+- Works with coding agents
+> Best for: groups who want to share hardware to run larger models.
+
+@oxbshw/watch-skill
+Watch Skill gives AI agents eyes and ears: it turns video, audio and screen activity into searchable, timestamped evidence. It helps answer "did that actually work?" after an agent acts.
+- Records and analyses browser sessions
+- Timestamped audio and video evidence
+- Agent verification
+> Best for: developers testing what their agents really did.
+
+@dimartarmizi/OmniCloud
+OmniCloud puts Google Drive, Dropbox, OneDrive, S3 and other cloud storage into one consistent interface. It is a full-stack app built with Vue and Express.
+- One workspace for many clouds
+- Upload, browse and manage files
+- Self-hostable
+> Best for: users with files spread across several services.
+
+@harshaneel/humanize
+Humanize is a set of model-agnostic skills that make AI-written text sound more natural and relatable. It works in Claude Code, Codex, ChatGPT, Gemini, Cursor and other tools.
+- Improves tone and rhythm
+- Removes robotic phrasing
+- Works with many AI tools
+> Best for: writers polishing AI-assisted drafts.
+
+@arcships/light-ocr
+light-ocr is a fast, offline OCR library for Node.js and C++ with hardware acceleration. It reads text from PDFs and images and returns lines in reading order with confidence scores.
+- Local processing
+- Hardware acceleration (Core ML, D3D12)
+- Node.js and C++ APIs
+> Best for: developers adding OCR to apps without cloud services.
+
+@FrigadeHQ/hob
+Hob is a free ChatGPT alternative that runs open models privately on your computer. It picks the best open model that fits your hardware, sets everything up and can fill PDFs and work through documents.
+- Automatic model selection
+- Private and offline
+- Document and PDF tasks
+> Best for: non-technical users who want local AI.
+
+@featherless-ai/simple-jev
+simple-jev turns compatible open models from Hugging Face into a classification and scoring endpoint, without training a separate classifier.
+- Classification without training
+- Uses existing open models
+- Demos and playground
+> Best for: developers needing quick text classification.
+
+@OpenLabs-so/openanalytics
+OpenAnalytics is privacy-first, cookieless web analytics with revenue attribution and an MCP server. One lightweight script collects aggregate data only, and you can self-host it.
+- No cookies or cross-site profiles
+- Revenue attribution
+- MCP server for AI assistants
+> Best for: site owners who want private analytics with business insight.
+
+@Jaycheng1103/chatgpt-video-editing-skills
+These Traditional Chinese skills let ChatGPT, Codex or Claude Code set up and run a short-video editing pipeline on your computer. You simply answer the agent's questions step by step.
+- Guided video editing setup
+- FFmpeg, HyperFrames and voice tools
+- Step-by-step agent workflow
+> Best for: Chinese-speaking creators editing short videos with AI.
+
+@flamingo-stack/openframe-cli
+OpenFrame CLI is a Go command-line tool that bootstraps and manages the OpenFrame platform. A single binary provisions a Kubernetes cluster and handles development environments.
+- One-binary cluster setup
+- Lifecycle management
+- Dev environment tooling
+> Best for: teams deploying the OpenFrame platform.
+
+@c9dev/penguin-mail
+Penguin Mail is a mail, calendar and contacts app for Linux, macOS and Windows, written in Rust. It supports Gmail, IMAP and encryption, with one inbox for all accounts.
+- Unified inbox
+- Calendar and contacts
+- Native and fast
+> Best for: Linux users looking for a modern email client.

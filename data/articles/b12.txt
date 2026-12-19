@@ -1,0 +1,251 @@
+@strelov1/freehire
+Freehire is a search engine for tech jobs that pulls every listing straight from company career pages. You and your AI agent can search fresh offers without recruiters or duplicate postings.
+- Listings crawled directly from company sites
+- API for agents and scripts
+- Open source and extensible with new sources
+> Best for: developers and tech workers looking for a job.
+
+@duolahypercho/codex-router
+Codex Router lets you use external models such as DeepSeek and Kimi inside OpenAI Codex and other coding clients through one local router. Provider credentials stay on your machine.
+- One local router for many providers
+- Works with the Codex app and CLI
+- Built on LiteLLM
+> Best for: Codex users who want cheaper or alternative models.
+
+@sonorahq/sonora
+Sonora is a native music app that streams from services like Spotify and YouTube Music and plays your local files, all in one place. It is written in Rust with the GPUI toolkit.
+- Several streaming services plus local files
+- Native, fast and customisable
+- Optional adaptive themes
+> Best for: music lovers who use several services.
+
+@MiniMax-AI/minimax-code
+MiniMax Code is MiniMax's open-source coding agent for the terminal, designed to keep costs low. It includes a terminal UI, headless CLI, SDKs and a multi-task coordinator.
+- Interactive terminal coding agent
+- TypeScript and Python SDKs
+- ACP server for editor integration
+> Best for: developers who want an affordable coding agent.
+
+@liseami/CCBaga
+CCBaga is a native toolkit for macOS, Linux and Windows that keeps your Claude workspace clean and checks that your environment is set up correctly. It covers identities, system settings and network configuration.
+- Workspace clean-up tools
+- Environment verification
+- Native apps for three platforms
+> Best for: heavy Claude users managing their setup.
+
+@bangtutorial/bang-motion
+Bang Motion is an agent skill that turns your AI coding agent into a motion designer. It builds openers, promos, product demos and kinetic typography as a single HTML file that plays like a video.
+- Motion graphics built in the browser
+- Openers, promos and explainers
+- Plays like video, not slides
+> Best for: creators making short animated videos with AI.
+
+@PrismML-Eng/Bonsai-demo
+This demo shows how to run PrismML's Bonsai models, from 2B to 27B parameters, locally on a Mac with Metal or on Linux and Windows. It also covers the earlier 1-bit and ternary Bonsai models.
+- Run Bonsai models locally
+- Mac (Metal), Linux and Windows
+- Installs dependencies automatically
+> Best for: developers testing efficient small models.
+
+@M-Abozaid/esp32-c3-adblock
+ESP32-C3 Adblock turns a $2 ESP32-C3 board into a Pi-hole-style DNS ad blocker for your whole network. The trick is storing the blocklist in flash instead of RAM.
+- Network-wide ad blocking for a few dollars
+- No PSRAM needed
+- Arduino-based project
+> Best for: makers who want a tiny, cheap ad blocker.
+
+@HolyArrs/HolyArrs
+HolyArrs is one self-hosted app that replaces a whole media server stack for shows, movies, music and subtitles. It manages your library and downloads in one place.
+- Single app instead of many "arr" tools
+- Shows, movies, music and subtitles
+- Docker-friendly home server app
+> Best for: homelab users who find media stacks too complex.
+
+@JohnHeibel/ClaudeAnimationBase
+Claude Animation Base is a starter kit for animating hand-painted cartoons with Claude using p5.js. Clone it, open it in a coding agent and ask for the animation you want.
+- Animation guide for coding agents
+- p5.js-based rendering
+- Example prompts to start quickly
+> Best for: creators making cartoon animations with AI.
+
+@devdotfast/whiteboard
+Whiteboard is an open-source desktop canvas where you and your AI agent design software together. It plugs into Claude Code and Codex and gives the agent an SDK to draw diagrams.
+- Shared canvas for humans and agents
+- Agent SDK for drawing architecture
+- Works with existing coding tools
+> Best for: developers planning systems with AI.
+
+@diffusionstudio/editor
+Diffusion Studio Editor is a video editor built for AI agents, described as "the VS Code of video editing". Every edit is written as real code, so Claude Code, Codex or Pi always see the latest version.
+- Agents edit video through code
+- Full editing environment for refinement
+- Headless mode available
+> Best for: creators automating video editing with agents.
+
+@iamajmeena/neonclipping
+NeonClipping turns long YouTube, Twitch or Kick videos into captioned vertical clips in about two minutes. Everything runs locally and each clip gets a title and hook.
+- Automatic 9:16 clips with captions
+- Titles and hooks for each clip
+- Free, local and open source
+> Best for: streamers and creators repurposing long videos.
+
+@nicedreamzapp/claude-code-local
+Claude Code Local lets you keep using Claude Code on your own computer with a local model when your Claude usage runs out. You keep the same tools and project, with no API key.
+- Local model fallback for Claude Code
+- Mac, Linux and Windows install
+- Private and offline
+> Best for: Claude Code users who hit their usage limits.
+
+@mshumer/Claude-of-Duty
+Claude of Duty is a first-person shooter in the browser, built with Three.js and WebGL2. Around 55,000 lines of code were written by a fleet of AI agents under orchestration.
+- Browser FPS built with Three.js
+- Written by orchestrated AI agents
+- Honest notes on what still needs work
+> Best for: developers curious about what AI agents can build.
+
+@t4t5/owly
+owly brings AirDrop to non-Apple devices, letting you share files between Linux computers and iPhones. It works with many Wi-Fi chips beyond Apple's own.
+- AirDrop between Linux and iPhone
+- Open implementation of Apple's protocol
+- Built for the Omarchy setup
+> Best for: Linux users with an iPhone.
+
+@SegFault42/HeliosGen
+HeliosGen is a self-hosted generative AI desktop app and a free alternative to Higgsfield, OpenArt and Freepik. You chain prompts, models and reference images on an infinite node-based canvas.
+- Infinite node canvas
+- AI image and video generation
+- Drag-and-connect automations
+> Best for: creators who want a private AI generation studio.
+
+@QwenAudio/qwen-audio-agent
+Qwen Audio Agent is a real-time voice runtime that keeps your AI agent talking naturally while it works. You can interrupt it, and the conversation continues while the agent looks things up.
+- Full-duplex real-time voice
+- Natural interruptions
+- Works with Claude Code and Codex
+> Best for: developers adding voice to their agents.
+
+@dzhng/jevgrep
+Jevgrep lets you find code by asking what it does. It helps coding agents locate the right files and solved the same tasks as a baseline at lower cost in a SWE-bench test.
+- Natural-language code search
+- Lower token use for agents
+- CLI for Claude Code and Codex
+> Best for: developers working with AI on large repositories.
+
+@oil-oil/oil-motion
+Oil Motion is an agent skill for interactive web animations. It designs motion, generates frames and connects the result to scrolling, mouse movement, dragging, touch or device orientation.
+- Scroll and mouse-driven animations
+- Works with Claude Code and Codex
+- Generates and organises animation assets
+> Best for: web designers creating interactive landing pages.
+
+@iart-ai/motion-skills
+Motion Skills is a set of 56 open-source skills that teach your AI coding agent motion graphics, animation and video: explainers, animated charts, social videos, lower thirds and more.
+- 56 skills for motion design
+- TikTok, Reels and YouTube formats
+- Works with Claude Code and Codex
+> Best for: creators producing videos with AI agents.
+
+@youpi-pg/YouPI-PG
+YouPI-PG is a self-hosted UPI payment gateway for India with zero per-transaction fees. Payments settle directly to your bank, with OTP checks and bank SMS monitoring.
+- 0% gateway fees
+- Direct-to-bank settlement
+- WhatsApp OTP before checkout
+> Best for: small Indian businesses accepting UPI payments.
+
+@12britz/awesome-free-models
+Awesome Free Models is a curated list of AI models, APIs and tools you can use for free. It covers open-weight models you can download and providers with free API tiers.
+- Open-weight models to run locally
+- Free API tiers from providers
+- Tools and resources
+> Best for: developers and students on a tight budget.
+
+@EchoMusicApp/Echo-Music
+Echo Music is a free, open-source YouTube Music client for Android. It offers ad-free streaming, synced lyrics and offline playback with a modern interface.
+- Ad-free streaming
+- Synced lyrics
+- Offline playback
+> Best for: Android users who listen to YouTube Music.
+
+@flyfish-dev/file-viewer
+File Viewer previews more than 275 file formats right in the browser, including Office, PDF, CAD, 3D, archives and email. Built-in renderers need no conversion server.
+- Office, PDF, CAD and 3D previews
+- No server-side conversion
+- Self-hostable workers and fonts
+> Best for: developers adding document previews to web apps.
+
+@zenhosta/9drive
+9drive combines several Google Drive accounts and S3 buckets into one self-hosted file manager. You see your total free space and manage everything as one storage pool.
+- One pool from many accounts
+- Google Drive and S3 support
+- Self-hosted dashboard
+> Best for: users juggling several cloud storage accounts.
+
+@sai2fast/zword
+Zword is a reverse engineering engine for AI agents that decompiles a whole program in seconds. It reads executables, libraries, firmware and app packages, and every answer is backed by the original bytes.
+- Fast whole-binary decompilation
+- Clean, typed output
+- Built for AI agents
+> Best for: security researchers and reverse engineers.
+
+@shadcn-labs/pdfcn
+pdfcn provides beautiful, copy-paste PDF components for React, set up in one command. It works with shadcn/ui and renders with Takumi or Forme.
+- Ready-to-use PDF components
+- Two rendering engines
+- Copy, paste and customise
+> Best for: React developers generating invoices and reports.
+
+@shaongitbd/doory
+Doory is an open-source design editor in the browser and an alternative to Canva. Create posters, social posts, slides, resumes, thumbnails and business cards from templates or a blank page.
+- Templates for many formats
+- Edit everything on the canvas
+- Export to PNG and other formats
+> Best for: small businesses and creators who need quick designs.
+
+@vinzdg/codenotch
+CodeNotch is a macOS app that pins a small notch to a screen edge showing how much of your Claude Code, Cursor, Codex and Antigravity usage limits you have used.
+- Live usage limits at a glance
+- Supports several coding assistants
+- Minimal notch design
+> Best for: developers who keep hitting usage limits.
+
+@microsoft/Ontology-Playground
+Ontology Playground is a free Microsoft web app to learn about ontologies and Microsoft Fabric IQ. Explore pre-built ontologies, read short lessons and design your own.
+- Learning articles and paths
+- Pre-built domain ontologies
+- Visual ontology designer
+> Best for: data professionals learning knowledge modelling.
+
+@jarrodwatts/jev-trader
+Jev Trader is an experimental bot that makes one trading decision per block on the Monad blockchain. A small decision model reads the order book and chooses buy or sell every 300 ms.
+- One decision per block
+- Small model reading an order book
+- Real post-only limit orders
+> Best for: developers studying AI decision models (experimental, high risk, not financial advice).
+
+@confident-ai/deepteam
+DeepTeam is an open-source framework to red team large language models and AI agents. It tests vulnerabilities such as prompt injection and jailbreaks, and now lives inside DeepEval.
+- Automated attacks on LLM apps
+- Vulnerability and safety reports
+- Merged into DeepEval
+> Best for: AI teams testing the safety of their applications.
+
+@JohnHeibel/PDoomVideo
+PDoomVideo contains the source code of a music video written and animated entirely by Claude Opus 5.5. The author also shares an improved base for making animations with Claude.
+- Full source of an AI-made music video
+- Reusable animation base
+- Shows what AI coding can create
+> Best for: creators interested in AI-coded animation.
+
+@academa-labs/manimgx
+manimgx is a very fast 3D animation engine for math and explainer videos, compatible with the Manim Community API. It is written in Rust with wgpu and can even run in the browser.
+- Manim-compatible API
+- Fast 2D and 3D rendering
+- Fully typed, agent-friendly
+> Best for: teachers and creators making math videos.
+
+@CristianOlivera1/openvid
+OpenVid lets you create professional product demos and 3D mockups in your browser in seconds. Record your screen or upload a video, then add zooms, device frames and backgrounds.
+- Screen recording in the browser
+- Smooth zooms and device mockups
+- 3D effects and custom backgrounds
+> Best for: makers creating product demo videos.

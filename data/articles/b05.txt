@@ -1,0 +1,251 @@
+@volcengine/OpenViking
+OpenViking is an open-source context database for AI agents. Instead of hiding memory inside a black box of embeddings, it organises everything an agent knows, its knowledge, memory and skills, as a virtual filesystem you can inspect.
+- One viking:// filesystem for knowledge, memory and skills
+- Transparent, browsable context
+- Self-evolving memory for long-running agents
+> Best for: developers building agents that need reliable, inspectable memory.
+
+@Donchitos/Claude-Code-Game-Studios
+Claude Code Game Studios turns Claude Code into a small game studio with dozens of specialised agents and workflows. You describe a game, answer a few questions and get a brief and a first playable build that you grow step by step.
+- 49 agents and 75 workflows for game development
+- From one-page brief to a playable first build
+- Iterative growth of the game, story by story
+> Best for: indie developers and hobbyists who want to prototype games with AI.
+
+@lightpanda-io/browser
+Lightpanda is a headless browser built from scratch in Zig for AI agents and automation. It is not a Chromium fork, which makes it much faster and lighter for scraping and testing.
+- Runs JavaScript, Ajax and single-page apps
+- Compatible with Playwright and Puppeteer via CDP
+- Very low memory and fast start-up
+> Best for: developers running large-scale scraping or AI browsing.
+
+@cjpais/Handy
+Handy is a free, open-source speech-to-text app that works completely offline. Press a shortcut, speak, and your words appear in any text field, without sending your voice to the cloud.
+- Works in any app on Windows, macOS and Linux
+- Local Whisper-based transcription
+- Private and extensible
+> Best for: writers and anyone who prefers dictating to typing.
+
+@qbittorrent/qBittorrent
+qBittorrent is a free, open-source BitTorrent client with no ads. It offers everything you expect from a modern torrent client, including a built-in search engine and a web interface.
+- Integrated torrent search engine
+- Sequential downloading and bandwidth scheduling
+- Remote control through a web UI
+> Best for: users who want a clean, ad-free torrent client.
+
+@mksglu/context-mode
+Context Mode is a free, local plugin for coding agents that keeps large tool outputs out of the agent's context window. Your agent stays focused and uses far fewer tokens, while usage data stays on your machine.
+- Works with 11 coding agents, including Claude Code
+- Up to 99% fewer tokens on heavy tool output
+- Local and open source
+> Best for: developers who hit context limits or high token bills.
+
+@ShareX/ShareX
+ShareX is a free, open-source screenshot and screen recording tool for Windows. It captures any area of the screen, lets you annotate it and uploads it automatically to dozens of destinations.
+- Screenshots, GIF and video recording
+- Powerful image editor and OCR
+- Automated upload and sharing workflows
+> Best for: Windows users who capture and share screens often.
+
+@chatwoot/chatwoot
+Chatwoot is an open-source customer support platform and an alternative to Intercom and Zendesk. It brings live chat, email, WhatsApp, social media and other channels into one shared inbox.
+- Omnichannel inbox for your support team
+- Website live-chat widget
+- Self-hosted for full data control
+> Best for: businesses that want modern support without per-seat fees.
+
+@AlexsJones/llmfit
+llmfit tells you which open-source language models your hardware can run comfortably. It inspects your CPU, RAM, GPU and VRAM and recommends models and quantisations that fit.
+- One command hardware check
+- Recommendations across popular quantisations
+- Cluster mode for planning GPU servers
+> Best for: anyone choosing a local LLM for their computer.
+
+@outline/outline
+Outline is a fast, collaborative knowledge base for teams, built with React and Node.js. It is a clean alternative to Confluence or Notion for internal documentation.
+- Real-time collaborative editing in Markdown
+- Powerful search and nested collections
+- Integrations with Slack and many apps
+> Best for: growing teams who need a shared wiki.
+
+@ToolJet/ToolJet
+ToolJet is an open-source platform to build internal tools such as admin panels, dashboards and business apps on top of your databases and APIs. It includes an MCP server so AI agents can build apps for you.
+- Visual app builder with drag-and-drop components
+- Connects to databases, APIs and SaaS tools
+- AI agents can generate pages and queries
+> Best for: teams that need internal tools without building from scratch.
+
+@schollz/croc
+croc lets any two computers transfer files and folders simply and securely with one command. You share a short code phrase and the transfer starts, end-to-end encrypted.
+- End-to-end encryption with PAKE
+- Works across networks with relay fallback
+- Resumes interrupted transfers
+> Best for: developers and sysadmins who send files from the terminal.
+
+@aquasecurity/trivy
+Trivy is a comprehensive security scanner. It finds known vulnerabilities, misconfigurations, exposed secrets and licence issues in containers, Kubernetes, code repositories and cloud setups.
+- Scans images, file systems, Git repos and VMs
+- Generates SBOMs
+- Easy to add to CI/CD pipelines
+> Best for: DevOps and security teams securing their software supply chain.
+
+@ajeetdsouza/zoxide
+zoxide is a smarter cd command. It remembers the folders you use most, so you can jump to them by typing just a few letters instead of the full path.
+- Learns your most visited directories
+- Works with Bash, Zsh, Fish, PowerShell and more
+- Interactive selection with fzf
+> Best for: anyone who navigates folders in the terminal.
+
+@hyprwm/Hyprland
+Hyprland is an independent, dynamic tiling Wayland compositor for Linux. It is famous for smooth animations, blur and eye candy, and for being highly customisable.
+- Dynamic tiling with beautiful effects
+- Powerful plugin system
+- Latest Wayland features
+> Best for: Linux users who want a fast, stylish tiling desktop.
+
+@umami-software/umami
+Umami is a privacy-first web analytics platform and an open-source alternative to Google Analytics. It works without cookies and can be self-hosted or used in the cloud.
+- Simple dashboards for visits, sources and events
+- No cookies, GDPR-friendly
+- Funnels, retention and segments
+> Best for: website owners who want useful analytics without tracking users.
+
+@virgiliojr94/book-to-skill
+Book to Skill turns technical books, document folders and other sources into structured skills that AI agents can study and use while you work. Your agent gets real expertise instead of searching a PDF.
+- Converts books and docs into agent skills
+- Works with Claude Code, Codex, Copilot CLI and more
+- Measurable, reusable knowledge
+> Best for: professionals who want their agent to master a specific book or field.
+
+@DioxusLabs/dioxus
+Dioxus is a full-stack Rust framework for building web, desktop and mobile apps from one codebase. It feels similar to React and supports hot reloading for a fast workflow.
+- One codebase for web, desktop, iOS and Android
+- Hot reload, even for Rust code
+- Styled with HTML, CSS and Tailwind
+> Best for: Rust developers building cross-platform apps.
+
+@elementalsouls/Claude-BugHunter
+Claude BugHunter is a Claude Code skill pack for bug bounty hunting and authorised red-team work. It is built from patterns found in hundreds of publicly disclosed vulnerability reports.
+- 87 skills and 17 slash commands
+- Patterns across 24 vulnerability classes
+- Engagement folders and Burp integration
+> Best for: bug bounty hunters and security testers working on authorised targets.
+
+@AdguardTeam/AdGuardHome
+AdGuard Home is a free, network-wide DNS server that blocks ads and trackers for every device in your home. Once set up, phones, TVs and computers are protected without installing anything on them.
+- Network-wide ad and tracker blocking
+- Encrypted DNS (DoH, DoT, DoQ)
+- Parental controls and web dashboard
+> Best for: families and homelab users who want a cleaner, safer network.
+
+@vorssaint/vorssaint-utils
+Vorssaint Utils is a free Mac toolkit that gathers many paid utilities behind one menu bar icon. It includes per-app volume, a system monitor, window snapping, clipboard history and an app uninstaller.
+- Per-app volume and better app switcher
+- Window snapping and Dock previews
+- No account, telemetry or subscription
+> Best for: Mac users who want useful utilities without paying for each one.
+
+@webadderallorg/Recordly
+Recordly is a screen recorder that automatically turns your recordings into polished demo videos. Effects such as zooms and smooth cursors are applied for you, so you do not need editing skills.
+- Automatic zoom and polish effects
+- Made for product demos and walkthroughs
+- Windows, macOS and Linux
+> Best for: founders and creators making software demos.
+
+@agentscope-ai/QwenPaw
+QwenPaw is an easy-to-install personal AI assistant that you can run locally or in the cloud. It connects to your chat apps and can be extended with skills and plugins.
+- One-line installer
+- Skills and plugins to add abilities
+- Connects to many messaging channels
+> Best for: users who want their own AI assistant in their chat apps.
+
+@keycloak/keycloak
+Keycloak is an open-source identity and access management solution. It adds login, single sign-on and user management to your applications, so you do not have to build authentication yourself.
+- Single sign-on with OpenID Connect and SAML
+- Social login and user federation (LDAP)
+- Fine-grained authorization and 2FA
+> Best for: companies securing many apps with one login system.
+
+@block/buzz
+Buzz is Block's open-source workspace where people and AI agents share the same rooms. It runs on a relay you own, and agents can answer questions or triage bugs with their own limited permissions.
+- Shared rooms for humans and agents
+- Answers with sources from your project history
+- Self-hostable and permission-aware
+> Best for: teams experimenting with AI agents as coworkers.
+
+@anywhere-labs/dsh-desktop
+DSH Desktop is a community desktop app that lets you run DeepSeek Harness plugins without using the terminal. It is an independent project, not affiliated with DeepSeek.
+- Graphical interface for DeepSeek Harness
+- Install and run plugins easily
+- Chinese and English interface
+> Best for: DeepSeek users who prefer a desktop app.
+
+@KnifeLemon/Filee
+Filee is a free, offline file converter that handles more than 300 formats. Hold a key, drag your files and drop them on a format in a circular menu that appears at your cursor.
+- Images, audio, video and documents
+- Batch conversion by drag and drop
+- Works offline, no uploads
+> Best for: anyone who converts files regularly.
+
+@jdx/mise
+mise manages a project's dev tools, environment variables and tasks from a single mise.toml file. It replaces tools like nvm, pyenv and asdf, and makes project setup consistent for the whole team.
+- Installs Node.js, Python, Go and hundreds of tools
+- Loads environment variables and .env files
+- Task runner built in
+> Best for: developers working on many projects with different tool versions.
+
+@liquidslr/leetcode-company-wise-problems
+This repository groups LeetCode questions by company, such as Google, Amazon, Meta and Uber. For each company you find the questions asked in the last 30, 60 and 90 days, and all time.
+- Company-specific question lists
+- Sorted by how recently they were asked
+- Links to system design notes
+> Best for: candidates preparing for technical interviews at specific companies.
+
+@meta/astryx
+Astryx is Meta's open-source design system, used internally for eight years across thousands of apps. It is fully customisable and designed for people and AI agents building interfaces together.
+- Production-proven components
+- Fully themeable
+- Built to work with AI coding agents
+> Best for: product teams that need a mature, flexible design system.
+
+@NandhaKishorM/laya
+Laya is a small model that makes typed decisions, such as a choice, a score or yes/no, on text, images, audio and video in a single pass. It runs on your machine, supports 100+ languages and can say when it should not decide.
+- Calibrated probabilities for every decision
+- Long context of about 73k tokens
+- Local and fast
+> Best for: developers adding classification steps to agents and workflows.
+
+@trycua/cua
+Cua gives AI agents their own computers to use software like a human. It includes sandboxed virtual machines, desktop automation drivers and benchmarks for computer-use agents.
+- Sandboxed macOS, Linux and Windows environments
+- Desktop automation driver
+- Benchmarks and decision models
+> Best for: developers building agents that operate real apps.
+
+@AgriciDaniel/claude-seo
+Claude SEO is a free SEO plugin for Claude Code. Give it any website and it runs a full audit in about 15 minutes, then hands you an action plan sorted by impact.
+- 30 sub-skills and 20 specialist agents
+- Technical SEO, E-E-A-T, schema and GEO
+- Explained, prioritised recommendations
+> Best for: site owners and marketers improving their search rankings.
+
+@davila7/claude-code-templates
+Claude Code Templates is an open catalogue of components for Claude Code: agents, commands, skills, hooks, settings and MCP servers. Each one installs with a single command.
+- Hundreds of ready-made components
+- One-command installation via CLI
+- Browse everything on a website
+> Best for: Claude Code users who want to extend it quickly.
+
+@Twigpine/openclaude
+OpenClaude is an open-source coding agent CLI that works with almost any model provider. Use OpenAI-compatible APIs, Gemini, GitHub Models, Ollama and more in one terminal workflow.
+- Tools, agents, MCP and slash commands
+- Cloud and local model providers
+- Streaming output in the terminal
+> Best for: developers who want a provider-independent coding agent.
+
+@topoteretes/cognee
+Cognee is an open-source memory platform that gives AI agents persistent long-term memory. It turns documents, code and conversations into a knowledge graph that agents can search and reuse.
+- Self-hosted knowledge graph memory
+- Runs free on CPU with small local models
+- Integrates with popular agent frameworks
+> Best for: developers building agents that learn across sessions.

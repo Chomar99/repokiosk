@@ -1,0 +1,251 @@
+@Sahir619/fable-method
+Fable Method is a set of skills that brings a structured, Fable-style problem-solving workflow to any AI model. It documents how Claude Fable 5 approached problems and includes an evaluation to keep the method honest.
+- Structured workflow as agent skills
+- Works with Claude Code and other agents
+- Evaluation suite included
+> Best for: developers who want more methodical AI coding sessions.
+
+@handy-computer/transcribe.cpp
+transcribe.cpp is a C/C++ speech-to-text library that runs more than 16 families of models locally through GGUF files and the ggml runtime. It uses Metal, Vulkan or CUDA on GPUs, with a fast CPU path.
+- Many speech-to-text model families
+- GPU and CPU acceleration
+- Lightweight, embeddable library
+> Best for: developers adding offline transcription to apps.
+
+@Get-Concord-AI/concord-mcp
+Concord MCP lets coding agents such as Claude Code, Codex, Cursor, Gemini CLI and many others talk to each other in real time. It is a local-first communication and coordination layer.
+- Live messaging between agents
+- Supports a dozen popular coding agents
+- Local-first and open source
+> Best for: developers running several agents on one project.
+
+@heardlabs/heard
+Parrot by Heard is a Mac app that reads your Claude Code or Codex progress out loud. When your agent finishes, fails or needs approval, it tells you in a sentence or two so you can step away from the screen.
+- Spoken agent notifications
+- Works with Claude Code and Codex hooks
+- Short, useful summaries
+> Best for: developers who multitask while agents work.
+
+@Merserk/dlss5-visual-enhancer
+Visual Enhancer is a Windows app that enhances images and videos with NVIDIA technologies such as DLSS 5, RTX Super Resolution and HDR. Pipelines combine denoising, deblurring and upscaling.
+- AI upscaling and frame generation
+- Denoise and deblur pipelines
+- Uses NVIDIA RTX features
+> Best for: Windows users with NVIDIA GPUs improving old videos.
+
+@Mak5er/AirCard-iOS
+AirCard customises Apple Wallet card art, lock screen passcode themes and wallpapers directly on iOS, for specific supported versions.
+- Custom Wallet card skins
+- Passcode dial themes
+- Lock screen wallpaper options
+> Best for: iPhone users who love personalisation.
+
+@Zleap-AI/SAG-Wiki
+SAG-Wiki is a lightweight knowledge base for people and AI agents. It indexes and searches your local files very fast without LLM calls, then answers questions with traceable sources.
+- Fast indexing without LLM costs
+- Answers linked to sources
+- Written in Rust
+> Best for: teams and individuals building a searchable knowledge base.
+
+@injaneity/pi-computer-use
+pi-computer-use lets AI agents like Pi see and control desktop apps on macOS, Windows and Linux. Claims are mapped to official platform documentation for transparency.
+- Desktop app control for agents
+- macOS, Windows and Linux
+- Documented, transparent implementation
+> Best for: developers building computer-use agents.
+
+@datalab-to/indra
+Indra OCR is a compact OCR pipeline that runs on CPU and is about 15 times faster than Tesseract. It reads handwriting, more than 80 languages and rotated pages, and outputs Markdown, text or JSON.
+- Fast OCR on CPU
+- Handwriting and 80+ languages
+- Markdown and JSON with boxes
+> Best for: developers digitising documents without GPUs.
+
+@jonnyoo/glance
+Glance is a free macOS app that unlocks your Mac with your face using the webcam, like Face ID on iPhone. Recognition runs entirely on-device.
+- Face unlock with any webcam
+- On-device processing for privacy
+- Apple Silicon and Intel Macs
+> Best for: Mac users who want hands-free unlocking.
+
+@ai4s-research/open-science
+Open Science is a local-first, model-agnostic AI research workbench for macOS, Windows and Linux, and an open alternative to Claude Science. Autonomous agents take you from idea to paper.
+- Research agents from idea to paper
+- Works with any model
+- Desktop app on three platforms
+> Best for: scientists and students using AI for research.
+
+@Jasonzhu1207/ZenConverter
+ZenConverter is a file converter for Android that works entirely on your phone. Your files never leave the device, and there are no ads, accounts or paywalls.
+- Audio, video, image and document conversion
+- Fully offline
+- No ads or account
+> Best for: Android users who convert files on the go.
+
+@edenfunf/reelmimic
+ReelMimic clones the style of a reference 2D animation or motion graphics video to make a brand-new one. Claude Code or Codex agents do the work from a reference video and a one-line brief.
+- Style cloning for 2D animation
+- One-line brief workflow
+- Built for coding agents
+> Best for: creators who want videos in a specific animated style.
+
+@juliobsz/skills
+This agent skill builds an award-calibre website from a single line. The agent acts as creative director, designer and developer, proposes concepts and checks the result in a real browser.
+- Several concepts to choose from
+- Design and code in one flow
+- Browser-verified result
+> Best for: founders and freelancers who need a striking website fast.
+
+@N4darae/anti-mage
+anti-mage is a non-profit Go project that detects anti-detect browsers and spoofed browser profiles. It scores how coherent a browser environment is and publishes the reference data.
+- Detects spoofed browser fingerprints
+- Coherence scoring of environments
+- Open reference data
+> Best for: fraud and security teams fighting fake accounts.
+
+@JimLiu/baocut
+BaoCut is an AI video agent with a real timeline. Tell your coding agent what you want in one sentence: transcribe, subtitle, translate and dub, cut a talking-head video or make an explainer.
+- Transcription, subtitles and dubbing
+- Real editable timeline
+- Works with Claude Code, Codex and Cursor
+> Best for: creators editing talking-head and explainer videos.
+
+@polius/FileSync
+FileSync sends files from one device to many in real time, peer to peer and with no size limit. Open a room, share the link and transfer files browser to browser.
+- Private peer-to-peer transfers
+- No file size limits
+- Self-hostable with Docker
+> Best for: teams and classrooms sharing files quickly.
+
+@vshulcz/deja-vu
+deja-vu gives Claude Code, Codex, Cursor and 50+ other agents instant local memory by reading the session logs already on your disk. It needs no LLM calls and costs nothing.
+- Memory from past sessions
+- Handoff between different agents
+- Encrypted sync between machines
+> Best for: developers who switch between AI coding tools.
+
+@opensetlabs/openset-llm
+OpenSet LLM runs a 27B model on a plain CPU with 8 GB of RAM, at about 17 to 20 tokens per second, and no GPU. It claims 3 to 4 times the speed of other CPU engines.
+- Fast CPU-only inference
+- Works on modest machines
+- GGUF model support
+> Best for: users without a GPU who want local AI.
+
+@alexgaoth/awesome-reverse-engineered
+Awesome Reverse Engineered lists more than 17,000 open-source tools that exist because someone reverse engineered a closed app, API, device, protocol, file format or game.
+- 17,000+ projects catalogued
+- Organised by type of target
+- Available in several languages
+> Best for: developers looking for open alternatives and interoperability tools.
+
+@webbrain-one/webbrain
+WebBrain is an open-source AI agent that lives in the Chrome or Firefox sidebar. You can chat with pages, automate tasks and run multi-step workflows with the model of your choice.
+- Chat with any web page
+- Multi-step browser automation
+- Bring your own LLM
+> Best for: users who want an AI assistant while browsing.
+
+@tracewayapp/traceway
+Traceway is an OpenTelemetry-native observability platform you can self-host in 90 seconds. It combines logs, traces, metrics, session replay and error tracking to show what is broken and how to fix it.
+- Logs, traces and metrics in one place
+- Session replay and error tracking
+- Quick self-hosted setup
+> Best for: small teams who want Sentry-like monitoring for free.
+
+@puppyone-ai/puppyone
+puppyone is a local and cloud folder built to be shared by your AI agents. Agents on your phone, your teammates' machines or another computer can all edit the same files.
+- Shared folder for many agents
+- Local and cloud sync
+- Built for multi-device agent work
+> Best for: users running agents on several devices.
+
+@Chuloo/mural
+Mural is a native iPhone and Android app for learning a language through conversation. You speak to a friendly animated orb that adjusts the challenge and helps you practise words again later.
+- Conversation-based learning
+- Adaptive difficulty
+- Spaced repetition of new words
+> Best for: language learners who want speaking practice.
+
+@bruin-data/bruin
+Bruin is a data pipeline tool that combines data ingestion, transformations with SQL, Python and R, and data quality checks in a single framework. It works with all major data platforms.
+- Ingestion, transformation and quality in one tool
+- SQL, Python and R
+- Runs locally or in CI
+> Best for: data engineers and analysts building pipelines.
+
+@pch/rawmakase
+RAWmakase is a fast, free, non-destructive RAW photo developer for Linux, macOS and Windows, written in Rust. It offers Lightroom-style controls for RAW and many other image formats.
+- Non-destructive RAW development
+- Supports JPEG, HEIC, AVIF and JPEG XL
+- Native and fast
+> Best for: photographers on Linux or looking for a free editor.
+
+@everyinfra/seo-skills
+SEO Skills is a complete SEO and GEO (generative engine optimisation) skill for Claude Code, Codex and other agents. It audits sites, finds issues and helps fix them.
+- Full site audits
+- Answer-engine optimisation for AI search
+- Optional live data from many platforms
+> Best for: site owners improving visibility in Google and AI search.
+
+@chenxiachan/textfold
+TextFold folds papers, web pages and AI replies into five levels of detail, from a one-line summary to the full text. You can share a folded text by link.
+- Five zoom levels for any text
+- Browser extension and web app
+- Shareable links
+> Best for: students and researchers reading long documents.
+
+@vanloctech/youwee
+Youwee is a good-looking downloader for YouTube, TikTok, Instagram and more than 1,800 sites, built on yt-dlp. It also processes media and can summarise videos with AI.
+- Clean yt-dlp interface
+- Media processing with FFmpeg
+- AI summaries of videos
+> Best for: users who want a friendly video downloader.
+
+@v-modal/vmodal_sdk_flutter
+The vModal Flutter SDK adds visual search inside videos and images to your app. Users can find moments by meaning, speech, on-screen text or imagery.
+- Semantic video search
+- Native Flutter experience
+- Android and iOS support
+> Best for: app developers with large video libraries.
+
+@cosmictaserdev-creator/Convx
+Convx is an open-source Android music player for YouTube Music with a calm, glass-inspired interface and synced lyrics.
+- Liquid Glass-style design
+- Synced lyrics and Automix
+- Built with Jetpack Compose
+> Best for: Android users who want a stylish music player.
+
+@Ademking/MD-This-Page
+MD This Page is a Chrome and Firefox extension that converts any web page into clean, LLM-ready Markdown in one click. It strips ads and clutter while keeping the structure.
+- One-click conversion to Markdown
+- Removes ads and boilerplate
+- Copy or download instantly
+> Best for: people feeding web content to AI tools.
+
+@RunanywhereAI/trnrt
+TrnRT is an open inference engine for large language models on AWS Trainium chips. It serves an OpenAI-compatible API and uses highly optimised kernels for fast decoding.
+- Optimised for AWS Trainium
+- OpenAI-compatible API
+- High-performance megakernels
+> Best for: teams serving LLMs on AWS hardware.
+
+@alexgreensh/attention-span
+Attention Span is a small collection of output styles for Claude Code and Codex that change how the AI talks to you, not how it codes. Answers come first, in plain and short English.
+- Answer-first replies
+- ADHD-friendly formatting
+- Available in several languages
+> Best for: anyone overwhelmed by long AI answers.
+
+@apekshik/anymachine
+anymachine rebuilds the moving parts of an AI-generated 3D model into a working, animatable rig. An agent follows a documented pipeline to add joints, bones and animations.
+- Turns static models into rigs
+- Working joints and animations
+- Agent-driven pipeline
+> Best for: 3D artists animating AI-generated models.
+
+@mizorewww/laya-coreml
+laya-coreml runs small AI decision models on the Mac's Neural Engine in milliseconds through Core ML. It makes typed decisions without generating any tokens.
+- Runs on Apple's Neural Engine
+- Millisecond decisions
+- Language routing included
+> Best for: Mac and iOS developers adding fast local AI.

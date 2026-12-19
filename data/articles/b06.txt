@@ -1,0 +1,251 @@
+@tirth8205/code-review-graph
+code-review-graph builds a local knowledge graph of your codebase so AI coding tools read only the code that matters. Instead of re-reading large parts of a project to review one change, the assistant gets small, exact context over MCP.
+- Code map built with Tree-sitter, updated as you work
+- Precise review context served over MCP
+- Big token savings on large codebases
+> Best for: developers using AI review on large repositories.
+
+@hypit-ai/hypit
+Hypit gives AI agents such as Claude Code and Codex a language and system to create video. Drop in a viral video and your agent clones its structure, with footage, captions, B-roll and effects anchored to words, then produces many variants.
+- Clone the structure of any video
+- Edits anchored to words instead of timestamps
+- Generate many variants for testing
+> Best for: marketers and creators producing short-form video at scale.
+
+@milind-soni/OpenMausBot
+OpenMausBot is an open-source alternative to Grok Bot: your own team of AI bots in a chat app. The bots run on the Claude and Codex CLIs installed on your machine and can use a virtual machine to do real work.
+- Bring your own agents and subscriptions
+- Local-first harness on your computer
+- Virtual machine for computer-use tasks
+> Best for: power users who want a private team of AI bots.
+
+@dream-num/univer
+Univer is an Office SDK for building spreadsheets, documents and presentations inside your own product. It provides editing, formula calculation, collaboration and file import/export, for people and AI agents.
+- Embeddable spreadsheet and document editors
+- Formula engine and real-time collaboration
+- Import and export Excel and Word files
+> Best for: SaaS teams adding Office-like features to their app.
+
+@floci-io/floci
+Floci is a free, open-source local emulator for AWS services. It needs no account, no auth token and has no feature gates: just run docker compose up and develop against AWS-compatible endpoints.
+- Emulates common AWS services locally
+- Perfect for tests and CI pipelines
+- Free with no feature restrictions
+> Best for: cloud developers who want a free LocalStack alternative.
+
+@nautechsystems/nautilus_trader
+NautilusTrader is a production-grade, Rust-native trading engine for multi-asset algorithmic trading. The same code runs in research, deterministic backtests and live trading.
+- Fast Rust core with a Python API
+- Backtesting and live execution with one codebase
+- Supports crypto, equities, forex and futures venues
+> Best for: quant developers building serious trading systems (not financial advice).
+
+@wrong-nebula/sculta
+Sculta is a tiny, pure-Rust 3D modelling engine built for AI agents. It replaces headless Blender for mesh modelling, boolean operations and previews with a single binary of about 1 MB.
+- CLI, WebAssembly and MCP server
+- Booleans, meshes and studio previews
+- Exports glTF, 3MF and more
+> Best for: developers letting AI agents create 3D models or CAD parts.
+
+@wheresryan22/anatomy
+Anatomy is a Claude skill that explains an idea by building it as an interactive isometric illustration. Machines and systems are drawn with many precise parts in SVG, WebGL or 3D.
+- Interactive, detailed isometric figures
+- Explains how machines and systems work
+- Works in Claude, Codex, OpenCode and more
+> Best for: teachers, writers and explainers who want striking visuals.
+
+@heydamir/unslop
+unslop is a skill for Claude Code, Codex and Antigravity that turns a vibecoded, AI-looking interface into a real design with its own character. It first spots the typical "slop", like purple gradients, then fixes it.
+- Detects common AI design clichés
+- Redesigns with a distinct visual identity
+- Works on existing projects
+> Best for: developers whose AI-built apps all look the same.
+
+@TencentCloud/TencentDB-Agent-Memory
+TencentDB Agent Memory is a team-level shared memory hub for AI agents. Several agents and teammates can store and reuse knowledge, with local-first deployment and a proxy for tools like Claude Code.
+- Shared long-term memory across a team
+- Proxy mode for coding agents
+- Local-first with benchmarks
+> Best for: teams who want their agents to share what they learn.
+
+@GoogleChrome/modern-web-guidance
+Modern Web Guidance is a set of skills from the Google Chrome team that keeps your coding agent up to date with web best practices. It steers agents away from legacy patterns toward modern browser features.
+- Built-in browser compatibility data
+- Modern HTML, CSS and JavaScript patterns
+- Works with popular coding agents
+> Best for: web developers using AI to write front-end code.
+
+@lemomo-ai/lemo-opuscar
+Lemo OpusCar is a Claude Code skill with 99 film styles made entirely in code. You pick a style, bring your story, and the agent produces a short film in 30 to 60 minutes.
+- 99 ready-made cinematic styles
+- Films generated with code, no stock footage
+- Requires Node, ffmpeg and Python
+> Best for: creators experimenting with AI-made short films.
+
+@every-app/open-seo
+OpenSEO is an open-source, pay-as-you-go alternative to Semrush and Ahrefs. It connects to agents like Claude Code and includes skills for keyword research, backlinks and Search Console data.
+- Keyword research and backlink analysis
+- Google Search Console MCP
+- Pre-built and custom SEO skills
+> Best for: site owners and small agencies who find SEO tools too expensive.
+
+@opendataloader-project/opendataloader-pdf
+OpenDataLoader PDF extracts AI-ready Markdown, JSON with bounding boxes and HTML from any PDF. It ranks first in public benchmarks and offers a deterministic local mode plus an AI hybrid mode for complex pages.
+- Accurate layout and table extraction
+- Bounding boxes for every element
+- Python, Node.js and Java SDKs
+> Best for: developers building RAG and document automation.
+
+@plausible/analytics
+Plausible is a lightweight, cookie-free and privacy-first alternative to Google Analytics. Its script is tiny, its dashboard fits on one page and it can be self-hosted or used as a managed service.
+- No cookies, GDPR-compliant
+- Simple one-page dashboard
+- Goals, funnels and UTM tracking
+> Best for: website owners who want clear stats without tracking visitors.
+
+@hpcaitech/Open-Sora
+Open-Sora is an open-source project for generating high-quality video from text. The team publishes the models, tools and training details so anyone can run and study text-to-video AI.
+- Text-to-video and image-to-video models
+- Open weights, including an 11B model
+- Training and inference code
+> Best for: researchers and creators exploring open video generation.
+
+@earthtojake/text-to-cad
+Text to CAD lets your AI agent design physical products as real 3D CAD models from a text description. Models are written as Python scripts with build123d and OpenCASCADE and exported to standard formats.
+- Parts and assemblies from plain language
+- Exports STEP and other CAD formats
+- Installs into your existing agent apps
+> Best for: makers, engineers and roboticists prototyping hardware.
+
+@PrefectHQ/fastmcp
+FastMCP is the fast, Pythonic way to build MCP servers and clients. A server starts with ordinary Python functions, and version 1.0 was incorporated into the official MCP Python SDK.
+- Turn Python functions into MCP tools
+- Clients, auth, proxies and composition
+- Interactive MCP apps
+> Best for: Python developers connecting AI assistants to their tools.
+
+@fingerprintjs/fingerprintjs
+FingerprintJS is an open-source browser fingerprinting library. It computes a visitor identifier from browser attributes that stays the same in incognito mode, which helps detect fraud and abuse.
+- Client-side visitor identification
+- Works without cookies
+- Commonly used for fraud prevention
+> Best for: developers fighting fraud, spam and account abuse.
+
+@citrolabs/ego-lite
+ego (lite) is a browser where you and your AI agents work in parallel. Agents run tasks in their own isolated Spaces inside the same browser, using your logged-in sessions, while you keep browsing.
+- Agents never take over your browser
+- Shares your sessions safely
+- Faster automation with fewer tokens
+> Best for: people who delegate web tasks to AI agents.
+
+@jub0t/Concat
+Concat is an open-source, offline-first video editor and a free alternative to CapCut. It includes an MCP server so AI agents can help you edit.
+- Non-linear timeline editing
+- Works offline, powered by FFmpeg
+- MCP server for AI-assisted editing
+> Best for: creators who want a free CapCut-style editor.
+
+@OtterMind/Chat2DB
+Chat2DB is a free, cross-platform database client that runs entirely on your machine. It combines a full SQL workspace with an AI assistant, so you can ask questions about your data in plain language.
+- Supports MySQL, PostgreSQL, ClickHouse and more
+- Natural language to SQL with your own model
+- Windows, macOS and Linux
+> Best for: developers, analysts and DBAs working with databases daily.
+
+@xai-org/grok-build
+Grok Build is xAI's coding agent for the terminal. Its full-screen interface understands your codebase, edits files, runs shell commands, searches the web and manages long-running tasks.
+- Full-screen interactive terminal UI
+- File edits, shell commands and web search
+- Written in Rust
+> Best for: developers who want to try xAI's Grok as a coding agent.
+
+@AprilNEA/OpenLogi
+OpenLogi is a local, native alternative to Logitech Options+, written in Rust. It lets you remap buttons and adjust DPI and SmartShift on Logitech mice and keyboards, with no account required.
+- Button remapping and DPI control
+- Local-first, no cloud login
+- Lightweight native app
+> Best for: Logitech users who dislike the heavy official software.
+
+@awesome-dsh-plugin/awesome-dsh-plugin
+Awesome DSH Plugin is a curated list of plugins for DeepSeek Harness, DeepSeek's open-source agent harness in which everything is a plugin. Find plugins for models, tools, sandboxes, storage and UI.
+- Curated list of community plugins
+- Covers models, tools and agent loops
+- Links to docs and examples
+> Best for: developers building with DeepSeek Harness.
+
+@apify/crawlee
+Crawlee is a Node.js library for building reliable web scrapers and browser automation. Your crawlers behave like humans and avoid many bot protections even with the default configuration.
+- HTTP and headless browser crawling (Playwright, Puppeteer)
+- Automatic retries, proxies and sessions
+- Stores data to disk or cloud
+> Best for: JavaScript developers building scrapers.
+
+@goauthentik/authentik
+authentik is an open-source identity provider for single sign-on. It supports SAML, OAuth2/OIDC, LDAP and RADIUS, and scales from homelabs to large production clusters.
+- One login for all your apps
+- Flows for MFA, enrollment and recovery
+- Can replace Okta, Auth0 or Entra ID
+> Best for: self-hosters and companies centralising authentication.
+
+@pascalorg/editor
+Pascal Editor is open-source, browser-based 3D software for architecture and construction. It supports scan-to-BIM workflows and works with AI agents through MCP.
+- Local-first 3D building editor
+- Self-host or run locally with one command
+- Agent skills and MCP integration
+> Best for: architects and engineers looking for an open BIM tool.
+
+@google/skills
+Google Skills is Google's official collection of agent skills for Google Cloud and other Google products. Install the ones you need so your coding agent knows how to work with Google services correctly.
+- Skills for onboarding, IAM and Cloud recipes
+- Choose specific skills and target agents
+- Easy updates to the latest versions
+> Best for: developers building on Google Cloud with AI agents.
+
+@anefzaoui/misterdownloadmanager
+Mister Download Manager (MDM) is an open-source download manager written in Rust. It accelerates downloads and supports BitTorrent and debrid services on Windows, macOS and Linux.
+- Download acceleration and resume
+- Built-in BitTorrent client
+- Cross-platform, including ARM
+> Best for: users who want a free alternative to IDM.
+
+@Droid-Deck/DroidDeck
+DroidDeck brings the SteamOS experience to Android handhelds. It offers Steam Gaming Mode, a full Linux desktop and integration with GOG, Epic Games and other stores.
+- Steam Gaming Mode on Android
+- Full Linux desktop environment
+- 100% open source, no ads or telemetry
+> Best for: Android handheld gamers who want a Steam Deck-like experience.
+
+@browser-use/jev-ultrafast
+Jev Ultrafast was the fastest and cheapest web agent from the Browser Use team, and it is now built in as "ultrafast mode" in Browser Use. The agent acts on numbered page elements to complete tasks quickly.
+- Very fast web actions
+- Low token cost
+- Available in Browser Use and its hosted models
+> Best for: developers who need quick, cheap browser automation.
+
+@different-ai/openwork
+OpenWork is a free, open-source alternative to Claude Cowork: a desktop app where AI agents do real work on your files. Built on OpenCode, it works with 50+ model providers and lets teams share skills and MCP servers.
+- Desktop app for macOS, Windows and Linux
+- Any model with your own API keys
+- Shared skills and MCP servers for teams
+> Best for: teams who want an agent workspace without vendor lock-in.
+
+@zhouxiaoka/autoclip
+AutoClip is an open-source alternative to OpusClip. Its AI finds the best moments in long videos, podcasts or streams and turns them into ready-to-post clips, all locally.
+- Smart reframing for vertical video
+- Automatic captions, covers and titles
+- Built-in MCP for AI agents
+> Best for: podcasters and streamers repurposing long content.
+
+@latent-spaces/brag
+/brag is an agent skill that turns the project you just built into a short, shareable launch video with music, motion and share copy, in one command. It is powered by HyperFrames.
+- One command from project to video
+- Music and motion included
+- Ready-to-post share text
+> Best for: indie hackers announcing their projects.
+
+@yorukot/superfile
+superfile is a modern, good-looking file manager that runs in the terminal. It offers panels, previews and keyboard shortcuts to manage files without leaving the command line.
+- Multiple panels and file previews
+- Customisable themes and hotkeys
+- Linux, macOS and Windows
+> Best for: terminal users who want a visual file manager.

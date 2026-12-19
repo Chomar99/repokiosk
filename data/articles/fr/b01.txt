@@ -1,0 +1,287 @@
+@codecrafters-io/build-your-own-x
+~ Maîtrisez la programmation en recréant vos technologies préférées de zéro : Git, Redis, Docker et plus.
+Build Your Own X est l’un des dépôts les plus étoilés de GitHub : une collection de tutoriels pas à pas qui vous montrent comment recréer des technologies célèbres de zéro. Au lieu de seulement utiliser les outils, vous comprenez comment ils fonctionnent en construisant votre propre version.
+- Guides pour Git, Docker, Redis, bases de données, serveurs web, blockchains, jeux et plus
+- Tutoriels dans de nombreux langages : C, Python, Go, Rust, JavaScript et d’autres
+- Classés par technologie pour choisir un projet à votre niveau
+> Les développeurs qui apprennent en pratiquant et veulent comprendre en profondeur les outils qu’ils utilisent chaque jour.
+
+@public-apis/public-apis
+~ Immense liste collaborative d’API publiques gratuites pour vos projets.
+Public APIs est un immense annuaire, maintenu par la communauté, d’API gratuites à brancher dans vos applications. Chaque entrée indique si une clé est nécessaire et si HTTPS et CORS sont pris en charge, pour choisir en quelques secondes.
+- Des centaines de catégories : météo, finance, jeux, données ouvertes, IA et plus
+- Filtres par authentification, HTTPS et CORS
+- Une liste d’API utilisables sans clé ni inscription
+> Les développeurs, étudiants et équipes de hackathon qui cherchent des sources de données pour un projet.
+
+@morluto/rea
+~ Votre agent IA démonte n’importe quelle appli et explique comment elle fonctionne.
+REA donne à votre agent de code IA la capacité d’examiner n’importe quelle application, jeu ou site sur votre ordinateur et d’expliquer comment une fonctionnalité marche réellement, jusqu’au niveau binaire. Vous posez une question et REA rassemble les preuves avec des outils de rétro-ingénierie comme Ghidra et Hopper.
+- Fonctionne comme skill pour des agents comme Claude Code
+- Analyse applis natives, applis Android, jeux et sites web
+- Votre agent lit le vrai code et l’explique, ou recrée la fonctionnalité
+> Les développeurs curieux et chercheurs en sécurité qui veulent comprendre comment un logiciel est construit.
+
+@freeCodeCamp/freeCodeCamp
+~ Le programme open source de freeCodeCamp pour apprendre la programmation gratuitement.
+freeCodeCamp est le code source et le programme derrière freeCodeCamp.org, une plateforme éducative à but non lucratif qui a aidé plus de 100 000 personnes à décrocher leur premier emploi de développeur. Tous les cours et certifications sont entièrement gratuits.
+- Parcours développement web full-stack, Python, data science et machine learning
+- Leçons interactives dans le navigateur avec projets et certifications
+- Grande communauté bienveillante et forum d’entraide
+> Les débutants et personnes en reconversion qui veulent apprendre à coder gratuitement.
+
+@EbookFoundation/free-programming-books
+~ Des milliers de livres de programmation gratuits dans de nombreuses langues.
+Free Programming Books est une immense liste de livres, cours, podcasts et tutoriels interactifs de programmation légalement gratuits, maintenue par la Free Ebook Foundation. Elle existe dans des dizaines de langues, dont l’arabe et le français.
+- Livres classés par langage et par thème
+- Cours gratuits, aide-mémoires, podcasts et bacs à sable de code
+- Une version web de toute la liste avec recherche
+> Tous ceux qui veulent apprendre un nouveau langage ou sujet sans acheter de livres.
+
+@donnemartin/system-design-primer
+~ Apprenez à concevoir des systèmes à grande échelle et préparez les entretiens de system design.
+The System Design Primer vous apprend à concevoir des systèmes à grande échelle. Il explique les briques des back-ends modernes et c’est l’une des meilleures ressources gratuites pour préparer les entretiens de system design.
+- Montée en charge, répartition de charge, cache, réplication et partitionnement
+- Vraies questions d’entretien avec solutions et schémas
+- Cartes Anki pour mémoriser les notions clés
+> Les ingénieurs logiciels qui préparent des entretiens dans les grandes entreprises tech.
+
+@nilbuild/developer-roadmap
+~ Feuilles de route interactives et guides pour faire évoluer votre carrière de développeur.
+Developer Roadmap (roadmap.sh) propose des feuilles de route interactives et communautaires qui montrent quoi apprendre pour devenir développeur frontend, backend, DevOps ou full-stack. Cliquez sur un sujet pour lire une explication et trouver des ressources.
+- Parcours frontend, backend, DevOps, DevSecOps, IA, data et plus
+- Versions débutant des principales feuilles de route
+- Guides, articles et listes de bonnes pratiques
+> Les débutants qui ne savent pas quoi apprendre ensuite et les développeurs qui planifient leur carrière.
+
+@affaan-m/ECC
+~ Système de performance pour agents de code : skills, mémoire, sécurité et workflows axés recherche.
+ECC est un système de performance pour agents de code : il ajoute skills, mémoire, contrôles de sécurité et workflows axés sur la recherche à des outils comme Claude Code, Codex et Kimi Code. Une installation guidée par manifeste configure tout de façon cohérente sur vos agents.
+- Coffre de mémoire partagé et revue des plans dans le navigateur
+- Analyse de sécurité avec le paquet AgentShield
+- Compatible Claude Code, Codex, Kimi Code et Antigravity
+> Les développeurs qui utilisent des agents IA tous les jours et les veulent plus rapides et plus sûrs.
+
+@firecrawl/firecrawl
+~ Transforme n’importe quel site web en données propres, prêtes pour vos agents IA.
+Firecrawl connecte les agents IA au web. Il recherche, extrait et parcourt des sites puis renvoie du Markdown propre ou des données structurées directement utilisables par un modèle de langage, sans se battre avec le HTML, le JavaScript ou les protections anti-bots.
+- Recherche, extraction, exploration et interaction via une seule API
+- Renvoie du Markdown ou du JSON prêt pour les LLM
+- Mode agent pour collecter des données en autonomie
+> Les développeurs qui créent des agents IA, des pipelines RAG ou des outils de collecte de données.
+
+@yt-dlp/yt-dlp
+~ Téléchargeur en ligne de commande très complet pour la vidéo et l’audio de milliers de sites.
+yt-dlp est l’outil en ligne de commande le plus populaire pour télécharger vidéos et audio depuis YouTube et des milliers d’autres sites. C’est un fork de youtube-dl avec beaucoup plus de fonctions et un développement bien plus actif.
+- Prend en charge des milliers de sites, playlists et chaînes
+- Choisit automatiquement la meilleure qualité, avec un contrôle fin des formats
+- Intégration SponsorBlock pour marquer ou retirer les passages sponsorisés
+> Tous ceux qui veulent garder des vidéos ou extraire l’audio pour un usage hors ligne.
+
+@n8n-io/n8n
+~ Plateforme d’automatisation avec IA native : combinez éditeur visuel et code.
+n8n est une plateforme d’automatisation de workflows, souvent présentée comme l’alternative open source à Zapier et Make. Vous reliez vos applis visuellement, ajoutez des agents IA et passez au JavaScript ou au Python quand vous avez besoin de plus de contrôle.
+- Plus de 400 intégrations et des nœuds d’agents IA natifs
+- Compatible OpenAI, Anthropic, Google et modèles open source
+- Auto-hébergement gratuit ou version cloud
+> Les créateurs, marketeurs et développeurs qui veulent automatiser les tâches répétitives.
+
+@microsoft/markitdown
+~ Convertit PDF, documents Office et autres fichiers en Markdown pour les LLM.
+MarkItDown est un petit outil Python de Microsoft qui convertit PDF, Word, PowerPoint, Excel, images et autres fichiers en Markdown. Le Markdown est le format que les modèles de langage comprennent le mieux : c’est une première étape pratique pour les pipelines IA.
+- Prend en charge PDF, DOCX, PPTX, XLSX, HTML, images et audio
+- Outil en ligne de commande et bibliothèque Python
+- Modules optionnels pour n’installer que le nécessaire
+> Les développeurs qui donnent des documents à des LLM ou construisent des systèmes RAG.
+
+@ollama/ollama
+~ Lancez en local des modèles d’IA ouverts comme Qwen, DeepSeek, Gemma et gpt-oss en une commande.
+Ollama est la façon la plus simple de faire tourner des grands modèles de langage sur votre ordinateur. Une seule commande télécharge et lance des modèles ouverts comme Qwen, DeepSeek, Gemma ou gpt-oss, sans compte cloud et sans que vos données quittent votre machine.
+- CLI simple et API REST locale
+- Grande bibliothèque de modèles ouverts prêts à l’emploi
+- Se connecte à Claude Code, Codex, Open WebUI et d’autres outils
+> Tous ceux qui veulent une IA privée et hors ligne sur Windows, macOS ou Linux.
+
+@Significant-Gravitas/AutoGPT
+~ Plateforme pour créer et lancer des agents IA autonomes pour la recherche, le contenu et les opérations.
+AutoGPT a été l’un des premiers projets d’agents IA autonomes et est devenu une plateforme complète pour créer, déployer et faire tourner des agents. Vous décrivez le travail et les agents s’occupent de tâches de recherche, de contenu, de vente ou d’opérations.
+- Éditeur visuel à blocs avec logique conditionnelle
+- Marketplace de workflows d’agents prêts à l’emploi
+- API et serveur MCP pour lancer les agents depuis votre code
+> Les équipes et créateurs qui veulent automatiser des processus métier entiers avec l’IA.
+
+@f/prompts.chat
+~ Anciennement Awesome ChatGPT Prompts : partagez, découvrez et collectionnez des prompts IA.
+Prompts.chat, anciennement Awesome ChatGPT Prompts, est l’une des collections de prompts les plus connues pour les IA conversationnelles. Les prompts ont été écrits pour ChatGPT mais fonctionnent avec Claude, Gemini et tout assistant moderne.
+- Des centaines de prompts de la communauté, du « terminal Linux » aux jeux de rôle
+- Un site pour parcourir, partager et proposer des prompts
+- Des bots et équipes de bots à découvrir et réutiliser
+> Tous ceux qui veulent de meilleures réponses de leurs assistants IA.
+
+@huggingface/transformers
+~ La bibliothèque de référence pour les modèles de machine learning de pointe.
+Transformers de Hugging Face est la bibliothèque de référence pour les modèles de machine learning de pointe en texte, vision, audio et multimodal. Des milliers de modèles pré-entraînés se chargent et s’utilisent en quelques lignes de Python.
+- Pipelines pour génération de texte, traduction, classification, parole et plus
+- Inférence et entraînement avec PyTorch
+- Discutez avec les modèles et servez-les depuis la ligne de commande
+> Les développeurs et chercheurs en IA qui travaillent avec des modèles ouverts.
+
+@AUTOMATIC1111/stable-diffusion-webui
+~ L’interface web classique pour générer des images avec Stable Diffusion.
+Stable Diffusion WebUI d’AUTOMATIC1111 est l’interface navigateur classique pour générer des images avec Stable Diffusion sur votre propre carte graphique. Elle a rendu la génération d’images IA en local accessible à des millions de personnes.
+- Génération texte-vers-image et image-vers-image
+- Inpainting, outpainting et agrandissement
+- Énorme écosystème d’extensions et de modèles personnalisés
+> Les artistes et amateurs qui veulent créer des images IA en local et gratuitement.
+
+@langgenius/dify
+~ Créez des workflows d’agents et des pipelines RAG sur une plateforme collaborative.
+Dify est une plateforme open source pour créer des applis IA et des workflows d’agents avec un éditeur visuel. Vous connectez modèles, outils et documents, puis publiez le résultat en appli web, chatbot ou API.
+- Éditeur visuel avec nœuds RAG et agents
+- Compatible avec la plupart des modèles commerciaux et open source
+- Journaux d’exécution, consommation de tokens et traçage via Langfuse ou Opik
+> Les équipes qui veulent livrer des fonctions IA sans tout construire de zéro.
+
+@open-webui/open-webui
+~ Interface de type ChatGPT auto-hébergée pour Ollama et les modèles compatibles OpenAI.
+Open WebUI est une interface de type ChatGPT, auto-hébergée et capable de fonctionner entièrement hors ligne. Elle se connecte aux modèles locaux via Ollama ou à toute API compatible OpenAI, et ajoute documents, outils et agents.
+- Interface de chat soignée et multi-utilisateur
+- Bases de connaissances et RAG sur vos fichiers
+- Outils MCP, plugins et agents
+> Les particuliers et entreprises qui veulent un ChatGPT privé sur leur propre serveur.
+
+@anthropics/claude-code
+~ L’outil de code agentique d’Anthropic qui vit dans votre terminal et comprend votre code.
+Claude Code est l’outil de programmation agentique d’Anthropic. Il vit dans votre terminal, comprend toute votre base de code et vous aide à écrire des fonctionnalités, corriger des bugs, expliquer du code et gérer Git, le tout en langage naturel.
+- Fonctionne dans le terminal, dans votre IDE et sur GitHub
+- Modifie les fichiers, lance des commandes et crée des commits
+- Extensible avec skills, plugins, hooks et serveurs MCP
+> Les développeurs qui veulent un binôme IA capable d’agir sur leur projet.
+
+@Comfy-Org/ComfyUI
+~ L’interface à nœuds la plus puissante pour les modèles de diffusion d’images et de vidéos.
+ComfyUI est une interface à nœuds puissante pour la génération IA d’images, de vidéos, d’audio et de 3D. Vous construisez des workflows en reliant des nœuds, ce qui vous donne un contrôle total sur chaque modèle et paramètre.
+- Prend en charge Stable Diffusion, SDXL, Flux, Qwen Image, la vidéo et la 3D
+- Workflows réutilisables et partageables
+- Fonctionne en local sur votre carte graphique
+> Les créateurs et professionnels de l’image qui veulent un contrôle maximal sur la génération IA.
+
+@langchain-ai/langchain
+~ Framework et plateforme pour créer des agents et applis alimentés par des LLM.
+LangChain est un framework populaire pour créer des agents et des applications basés sur des grands modèles de langage. Il fournit des composants et intégrations prêts à l’emploi pour relier les modèles à vos données et outils.
+- Des centaines d’intégrations avec modèles, bases vectorielles et outils
+- Changez de modèle sans réécrire votre appli
+- S’associe à LangGraph et LangSmith pour les agents et le suivi
+> Les développeurs qui créent chatbots, applis RAG et agents IA en Python ou JavaScript.
+
+@microsoft/PowerToys
+~ La collection d’utilitaires Microsoft qui booste la productivité sous Windows.
+Microsoft PowerToys est un ensemble gratuit de plus de 30 utilitaires pour personnaliser Windows et travailler plus vite. Conçu par Microsoft, c’est un indispensable pour les utilisateurs avancés.
+- Dispositions de fenêtres FancyZones et lanceur Command Palette
+- Pipette de couleurs, redimensionneur d’images, gestionnaire de clavier et collage avancé
+- Extracteur de texte (OCR), File Locksmith et bien d’autres outils
+> Les utilisateurs de Windows qui veulent être plus productifs.
+
+@ggml-org/llama.cpp
+~ Inférence LLM rapide en C/C++ qui tourne sur presque n’importe quel matériel.
+llama.cpp permet de faire tourner des grands modèles de langage en local avec une installation minimale et d’excellentes performances. Écrit en C/C++, il fonctionne sur processeurs, cartes graphiques et Apple Silicon, et fait tourner de nombreuses applis d’IA locale populaires.
+- Modèles quantifiés GGUF pour une faible consommation de mémoire
+- Serveur intégré avec API compatible OpenAI
+- Fonctionne sur Windows, macOS, Linux, Android et plus
+> Les développeurs et passionnés qui veulent une IA rapide et privée sur leur propre matériel.
+
+@openai/codex
+~ L’agent de code d’OpenAI qui tourne dans votre terminal.
+Codex CLI est l’agent de programmation d’OpenAI qui tourne en local dans votre terminal. Il lit votre projet, écrit et modifie le code et lance des commandes ; il existe aussi en extension pour VS Code, Cursor et Windsurf.
+- Travaille directement sur vos fichiers locaux
+- Disponible pour macOS, Linux et Windows
+- Extension pour les éditeurs de code populaires
+> Les développeurs qui veulent l’agent de code d’OpenAI dans leur façon de travailler.
+
+@excalidraw/excalidraw
+~ Tableau blanc virtuel pour des schémas et croquis au style dessiné à la main.
+Excalidraw est un tableau blanc virtuel gratuit pour dessiner des schémas avec un rendu « fait main ». Il est collaboratif, chiffré de bout en bout et s’intègre dans votre appli comme composant React.
+- Canevas infini avec formes, flèches et texte
+- Collaboration en temps réel et partage chiffré
+- Export PNG ou SVG et bibliothèque de formes
+> Les développeurs, enseignants et équipes qui ont besoin de schémas et maquettes rapides.
+
+@rustdesk/rustdesk
+~ Logiciel de bureau à distance open source et auto-hébergeable, alternative à TeamViewer.
+RustDesk est une application de bureau à distance open source, alternative gratuite à TeamViewer et AnyDesk. Elle fonctionne immédiatement, et vous pouvez héberger votre propre serveur relais pour garder le contrôle de vos données.
+- Clients Windows, macOS, Linux, Android et iOS
+- Serveur auto-hébergeable pour la confidentialité
+- Transfert de fichiers, chat et multi-écrans
+> Le support informatique, les familles et les entreprises qui ont besoin d’un accès à distance sécurisé.
+
+@shadcn-ui/ui
+~ De beaux composants React accessibles que vous copiez dans votre projet.
+shadcn/ui est un ensemble de composants React élégants et accessibles que vous copiez dans votre projet au lieu de les installer comme paquet. Le code vous appartient, vous pouvez donc tout personnaliser.
+- Basé sur Radix/Base UI et Tailwind CSS
+- CLI pour ajouter des composants à votre projet
+- Thèmes, blocs et graphiques prêts à l’emploi
+> Les développeurs React et Next.js qui créent des interfaces modernes.
+
+@debpalash/VoiceStudio
+~ Alternative 100 % locale à ElevenLabs : clonage vocal, doublage, dictée et transcription.
+VoiceStudio est une alternative entièrement locale à ElevenLabs. Il clone et crée des voix, double des vidéos, dicte et transcrit dans des centaines de langues, le tout sur votre portable, votre PC ou votre serveur.
+- Clonage vocal, doublage et narration de livres audio
+- Widget de dictée flottant et transcription locale
+- API locale, serveur MCP et dossiers surveillés pour l’automatisation
+> Les créateurs de contenu qui veulent des voix IA sans abonnement ni envoi de fichiers.
+
+@pbakaus/impeccable
+~ Apprend à votre agent de code à concevoir de meilleures interfaces et à éviter le look « IA générique ».
+Impeccable apprend à votre agent de code IA à concevoir de meilleures interfaces et à éviter le rendu générique typique de l’IA. Il installe des skills qui améliorent, créent, critiquent et auditent le design de ce que votre agent construit.
+- Commandes de vocabulaire design comme « bolder » pour des changements précis
+- Critique qui note le design selon des heuristiques d’ergonomie
+- Détecteur de « slop » avec des dizaines de règles déterministes
+> Les développeurs qui créent des front-ends avec des agents IA et tiennent à la qualité.
+
+@microsoft/generative-ai-for-beginners
+~ Cours Microsoft gratuit de 21 leçons pour débuter avec l’IA générative.
+Generative AI for Beginners est un cours gratuit de Microsoft en 21 leçons qui apprend à créer des applications avec l’IA générative. Chaque leçon comprend des vidéos, un texte et des exemples de code.
+- Prompts, applis de chat, RAG, agents et fine-tuning
+- Code pour Azure OpenAI, l’API OpenAI et des modèles locaux
+- Traduit dans des dizaines de langues
+> Les développeurs qui débutent en IA et veulent un cours structuré et gratuit.
+
+@browser-use/browser-use
+~ Permet aux agents IA de piloter un navigateur web pour accomplir des tâches en ligne.
+Browser Use permet aux agents IA de contrôler un vrai navigateur pour accomplir des tâches en ligne : remplir des formulaires, comparer des prix ou extraire des données. C’est l’un des principaux agents de navigation open source.
+- Bibliothèque Python pour lancer des agents de navigation en local
+- CLI pour automatiser vos propres tâches dans le navigateur
+- Résultats typés et structurés, et option cloud hébergée
+> Les développeurs qui automatisent des tâches web avec l’IA.
+
+@sherlock-project/sherlock
+~ Retrouve les comptes de réseaux sociaux liés à un pseudo sur des centaines de sites.
+Sherlock est un outil d’OSINT populaire qui retrouve les comptes de réseaux sociaux liés à un pseudo sur plus de 400 sites. Vous tapez un nom d’utilisateur et il vérifie où ce nom est enregistré.
+- Recherche sur plus de 400 réseaux sociaux en quelques secondes
+- Outil en ligne de commande, facile à installer avec pip
+- Export des résultats en texte ou CSV
+> Les chercheurs OSINT, journalistes et personnes qui vérifient leur propre présence en ligne.
+
+@paperclipai/paperclip
+~ Application open source pour gérer des équipes d’agents IA au travail.
+Paperclip est une application open source pour gérer une équipe d’agents IA au travail. Un serveur Node.js et un tableau de bord React permettent d’assigner des objectifs, de suivre le travail et les coûts, et d’organiser skills et permissions.
+- Apportez vos propres agents et choisissez le modèle de chacun
+- Gestionnaire de skills, routines planifiées et plugins
+- Import ou export d’« entreprises » entières d’agents
+> Les fondateurs et équipes qui testent les agents IA comme employés virtuels.
+
+@immich-app/immich
+~ Alternative auto-hébergée à Google Photos pour vos photos et vidéos.
+Immich est une alternative auto-hébergée et très performante à Google Photos. Elle sauvegarde les photos et vidéos de votre téléphone sur votre propre serveur et offre une appli rapide et moderne pour les parcourir.
+- Sauvegarde automatique depuis les applis iOS et Android
+- Reconnaissance faciale, cartes, albums et recherche intelligente
+- Multi-utilisateur et albums partagés
+> Les familles et personnes soucieuses de leur vie privée qui veulent garder la main sur leurs photos.
+
+@supabase/supabase
+~ Alternative open source à Firebase basée sur Postgres : base de données, auth, stockage et plus.
+Supabase est une alternative open source à Firebase basée sur PostgreSQL. Elle vous fournit en quelques minutes une base de données, l’authentification, le stockage de fichiers, le temps réel et des API générées automatiquement.
+- Postgres hébergé avec API REST et GraphQL générées automatiquement
+- Authentification, stockage et fonctions edge
+- Embeddings vectoriels pour les applis IA
+> Les développeurs qui veulent un back-end complet sans gérer de serveurs.
