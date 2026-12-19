@@ -20,6 +20,4 @@ Thumbs.db
 .idea/
 *.log
 
-# Local notes (not published)
-CLAUDE.md
-GUIDE.md
+
