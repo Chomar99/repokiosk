@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers static-assets config for RepoKiosk.
+  // "name" must match the Worker name in the Cloudflare dashboard.
+  "name": "repokiosk",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    // serve public/404.html (with a real 404 status) for unknown URLs
+    "not_found_handling": "404-page"
+  }
+}
