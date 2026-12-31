@@ -165,7 +165,6 @@ function card(L, r, headingTag = 'h3') {
   <div class="foot">
     <span class="lic">${esc(r.license || '')}</span>
     <div class="btns">
-      ${r.homepage ? `<a class="btn" href="${esc(r.homepage)}" target="_blank" rel="noopener nofollow">${t.website} ↗</a>` : ''}
       <a class="btn" href="${page}">${t.details}</a>
       <a class="btn gh" href="${esc(r.url)}" target="_blank" rel="noopener">${GH_SVG}${t.github}</a>
     </div>
